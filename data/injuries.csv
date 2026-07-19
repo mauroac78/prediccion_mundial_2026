@@ -1,0 +1,6 @@
+# Bajas/suspensiones conocidas que el xG acumulado no captura.
+# Filas con nota 'sugerido automáticamente' vienen de src/suspensions.py
+# (tarjetas reales de FBref + heurístico de impacto simple) -- revisar antes
+# de confiar del todo, no reemplaza criterio futbolístico.
+team,match_id,attack_multiplier,defense_multiplier,note
+USA,R16-6,0.85,1.0,"Folarin Balogun (FW) suspendido: tarjeta roja [3g 0a en 3 partidos] -- sugerido automáticamente, revisar"

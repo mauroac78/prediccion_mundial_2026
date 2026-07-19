@@ -1,0 +1,231 @@
+# =============================================================================
+# Estado del cuadro del Mundial 2026, a la fecha 2026-07-08 (octavos completos).
+#
+# Octavos (todos jugados, confirmados vía Sofascore):
+#   R16-1 Paraguay 0-1 Francia            -> Francia
+#   R16-2 Canadá 0-3 Marruecos            -> Marruecos
+#   R16-3 Brasil 1-2 Noruega              -> Noruega
+#   R16-4 México 2-3 Inglaterra           -> Inglaterra
+#   R16-5 Portugal 0-1 España             -> España
+#   R16-6 EE.UU. 1-4 Bélgica              -> Bélgica
+#   R16-7 Argentina 3-2 Egipto            -> Argentina
+#   R16-8 Suiza 0-0 Colombia (4-3 pen)    -> Suiza
+# Cuartos: FRA 2-0 MAR | ENG 2-1 NOR | ESP 2-1 BEL | ARG 3-1 SUI
+# Semis:   Francia 0-2 España | Inglaterra 1-2 Argentina
+# FINAL (19/07, MetLife): España vs Argentina. 3er puesto (18/07): Francia-Inglaterra.
+#
+# Editar este archivo a medida que se juegan partidos: pasar "played: true" y
+# completar home_goals/away_goals/decided_by/winner. simulate_bracket.py fija
+# esos resultados y solo simula lo que falta.
+# =============================================================================
+
+as_of_date: "2026-07-19"
+rounds_order: [R16, QF, SF, F]
+
+matches:
+  - id: R16-1
+    round: R16
+    home: PAR
+    away: FRA
+    neutral: true
+    venue: "Lincoln Financial Field, Philadelphia"
+    date: "2026-07-04"
+    played: true          # confirmado vía WhoScored (game_id 1994739)
+    home_goals: 0
+    away_goals: 1
+    decided_by: "90"
+    winner: FRA
+
+  - id: R16-2
+    round: R16
+    home: CAN
+    away: MAR
+    neutral: false   # Canada anfitrion
+    venue: "Reliant Stadium, Houston"
+    date: "2026-07-04"
+    played: true          # confirmado vía WhoScored (game_id 1993367)
+    home_goals: 0
+    away_goals: 3
+    decided_by: "90"
+    winner: MAR
+
+  - id: R16-3
+    round: R16
+    home: BRA
+    away: NOR
+    neutral: true
+    venue: "MetLife Stadium, East Rutherford"
+    date: "2026-07-05"
+    played: true          # confirmado vía Sofascore
+    home_goals: 1
+    away_goals: 2
+    decided_by: "90"
+    winner: NOR
+
+  - id: R16-4
+    round: R16
+    home: MEX
+    away: ENG
+    neutral: false   # Mexico anfitrion, altitud (Estadio Azteca, renombrado Estadio Banorte)
+    venue: "Estadio Banorte, Ciudad de Mexico"
+    date: "2026-07-05"
+    played: true          # confirmado vía Sofascore
+    home_goals: 2
+    away_goals: 3
+    decided_by: "90"
+    winner: ENG
+
+  - id: R16-5
+    round: R16
+    home: POR
+    away: ESP
+    neutral: true
+    venue: "AT&T Stadium, Dallas"
+    date: "2026-07-06"
+    played: true          # confirmado vía Sofascore
+    home_goals: 0
+    away_goals: 1
+    decided_by: "90"
+    winner: ESP
+
+  - id: R16-6
+    round: R16
+    home: USA
+    away: BEL
+    neutral: false   # Estados Unidos anfitrion
+    venue: "Lumen Field, Seattle"
+    date: "2026-07-07"
+    played: true          # confirmado vía Sofascore
+    home_goals: 1
+    away_goals: 4
+    decided_by: "90"
+    winner: BEL
+
+  - id: R16-7
+    round: R16
+    home: ARG
+    away: EGY
+    neutral: true
+    venue: "Mercedes-Benz Stadium, Atlanta"
+    date: "2026-07-07"
+    played: true          # confirmado vía Sofascore
+    home_goals: 3
+    away_goals: 2
+    decided_by: "90"
+    winner: ARG
+
+  - id: R16-8
+    round: R16
+    home: SUI
+    away: COL
+    neutral: true
+    venue: "BC Place, Vancouver"
+    date: "2026-07-07"
+    played: true          # 0-0 en juego, Suiza gana 4-3 por penales (Sofascore)
+    home_goals: 0
+    away_goals: 0
+    decided_by: "pen"
+    winner: SUI
+
+  - id: QF-1
+    round: QF
+    home_from: R16-1
+    away_from: R16-2
+    neutral: true
+    date: "2026-07-09"
+    played: true          # Francia 2-0 Marruecos (Sofascore)
+    home_goals: 2
+    away_goals: 0
+    decided_by: "90"
+    winner: FRA
+
+  - id: QF-2
+    round: QF
+    home_from: R16-3
+    away_from: R16-4
+    neutral: true
+    date: "2026-07-11"
+    played: true          # Noruega 1-2 Inglaterra (Sofascore)
+    home_goals: 1
+    away_goals: 2
+    decided_by: "90"
+    winner: ENG
+
+  - id: QF-3
+    round: QF
+    home_from: R16-5
+    away_from: R16-6
+    neutral: true
+    date: "2026-07-10"
+    played: true          # España 2-1 Bélgica (Sofascore)
+    home_goals: 2
+    away_goals: 1
+    decided_by: "90"
+    winner: ESP
+
+  - id: QF-4
+    round: QF
+    home_from: R16-7
+    away_from: R16-8
+    neutral: true
+    date: "2026-07-12"
+    played: true          # Argentina 3-1 Suiza (Sofascore)
+    home_goals: 3
+    away_goals: 1
+    decided_by: "90"
+    winner: ARG
+
+  # Conectividad de semifinales confirmada vía Sofascore: la semi 1 es
+  # QF-1 (Francia) vs QF-3 (España); la semi 2 es QF-2 vs QF-4. (Corrige la
+  # adyacencia que antes estaba inferida sin confirmar.)
+  - id: SF-1
+    round: SF
+    home_from: QF-1
+    away_from: QF-3
+    neutral: true
+    venue: "AT&T Stadium, Dallas"
+    date: "2026-07-14"
+    played: true          # Francia 0-2 España (Sofascore)
+    home_goals: 0
+    away_goals: 2
+    decided_by: "90"
+    winner: ESP
+
+  - id: SF-2
+    round: SF
+    home_from: QF-2
+    away_from: QF-4
+    neutral: true
+    venue: "Mercedes-Benz Stadium, Atlanta"
+    date: "2026-07-15"
+    played: true          # Inglaterra 1-2 Argentina (Sofascore)
+    home_goals: 1
+    away_goals: 2
+    decided_by: "90"
+    winner: ARG
+
+  - id: F
+    round: F
+    home_from: SF-1
+    away_from: SF-2
+    neutral: true
+    venue: "MetLife Stadium, East Rutherford"
+    date: "2026-07-19"
+    played: true          # FINAL: España 1-0 Argentina (gol de Ferran Torres a los
+    home_goals: 1         # 106', en prórroga; asist. Nico Williams). Campeón: España.
+    away_goals: 0
+    decided_by: "et"
+    winner: ESP
+
+# Partido por el 3er puesto: lo juegan los PERDEDORES de las semis. "home" = el
+# que perdió SF-1 (Francia), "away" = el que perdió SF-2 (Inglaterra).
+# Resultado confirmado vía Sofascore: Francia 4-6 Inglaterra (Inglaterra 3ra).
+third_place:
+  loser_of: [SF-1, SF-2]
+  neutral: true
+  venue: "Hard Rock Stadium, Miami"
+  date: "2026-07-18"
+  played: true
+  home_goals: 4
+  away_goals: 6
+  decided_by: "90"

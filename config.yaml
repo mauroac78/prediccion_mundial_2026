@@ -1,0 +1,129 @@
+# =============================================================================
+# Config del modelo de predicción Mundial 2026
+# Todo lo que se puede tunear vive acá. No hardcodear parámetros en src/.
+# =============================================================================
+
+seed: 42  # semilla fija para reproducibilidad (numpy Generator + shootouts)
+
+# -----------------------------------------------------------------------------
+# Datos: de dónde salen los partidos histéricos usados para ajustar el modelo
+# -----------------------------------------------------------------------------
+data:
+  source: fbref                 # fbref | understat | sofascore | manual
+  lookback_months: 24            # ventana: eliminatorias + amistosos + Mundial actual
+  raw_dir: "data/raw"
+  cache_dir: "data/cache"
+  manual_csv_fallback: "data/manual_matches.csv"
+  # se usa si `source` falla o si no hay red; también se puede forzar con --source manual
+  force_manual: false
+
+  request:
+    trust_env: true              # false para ignorar HTTP_PROXY/HTTPS_PROXY del entorno
+    verify_ssl: true              # false solo si tenés un proxy corporativo con cert propio
+    ca_bundle: null               # ruta a .pem; sobreescribe REQUESTS_CA_BUNDLE si se define
+    proxy: null                   # ej. "http://usuario:pass@proxy:puerto"; sobreescribe env vars
+    rate_limit_seconds: 3.0       # espera mínima entre requests a la fuente
+    max_retries: 3
+    timeout_seconds: 20
+
+  # Ligas/temporadas por fuente para soccerdata. Los identificadores válidos
+  # dependen de la versión de soccerdata instalada: correr
+  # `python -c "import soccerdata as sd; print(sd.FBref.available_leagues)"`
+  # (con red) para confirmarlos antes de una corrida real.
+  fbref:
+    leagues: ["INT-World Cup"]
+    seasons: [2026]
+  understat:
+    leagues: ["INT-World Cup"]
+    seasons: [2026]
+
+# -----------------------------------------------------------------------------
+# Señal de ajuste: goles crudos, xG, o mezcla
+# -----------------------------------------------------------------------------
+# FBref NO expone xG para selecciones, pero Sofascore SÍ: correr
+# `python -m src.fetch_xg_sofascore --merge` baja el xG del Mundial 2026 y lo
+# inyecta en matches.parquet. Con eso, se midió (scripts/compare_xg.py) que
+# mode=blend baja el RPS del backtest ~2.4% y el log-loss del marcador exacto
+# ~19% frente a mode=goals -> por eso el default ahora es blend. En 'blend' el
+# código degrada solo a goles en los partidos sin xG (amistosos/eliminatorias
+# fuera del torneo), ver features.py. 'xg' puro requeriría xG en TODOS los
+# partidos (no disponible) y no debe usarse con la cobertura actual.
+signal:
+  mode: blend                    # xg | goals | blend
+  blend_weight_xg: 0.6            # peso del xG en la mezcla (1-w para goles reales), si mode=blend
+
+# -----------------------------------------------------------------------------
+# Núcleo Dixon-Coles con decaimiento temporal
+# -----------------------------------------------------------------------------
+model:
+  # xi y rho de acá son el DEFAULT/punto de partida; si tune.enabled=true,
+  # evaluate.py los recalibra por validación (minimizando RPS out-of-sample)
+  # y pisa estos valores al momento de ajustar.
+  xi_decay: 0.0018                # tasa de decaimiento diario: w_t = exp(-xi * dias)
+  rho: -0.13                      # corrección Dixon-Coles marcadores bajos (0-0,1-0,0-1,1-1)
+  lambda_reg: 0.0                  # regularización L2 de ataque/defensa (0 = sin shrinkage)
+  max_goals: 10                    # tope superior para la matriz de marcador (Poisson truncada)
+
+  tune:
+    enabled: true
+    xi_grid: [0.0, 0.0010, 0.0018, 0.0030]
+    rho_grid: [-0.15, -0.05, 0.0]
+    # lambda_reg encoge los ratings extremos hacia la media (evita defensas
+    # como la de México en -2.02 por muestra chica). 0 = sin regularización.
+    lambda_grid: [0.0, 0.002, 0.006, 0.015, 0.04]
+    n_time_folds: 5                # validación temporal expansiva (walk-forward), no k-fold aleatorio
+
+  home_advantage:
+    neutral_default: true          # partidos de Mundial: sin localía por default (cancha neutral)
+    overrides:                     # log-ventaja adicional para selecciones con condición especial
+      MEX: 0.35                    # Ciudad de México / altitud / Azteca
+      USA: 0.15                    # anfitrión, mayoría de sedes
+      CAN: 0.15                    # anfitrión
+
+  manual_adjustments_csv: "data/injuries.csv"   # bajas/suspensiones -> multiplicador de gol por partido
+
+# -----------------------------------------------------------------------------
+# Rondas eliminatorias: 90' + prórroga + penales
+# -----------------------------------------------------------------------------
+knockout:
+  extra_time_rate_scale: 0.3333   # lambda_ET = lambda_90 * este factor (30 min ~ 1/3 de 90')
+  penalty_base_prob: 0.50
+  penalty_strength_weight: 0.08    # cuánto pesa (ataque-defensa neto) en el sesgo de penales
+
+# -----------------------------------------------------------------------------
+# Importancia del partido (contexto que el rating de fuerza NO captura)
+# -----------------------------------------------------------------------------
+# El modelo mide fuerza (ataque/defensa) pero no sabe si el partido "importa".
+# Un partido por el 3er puesto o un grupo ya definido son intrascendentes:
+# defensas relajadas -> muchos más goles, y el favoritismo se aplana (cualquiera
+# puede ganar). Sin esto, el modelo predijo Francia-Inglaterra (3er puesto) como
+# un 1-0 cerrado a favor de Francia y salió 4-6 (RPS 0.49).
+#   goal_rate_mult   : multiplica la tasa de goles de AMBOS equipos.
+#   favoritism_compress: 0 = no cambia; 1 = empareja del todo (mueve lambda y mu
+#                        hacia su media geométrica, achicando la diferencia).
+# Son PRIORS razonados (no ajustados: hay 1 solo partido de 3er puesto en la
+# muestra); su efecto sobre ese partido se mide en scripts/compare_importance.py.
+match_importance:
+  enabled: true
+  levels:
+    normal:      {goal_rate_mult: 1.00, favoritism_compress: 0.00}
+    dead_rubber: {goal_rate_mult: 1.15, favoritism_compress: 0.20}  # grupo ya definido
+    third_place: {goal_rate_mult: 1.35, favoritism_compress: 0.35}  # partido por el 3er puesto
+  # Mapa ronda(bracket.yaml)/contexto -> nivel. Lo no listado = normal.
+  round_levels:
+    "Third place match": third_place
+
+# -----------------------------------------------------------------------------
+# Simulación Monte Carlo del cuadro completo
+# -----------------------------------------------------------------------------
+simulation:
+  n_simulations: 100000
+  bracket_file: "data/bracket.yaml"
+
+# -----------------------------------------------------------------------------
+# Salidas
+# -----------------------------------------------------------------------------
+output:
+  export_dir: "outputs"
+  csv_export: true
+  score_over_under_lines: [1.5, 2.5, 3.5]

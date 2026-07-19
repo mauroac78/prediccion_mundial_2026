@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*.parquet
+data/raw/*.csv
+data/cache/*.parquet
+outputs/*.csv
+outputs/*.png
+outputs/*.html
