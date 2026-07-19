@@ -1,0 +1,1362 @@
+league,season,game,team,player,jersey_number,pos,age,min,Performance_Gls,Performance_Ast,Performance_PK,Performance_PKatt,Performance_Sh,Performance_SoT,Performance_CrdY,Performance_CrdR,Performance_Fls,Performance_Fld,Performance_Off,Performance_Crs,Performance_TklW,Performance_Int,Performance_OG,Performance_PKwon,Performance_PKcon,game_id
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Alex Sandro,6,"DF,MF",35-149,9,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Alisson,1,GK,33-265,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Bruno Guimarães,8,CM,28-220,90,0,2,0,0,1,0,0,0,1,2,0,3,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Casemiro,5,DM,34-121,65,0,0,0,0,1,0,0,0,1,1,0,1,1,2,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Danilo,13,RB,34-344,90,0,0,0,0,0,0,1,0,3,0,0,1,0,2,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Douglas Santos,16,LB,32-094,81,0,0,0,0,1,0,0,0,0,0,0,0,1,2,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Endrick,19,FW,19-338,9,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Fabinho,17,"DF,MF",32-244,25,0,0,0,0,0,0,1,0,1,0,0,0,0,2,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Gabriel Magalhães,3,CB,28-187,90,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Gabriel Martinelli,22,"FW,MF",25-006,25,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Lucas Paquetá,20,CM,28-301,65,0,0,0,0,1,0,0,0,0,2,0,2,1,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Marquinhos,4,CB,32-041,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Matheus Cunha,9,FW,27-028,75,1,0,0,0,5,2,0,0,0,0,0,0,0,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Neymar,10,"FW,MF",34-139,15,0,0,0,0,1,1,0,0,0,1,0,4,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Rayan,26,FW,19-325,81,0,1,0,0,2,1,0,0,1,1,0,1,2,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,BRA,Vinicius Júnior,7,FW,25-347,90,2,0,0,0,8,5,0,0,1,3,1,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Andy Robertson,3,LB,32-105,45,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Angus Gunn,1,GK,30-153,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Anthony Ralston,24,DF,27-220,9,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Ben Gannon-Doak,17,AM,20-225,81,0,0,0,0,2,0,0,0,1,0,0,1,1,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Ché Adams,10,"FW,MF",29-346,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Findlay Curtis,25,MF,19-266,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Jack Hendry,13,CB,31-048,90,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,John McGinn,7,AM,31-249,89,0,0,0,0,0,0,0,0,0,4,0,5,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Kenny McLean,23,DM,34-167,90,0,0,0,0,1,0,0,0,0,1,0,1,0,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Kieran Tierney,6,"DF,MF",29-019,45,0,0,0,0,1,0,0,0,1,1,0,5,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Lawrence Shankland,20,FW,30-318,89,0,0,0,0,2,0,0,0,1,1,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Lewis Ferguson,19,DM,26-304,90,0,0,0,0,2,1,0,0,2,1,0,6,2,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Nathan Patterson,22,RB,24-251,81,0,0,0,0,0,0,0,0,1,0,0,0,2,1,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Ryan Christie,11,"FW,MF",31-122,9,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Scott McKenna,26,CB,29-224,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Scotland-Brazil,SCO,Scott McTominay,4,AM,29-198,90,0,0,0,0,4,3,0,0,1,0,0,0,1,0,0,,,0ef71ab6
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Ali Ahmed,20,LW,25-257,57,0,0,0,0,1,1,0,0,0,2,0,1,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Alistair Johnston,2,RB,27-259,90,0,0,0,0,2,1,0,0,2,1,0,3,0,3,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Cyle Larin,9,FW,31-068,57,0,0,0,0,1,1,1,0,0,0,3,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Derek Cornelius,13,CB,28-211,90,0,0,0,0,2,0,0,0,2,1,0,0,1,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Jacob Shaffelburg,14,MF,26-210,8,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Jonathan David,10,FW,26-161,90,0,0,0,0,2,0,0,0,0,3,0,1,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Liam Millar,11,"FW,MF",26-270,33,0,0,0,0,1,0,1,0,1,1,0,4,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Luc De Fougerolles,4,CB,20-255,90,0,0,0,0,1,1,0,0,3,2,0,0,1,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Mathieu Choinière,6,CM,27-137,57,0,0,0,0,0,0,0,0,1,1,0,4,1,2,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Maxime Crépeau,16,GK,32-044,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Nathan Saliba,25,CM,22-137,90,0,1,0,0,0,0,0,0,2,0,0,1,2,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Promise David,24,FW,24-356,16,1,0,0,0,3,3,0,0,0,0,0,0,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Richie Laryea,22,LB,31-168,82,0,0,0,0,0,0,0,0,2,5,0,0,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Stephen Eustáquio,7,MF,29-185,33,0,0,0,0,0,0,0,0,0,0,0,8,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Tajon Buchanan,17,RW,27-136,74,0,0,0,0,0,0,0,0,0,3,0,1,1,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,CAN,Tani Oluwaseyi,12,FW,26-040,33,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Breel Embolo,7,FW,29-130,84,0,1,0,0,2,2,0,0,3,4,0,0,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Cedric Itten,26,"FW,MF",29-179,6,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Christian Fassnacht,16,"FW,MF",32-225,6,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Dan Ndoye,11,"FW,MF",25-242,11,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Djibril Sow,15,RW,29-138,73,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Granit Xhaka,10,CM,33-270,90,0,0,0,0,1,0,1,0,0,2,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Gregor Kobel,1,GK,28-200,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Johan Manzambi,9,FW,20-253,84,1,1,0,0,2,1,0,0,1,1,1,1,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Luca Jaquez,25,RB,23-022,73,0,0,0,0,0,0,0,0,3,1,0,2,0,1,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Manuel Akanji,5,CB,30-340,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Michel Aebischer,20,MF,29-169,17,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Nico Elvedi,4,CB,29-267,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Remo Freuler,8,CM,34-070,90,0,0,0,0,0,0,0,0,2,1,0,0,1,2,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Ricardo Rodríguez,13,LB,33-303,90,0,0,0,0,0,0,0,0,3,1,0,0,2,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Ruben Vargas,17,LW,27-323,79,1,0,0,0,1,1,0,0,3,0,0,2,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-24 Switzerland-Canada,SUI,Silvan Widmer,3,"DF,MF",33-111,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,199a57aa
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Aurélien Tchouaméni,8,DM,26-150,90,0,1,0,0,1,0,1,0,3,0,0,1,7,2,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Bradley Barcola,12,"FW,MF",23-297,26,0,1,0,0,0,0,0,0,1,0,0,1,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Dayot Upamecano,4,CB,27-242,75,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Désiré Doué,20,AM,21-023,90,1,0,0,0,4,3,0,0,0,1,0,0,1,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Ibrahima Konaté,15,DF,27-032,15,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Jean-Philippe Mateta,22,FW,28-363,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Jules Koundé,5,RB,27-226,86,0,0,0,0,0,0,0,0,1,1,0,0,3,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Kylian Mbappé,10,FW,27-188,86,0,2,0,0,4,2,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Malo Gusto,2,"DF,MF",23-038,4,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Manu Koné,6,DM,25-040,90,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Maxence Lacroix,26,CB,26-081,90,0,0,0,0,0,0,0,0,2,0,1,0,1,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Michael Olise,11,AM,24-196,64,0,0,0,0,3,0,0,0,0,2,0,1,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Mike Maignan,16,GK,30-358,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Ousmane Dembélé,7,AM,29-042,64,3,0,0,0,3,3,0,0,0,0,1,3,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Rayan Cherki,24,"FW,MF",22-313,26,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,FRA,Theo Hernández,19,LB,28-263,90,0,0,0,0,2,0,0,0,2,3,0,2,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Andreas Schjelderup,21,FW,22-025,82,0,1,0,0,0,0,0,0,2,1,0,1,1,3,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Antonio Nusa,20,"FW,MF",21-070,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Egil Selvik,13,GK,28-331,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Fredrik André Bjørkan,15,LB,27-309,45,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Fredrik Aursnes,14,RB,30-198,90,0,0,0,0,1,0,0,0,1,0,0,2,5,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Henrik Falchener,25,CB,23-049,65,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Jens Petter Hauge,23,"DF,FW",26-257,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Jørgen Strand Larsen,11,FW,26-140,90,0,0,0,1,2,1,0,0,0,2,1,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Kristian Thorstvedt,18,CM,27-105,45,0,0,0,0,1,1,0,0,2,1,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Leo Østigård,4,CB,26-210,90,0,0,0,0,1,0,0,0,1,0,0,0,2,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Marcus Pedersen,16,"DF,MF",25-345,45,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Morten Thorsby,2,MF,30-052,45,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Oscar Bobb,22,FW,22-349,82,0,0,0,0,2,1,0,0,1,3,0,1,0,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Patrick Berg,6,DM,28-214,90,0,0,0,0,1,0,1,0,1,0,0,5,0,1,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Sondre Langås,24,DF,25-144,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-26 Norway-France,NOR,Thelo Aasgaard,19,CM,24-055,90,1,0,0,0,2,1,0,0,0,3,0,0,1,3,0,,,1bcdcfc8
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Achraf Hakimi,2,RB,27-227,90,0,0,0,0,2,0,0,0,0,3,0,5,0,1,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Ayoube Amaimouni,21,MF,21-201,7,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Ayyoub Bouaddi,6,DM,18-260,90,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Azzedine Ounahi,8,AM,26-061,89,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Bilal El Khannouss,23,AM,22-040,83,0,0,0,0,2,1,0,0,0,1,0,2,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Brahim Díaz,10,AM,26-320,83,0,1,0,0,1,0,0,0,1,2,0,2,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Chadi Riad,18,CB,23-002,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Chemsdine Talbi,7,MF,21-041,7,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Ismael Saibari,11,FW,25-142,83,1,0,0,0,2,1,0,0,0,0,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Issa Diop,14,CB,29-161,90,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Neil El Aynaoui,24,DM,24-352,90,0,0,0,0,1,0,0,0,2,0,0,0,3,3,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Noussair Mazraoui,3,LB,28-217,90,0,0,0,0,0,0,0,0,1,2,0,1,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Samir El Mourabet,15,MF,20-256,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Soufiane Rahimi,9,FW,30-017,7,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,MAR,Yassine Bounou,1,GK,35-075,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Andy Robertson,3,LB,32-100,90,0,0,0,0,0,0,1,0,1,0,0,2,0,1,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Angus Gunn,1,GK,30-148,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Anthony Ralston,24,DF,27-215,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Ben Gannon-Doak,17,MF,20-220,31,0,0,0,0,0,0,0,0,2,0,0,3,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Ché Adams,10,FW,29-341,70,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Grant Hanley,5,CB,34-211,90,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Jack Hendry,13,CB,31-043,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,John McGinn,7,RW,31-244,88,0,0,0,0,1,0,0,0,2,2,0,2,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Kenny McLean,23,"DF,MF",34-162,20,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Kieran Tierney,6,LW,29-014,59,0,0,0,0,1,0,0,0,2,1,0,2,1,2,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Lewis Ferguson,19,DM,26-299,90,0,0,0,0,0,0,0,0,2,3,0,2,4,2,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Lyndon Dykes,9,"FW,MF",30-255,20,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Nathan Patterson,22,RB,24-246,88,0,0,0,0,0,0,0,0,0,0,0,1,0,2,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Ross Stewart,14,FW,29-343,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Ryan Christie,11,AM,31-117,70,0,0,0,0,1,0,0,0,0,0,0,0,1,2,0,,,2a469714
+INT-World Cup,2026,2026-06-19 Scotland-Morocco,SCO,Scott McTominay,4,AM,29-193,90,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,,,2a469714
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Andrés Gómez,26,MF,23-278,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Camilo Vargas,12,GK,37-100,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Cucho,19,"FW,MF",27-058,11,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Daniel Muñoz,2,RB,30-022,90,1,0,0,0,1,1,0,0,1,1,1,1,0,3,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Davinson Sánchez,23,CB,30-005,90,0,0,0,0,1,0,0,0,1,0,0,0,1,1,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Gustavo Puerta,14,CM,22-329,79,0,1,0,0,1,0,0,0,2,0,0,1,0,1,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,James Rodríguez,10,FW,34-340,71,0,0,0,0,2,1,0,0,0,0,0,4,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Jaminton Campaz,21,"FW,MF",26-024,19,1,0,0,0,2,1,0,0,0,1,0,1,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Jefferson Lerma,16,DM,31-235,90,0,0,0,0,3,0,0,0,2,2,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Jhon Arias,11,CM,28-269,89,0,0,0,0,2,0,0,0,1,0,0,3,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Jhon Lucumí,3,CB,27-356,90,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Johan Mojica,17,LB,33-300,90,0,0,0,0,1,0,1,0,1,1,0,2,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Kevin Castaño,5,MF,25-261,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Luis Díaz,7,FW,29-155,89,1,1,0,0,2,1,0,0,0,5,1,2,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Luis Suárez,25,FW,28-197,79,0,0,0,0,0,0,0,0,0,3,1,0,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,COL,Richard Ríos,6,MF,26-015,11,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Abbosbek Fayzullayev,22,RM,22-257,76,1,0,0,0,1,1,0,0,1,2,0,6,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Abdukodir Khusanov,2,CB,22-108,90,0,0,0,0,0,0,1,0,3,0,0,0,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Abdulla Abdullaev,18,CB,28-289,90,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Akmal Mozgovoy,6,CM,27-076,90,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Azizbek Amonov,20,FW,28-230,14,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Bekhruz Karimov,24,RB,18-314,90,0,0,0,0,2,0,0,0,3,0,0,1,1,3,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Dostonbek Khamdamov,17,MF,29-328,45,0,0,0,0,2,0,0,0,0,0,0,2,2,2,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Eldor Shomurodov,14,FW,30-353,89,0,0,0,0,1,1,0,0,3,2,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Farrukh Sayfiev,4,"DF,MF",35-151,45,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Igor Sergeev,21,FW,33-048,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Jakhongir Urozov,26,DF,22-150,14,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Oston Urunov,11,LM,25-180,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Otabek Shukurov,7,CM,29-360,90,0,0,0,0,0,0,0,0,0,2,0,1,1,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Rustam Ashurmatov,5,CB,29-345,76,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Sherzod Nasrullaev,13,LB,27-329,45,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-17 Uzbekistan-Colombia,UZB,Utkir Yusupov,1,GK,35-164,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,3329959e
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Abdülkerim Bardakcı,14,CB,31-291,90,0,0,0,0,1,0,0,0,0,1,0,0,3,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Arda Güler,8,RM,21-120,90,1,0,0,0,1,1,0,0,3,2,1,1,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Barış Alper Yılmaz,21,FW,26-033,89,1,1,0,0,1,1,0,0,2,1,1,1,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Can Uzun,26,MF,20-226,7,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Eren Elmalı,13,LB,25-353,90,0,0,0,0,0,0,0,0,0,1,0,1,1,2,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Kaan Ayhan,22,"DF,MF",31-227,3,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Kenan Yıldız,11,LM,21-052,83,0,0,0,0,2,0,0,0,1,2,0,0,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Mert Müldür,18,DF,27-083,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Orkun Kökçü,6,CM,25-178,87,0,1,0,0,2,0,0,0,2,1,0,1,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Ozan Kabak,15,CB,26-092,90,0,0,0,0,0,0,0,0,3,0,0,1,2,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Oğuz Aydın,24,RB,25-241,89,0,0,0,0,0,0,0,0,0,2,0,3,6,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Salih Özcan,5,CM,28-165,90,0,0,0,0,0,0,0,0,2,1,0,1,1,4,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Uğurcan Çakır,23,GK,30-081,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Zeki Çelik,2,CB,29-128,83,0,0,0,0,0,0,0,0,0,0,0,1,3,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,Çağlar Söyüncü,4,DF,30-033,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,TUR,İrfan Can Kahveci,17,MF,30-345,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Alejandro Zendejas,26,"FW,MF",28-138,14,0,0,0,0,1,0,0,0,1,0,0,1,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Alex Freeman,16,DF,21-320,14,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Auston Trusty,6,LB,27-317,90,1,0,0,0,3,2,0,0,2,0,0,1,1,4,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Brenden Aaronson,11,AM,25-246,76,0,0,0,0,3,1,0,0,2,1,0,1,1,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Christian Pulisic,10,"FW,MF",27-280,33,0,0,0,0,3,2,0,0,0,3,1,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Gio Reyna,7,AM,23-224,75,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Joe Scally,23,RB,23-176,76,0,0,0,0,0,0,0,0,0,1,1,4,1,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Malik Tillman,17,"FW,MF",24-028,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Mark McKenzie,22,CB,27-120,90,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Matt Turner,1,GK,32-001,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Miles Robinson,12,CB,29-103,90,0,0,0,0,1,0,0,0,2,0,0,0,1,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Ricardo Pepi,9,FW,23-167,90,0,0,0,0,2,0,0,0,1,2,1,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Sebastian Berhalter,14,DM,25-046,90,1,1,0,0,1,1,1,0,3,4,0,8,0,2,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Sergiño Dest,2,"DF,MF",25-234,15,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Timothy Weah,21,AM,26-123,57,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,,,358fd0fc
+INT-World Cup,2026,2026-06-25 Türkiye-United States,USA,Weston McKennie,8,DM,27-301,85,0,0,0,0,3,1,0,0,1,0,0,2,2,1,0,,,358fd0fc
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Alexis Vega,10,"FW,MF",28-198,12,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Armando González,14,FW,23-052,15,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Brian Gutiérrez,26,AM,22-359,65,0,0,0,0,4,0,1,0,2,1,0,2,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,César Montes,3,CB,29-107,89,0,0,0,0,0,0,0,1,2,1,0,1,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Edson Álvarez,4,"DF,MF",28-230,15,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Erik Lira,6,DM,26-034,75,0,1,0,0,0,0,0,0,0,2,0,0,2,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Gilberto Mora,19,MF,17-240,25,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Israel Reyes,15,RB,26-019,90,0,0,0,0,1,0,0,0,0,0,0,2,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Jesús Gallardo,23,LB,31-300,90,0,0,0,0,2,0,0,0,1,0,0,0,0,3,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Johan Vásquez,5,CB,27-232,90,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Julián Quiñones,16,LW,29-079,78,1,0,0,0,5,2,0,0,1,2,0,1,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Luis Chávez,24,MF,30-147,25,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Raúl Jiménez,9,FW,35-037,75,1,0,0,0,4,2,0,0,1,0,1,0,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Raúl Rangel,1,GK,26-106,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Roberto Alvarado,25,RW,27-277,90,0,1,0,0,0,0,0,0,2,2,0,4,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,MEX,Álvaro Fidalgo,8,AM,29-063,65,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Aubrey Modiba,6,LB,30-324,76,0,0,0,0,1,1,0,0,2,2,1,2,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Evidence Makgopa,17,FW,26-006,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Ime Okon,21,CB,22-111,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Iqraam Rayners,15,FW,30-174,75,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Jayden Adams,23,CM,25-037,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Khuliso Mudau,20,RB,31-046,90,0,0,0,0,0,0,0,0,2,3,0,1,3,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Lyle Foster,9,FW,25-281,55,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Mbekezeli Mbokazi,14,CB,20-265,90,0,0,0,0,1,1,0,0,1,3,0,2,1,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Nkosinathi Sibisi,19,CB,30-262,90,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Oswin Appollis,7,MF,24-290,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Ronwen Williams,1,GK,34-141,90,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Sphephelo Sithole,13,CM,27-100,49,0,0,0,0,0,0,0,1,3,0,0,0,0,1,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Teboho Mokoena,4,CM,29-138,90,0,0,0,0,0,0,1,0,1,2,0,2,0,2,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Thalente Mbatha,5,MF,26-087,35,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,3c1e3816
+INT-World Cup,2026,2026-06-11 Mexico-South Africa,RSA,Themba Zwane,11,"FW,MF",36-312,23,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,,,3c1e3816
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Aiden O'Neill,13,DM,27-364,90,0,0,0,0,1,0,0,0,1,2,0,5,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Ajdin Hrustic,10,MF,29-363,47,0,0,0,0,2,0,0,0,1,0,0,5,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Alessandro Circati,3,CB,22-266,120,0,0,0,0,1,0,0,0,1,2,0,1,2,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Awer Mabil,11,"FW,MF",30-291,30,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Aziz Behich,16,DM,35-199,120,0,0,0,0,1,1,0,0,0,2,0,4,2,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Connor Metcalfe,8,AM,26-240,90,0,0,0,0,2,0,0,0,1,0,0,1,1,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Cristian Volpato,20,AM,22-230,73,0,0,0,0,2,0,0,0,0,1,0,3,1,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Harry Souttar,19,CB,27-254,120,0,0,0,0,0,0,0,0,4,0,0,0,0,2,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Jackson Irvine,22,DM,33-118,120,0,0,0,0,1,0,0,0,1,2,0,0,1,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Jordy Bos,5,DM,23-247,45,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Kai Trewin,15,"DF,MF",25-046,75,0,0,0,0,1,0,0,0,0,1,0,2,0,2,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Lucas Herrington,25,CB,18-301,120,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Mathew Ryan,1,GK,34-086,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Mo Touré,9,FW,22-099,47,0,0,0,0,2,0,0,0,1,1,0,1,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Nestory Irankunda,17,FW,20-144,73,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Patrick Beach,18,GK,22-331,118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,AUS,Paul Okon-Engstler,24,MF,21-160,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Emam Ashour,8,RW,28-133,120,1,0,0,0,5,1,0,0,1,5,0,0,0,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Haissem Hassan,12,MF,24-145,54,0,0,0,0,1,0,1,0,1,0,0,7,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Hamdy Fathy,14,CM,31-277,66,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Hamza Abdelkarim,9,FW,18-183,15,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Hossam Abdelmaguid,4,DF,25-064,54,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Karim Hafez,15,LB,30-113,79,0,1,0,0,0,0,0,0,0,1,0,1,1,2,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Mahmoud Saber,21,MF,24-338,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Marwan Attia,19,CM,27-325,119,0,0,0,0,3,0,0,0,1,0,0,3,1,1,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Mohamed Hany,3,RB,30-159,120,0,0,0,0,0,0,0,0,1,0,0,5,0,1,1,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Mohamed Salah,10,FW,34-018,120,0,0,0,0,2,1,0,0,0,3,1,5,0,2,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Mostafa Shobeir,23,GK,26-049,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Mostafa Ziko,11,FW,29-067,66,0,0,0,0,0,0,0,0,2,1,1,0,2,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Omar Marmoush,22,LW,27-146,105,0,0,0,0,2,0,0,0,0,0,0,2,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Ramy Rabia,5,CB,33-044,120,0,0,0,0,1,1,0,0,1,1,0,0,1,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Trézéguet,7,"FW,MF",31-275,41,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,3ccca695
+INT-World Cup,2026,2026-07-03 Australia-Egypt,EGY,Yasser Ibrahim,2,CB,33-143,120,0,0,0,0,0,0,1,0,4,1,0,0,1,0,0,,,3ccca695
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Anthony Gordon,18,AM,25-119,64,0,0,0,0,1,1,0,0,1,3,0,1,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Bukayo Saka,7,"FW,MF",24-291,26,0,0,0,0,2,1,0,0,0,3,1,1,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Declan Rice,4,DM,27-160,90,0,0,0,0,3,0,1,0,1,0,0,12,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Djed Spence,25,LB,25-318,65,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Eberechi Eze,21,"FW,MF",27-359,17,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Elliot Anderson,8,DM,23-229,73,0,0,0,0,4,0,0,0,2,3,0,0,3,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Ezri Konsa,2,CB,28-243,90,0,0,0,0,0,0,0,0,2,2,0,0,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Harry Kane,9,FW,32-330,90,0,0,0,0,3,1,0,0,1,2,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Jordan Pickford,1,GK,32-108,90,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Jude Bellingham,10,AM,22-359,73,0,0,0,0,1,0,0,0,2,0,1,1,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Marc Guéhi,6,CB,25-345,90,0,0,0,0,1,0,0,0,2,7,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Marcus Rashford,11,"FW,MF",28-235,8,0,0,0,0,0,0,0,0,2,0,0,4,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Morgan Rogers,17,"FW,MF",23-332,17,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Nico O'Reilly,3,"DF,MF",21-094,25,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Noni Madueke,20,AM,24-105,82,0,0,0,0,2,0,0,0,0,1,0,5,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,ENG,Reece James,24,RB,26-197,90,0,0,0,0,0,0,0,0,0,0,0,4,0,1,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Abdul Fatawu Issahaku,7,"FW,MF",22-107,25,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Abdul Rahman Baba,17,"DF,MF",31-356,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Antoine Semenyo,11,LW,26-167,90,0,0,0,0,0,0,0,0,3,0,1,1,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Benjamin Asare,16,GK,33-345,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Caleb Yirenkyi,3,AM,20-159,90,0,0,0,0,0,0,0,0,3,2,0,0,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Gideon Mensah,14,LB,27-340,90,0,0,0,0,0,0,0,0,2,1,0,0,3,2,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Iñaki Williams,19,RW,32-008,65,0,0,0,0,0,0,1,0,2,0,1,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Jerome Opoku,18,CB,27-252,90,0,0,0,0,0,0,0,0,1,3,0,0,1,1,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Jonas Adjetey,4,CB,22-192,90,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Jordan Ayew,9,FW,34-285,66,0,0,0,0,0,0,0,0,4,3,0,2,2,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Kojo Peprah Oppong,21,DF,22-019,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Kwasi Sibo,8,AM,27-364,90,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Marvin Senaya,26,RB,25-146,86,0,0,0,0,1,0,0,0,2,2,0,2,5,2,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Prince Kwabena Adu,25,FW,22-273,23,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,3dac8725
+INT-World Cup,2026,2026-06-23 England-Ghana,GHA,Thomas Partey,5,DM,33-010,90,0,0,0,0,0,0,0,0,1,1,0,0,4,2,0,,,3dac8725
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Alisson,1,GK,33-260,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Bruno Guimarães,8,CM,28-215,80,0,0,0,0,0,0,0,0,1,2,0,0,3,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Casemiro,5,DM,34-116,90,0,0,0,0,0,0,0,0,2,2,0,0,3,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Danilo,13,RB,34-339,90,0,0,0,0,0,0,0,0,2,0,1,1,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Danilo Santos,18,MF,25-051,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Douglas Santos,16,LB,32-089,90,0,0,0,0,1,0,1,0,2,1,1,0,1,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Endrick,19,FW,19-333,27,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Gabriel Magalhães,3,CB,28-182,90,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Gabriel Martinelli,22,"FW,MF",25-001,27,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Lucas Paquetá,20,CM,28-296,63,0,1,0,0,0,0,0,0,1,0,0,0,1,3,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Marquinhos,4,CB,32-036,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Matheus Cunha,9,FW,27-023,63,2,0,0,0,2,2,0,0,0,1,1,1,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Raphinha,11,FW,29-187,39,0,0,0,0,1,1,0,0,1,0,2,5,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Rayan,26,MF,19-320,51,0,0,0,0,0,0,0,0,2,2,0,1,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Vinicius Júnior,7,FW,25-342,80,1,1,0,0,3,2,0,0,0,1,2,1,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,BRA,Éderson Silva,2,MF,26-347,10,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Carlens Arcus,2,DM,29-356,45,0,0,0,0,0,0,1,0,2,1,2,0,2,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Danley Jean-Jacques,17,DM,26-030,90,0,0,0,0,0,0,1,0,1,0,0,0,1,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Derrick Etienne,7,"FW,MF",29-206,10,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Dominique Simon,25,MF,25-325,45,0,0,0,0,1,1,0,0,1,0,0,0,1,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Frantzdy Pierrot,20,FW,31-082,45,0,0,0,0,0,0,1,0,1,2,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Hannes Delcroix,5,CB,27-111,90,0,0,0,0,0,0,0,0,0,1,0,0,0,3,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Jean-Kevin Duverne,22,CB,28-342,90,0,0,0,0,1,0,0,0,1,1,1,1,1,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Jean-Ricner Bellegarde,10,DM,27-357,80,0,0,0,0,0,0,0,0,0,1,0,4,0,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Johny Placide,1,GK,38-141,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Josué Casimir,21,AM,24-268,62,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Lenny Joseph,16,"FW,MF",25-250,20,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Louicius Deedson,11,MF,25-128,28,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Martin Expérience,8,DM,27-102,90,0,0,0,0,0,0,0,0,3,3,0,1,4,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Ricardo Adé,4,CB,36-029,90,0,0,0,0,2,1,0,0,3,1,0,0,1,1,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Ruben Providence,15,AM,24-347,70,0,0,0,0,1,0,0,0,0,2,0,2,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-19 Brazil-Haiti,HAI,Wilson Isidor,18,"FW,MF",25-296,45,0,0,0,0,2,1,0,0,0,1,0,0,0,0,0,,,48cce92a
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Aymeric Laporte,14,CB,32-030,90,0,0,0,0,0,0,0,0,1,1,0,0,0,3,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Dani Olmo,10,"FW,MF",28-050,31,0,0,0,0,1,0,0,0,1,2,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Fabián Ruiz Peña,8,MF,30-084,31,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Ferrán Torres,7,"FW,MF",26-117,15,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Lamine Yamal,19,FW,18-348,75,0,0,0,0,1,0,0,0,0,1,1,3,1,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Marc Cucurella,24,LB,27-339,90,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Marcos Llorente,5,RB,31-147,90,0,1,0,0,0,0,0,0,1,0,0,2,3,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Mikel Merino,6,CM,30-004,59,0,0,0,0,0,0,0,0,2,1,0,0,0,3,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Mikel Oyarzabal,21,FW,29-066,75,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Nico Williams,17,MF,23-349,15,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Pau Cubarsí,22,CB,19-155,90,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Pedri,20,CM,23-213,59,0,0,0,0,0,0,0,0,1,3,0,1,1,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Rodri,16,DM,30-004,90,0,0,0,0,0,0,0,0,3,0,0,0,4,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Unai Simón,23,GK,29-015,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Yéremy Pino,11,"FW,MF",23-249,25,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,ESP,Álex Baena,15,FW,24-341,65,1,0,0,0,1,1,1,0,4,0,0,6,1,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Agustín Canobbio,14,FW,27-268,89,0,0,0,0,1,0,0,1,3,4,1,2,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Brian Rodríguez,18,"FW,MF",26-037,21,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Darwin Núñez,9,FW,27-002,90,0,0,0,0,1,0,0,0,0,1,2,1,0,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Federico Valverde,8,CM,27-339,56,0,0,0,0,0,0,0,0,0,0,0,1,2,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Federico Viñas,21,FW,27-361,34,0,0,0,0,1,0,0,0,3,2,0,0,2,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Fernando Muslera,23,GK,40-010,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Guillermo Varela,13,RB,33-094,90,0,0,0,0,0,0,1,0,0,1,0,1,0,2,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Juan Manuel Sanabria,25,LB,26-089,69,0,0,0,0,0,0,1,0,1,0,0,2,4,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Manuel Ugarte,5,DM,25-076,44,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Mathías Olivera,16,CB,28-238,90,0,0,0,0,0,0,0,0,2,0,0,1,4,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Maxi Araújo,20,FW,26-131,90,0,0,0,0,0,0,0,0,0,3,2,5,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Nicolás De La Cruz,7,MF,29-025,46,0,0,0,0,1,1,1,0,2,1,0,0,0,1,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Rodrigo Bentancur,6,CM,29-001,90,0,0,0,0,1,0,0,0,3,2,0,2,2,3,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Sebastián Cáceres,3,CB,26-312,90,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,48dd64d5
+INT-World Cup,2026,2026-06-26 Uruguay-Spain,URU,Sergio Rochet,1,GK,33-095,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,48dd64d5
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Amar Dedić,7,RB,23-304,90,0,0,0,0,1,1,1,0,3,2,0,0,1,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Amar Memić,15,RW,25-149,90,0,0,0,0,1,1,0,0,2,1,0,2,1,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Amir Hadžiahmetović,16,MF,29-102,6,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Benjamin Tahirovic,6,CM,23-107,62,0,0,0,0,0,0,0,0,3,0,0,0,0,2,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Edin Džeko,11,FW,40-093,63,0,0,0,0,2,0,1,0,1,2,0,0,0,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Ermedin Demirović,10,FW,28-085,84,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Ermin Mahmić,26,MF,21-096,1,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Esmir Bajraktarevic,20,MF,21-100,27,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Ivan Bašić,13,MF,24-049,28,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Ivan Šunjić,14,CM,29-252,84,0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Jovo Lukić,25,FW,27-202,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Kerim Alajbegović,19,LW,18-270,89,0,0,0,0,0,0,0,0,1,1,0,5,0,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Nikola Katić,18,CB,29-251,90,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Nikola Vasilj,1,GK,30-198,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Sead Kolašinac,5,LB,32-363,90,0,0,0,0,0,0,0,0,2,1,0,1,0,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,BIH,Tarik Muharemovic,4,CB,23-110,79,0,0,0,0,0,0,0,1,3,0,0,0,0,3,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Breel Embolo,7,FW,29-124,88,0,1,0,0,1,0,0,0,1,4,2,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Cedric Itten,26,"FW,MF",29-173,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Dan Ndoye,11,FW,25-236,70,0,0,0,0,4,2,0,0,1,2,1,4,1,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Djibril Sow,15,MF,29-132,20,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Fabian Rieder,22,CM,24-122,70,0,0,0,0,0,0,0,0,0,2,0,1,2,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Granit Xhaka,10,DM,33-264,90,1,0,1,1,2,1,0,0,1,2,0,1,2,1,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Gregor Kobel,1,GK,28-194,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Johan Manzambi,9,MF,20-247,20,2,0,0,0,2,2,0,0,0,0,0,1,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Luca Jaquez,25,DF,23-016,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Manuel Akanji,5,CB,30-334,90,0,0,0,0,0,0,0,0,0,2,0,0,3,2,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Michel Aebischer,20,FW,29-163,70,0,0,0,0,1,0,0,0,1,1,0,4,1,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Nico Elvedi,4,CB,29-261,90,0,0,0,0,0,0,1,0,1,2,0,0,0,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Remo Freuler,8,CM,34-064,90,0,0,0,0,1,0,0,0,0,0,0,0,2,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Ricardo Rodríguez,13,LB,33-297,90,0,0,0,0,0,0,0,0,1,0,0,4,2,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Ruben Vargas,17,"FW,MF",27-317,20,1,1,0,0,2,2,0,0,0,0,0,4,1,0,0,,,5134daab
+INT-World Cup,2026,2026-06-18 Switzerland-Bosnia–Herz,SUI,Silvan Widmer,3,RB,33-105,85,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,,,5134daab
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Aaron Wan-Bissaka,2,RB,28-217,90,0,0,0,0,0,0,0,0,0,1,1,1,0,1,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Arthur Masuaku,26,LB,32-236,88,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Axel Tuanzebe,4,CB,28-229,90,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Brian Cipenga,9,FW,28-112,75,1,0,0,0,3,1,0,0,2,1,1,2,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Chancel Mbemba,22,CB,31-327,90,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Edo Kayembe,25,MF,28-028,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Fiston Mayele,19,FW,32-007,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Joris Kayembe,12,"DF,FW",31-327,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Lionel Mpasi,1,GK,31-334,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Meschak Elia,13,"FW,MF",28-329,27,0,0,0,0,1,1,0,0,2,0,0,2,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Nathanaël Mbuku,7,FW,24-107,63,0,0,0,0,1,0,0,0,0,3,0,5,1,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Ngal'Ayel Mukau,6,CM,21-240,75,0,0,0,0,0,0,0,0,3,2,1,0,1,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Noah Sadiki,14,CM,21-196,90,0,0,0,0,0,0,1,0,1,0,0,0,1,1,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Samuel Moutoussamy,8,DM,29-323,88,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Theo Bongonda,10,"FW,MF",30-223,15,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,COD,Yoane Wissa,20,FW,29-301,90,0,0,0,0,2,0,0,0,0,2,1,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Anthony Gordon,18,"FW,MF",25-127,30,0,2,0,0,1,0,0,0,1,0,0,3,0,2,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Bukayo Saka,7,"FW,MF",24-299,30,0,0,0,0,0,0,0,0,0,0,0,4,2,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Declan Rice,4,DM,27-168,89,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Djed Spence,25,RB,25-326,69,0,0,0,0,0,0,0,0,0,2,0,3,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Eberechi Eze,21,"FW,MF",28-002,21,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Elliot Anderson,8,DM,23-237,90,0,0,0,0,1,0,0,0,0,1,0,1,2,1,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Ezri Konsa,2,CB,28-251,90,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Harry Kane,9,FW,32-338,90,2,0,0,0,5,3,0,0,0,2,0,0,0,1,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,John Stones,5,DF,32-034,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Jordan Pickford,1,GK,32-116,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Jude Bellingham,10,AM,23-002,90,0,0,0,0,3,3,1,0,2,1,0,4,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Marc Guéhi,6,CB,25-353,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Marcus Rashford,11,AM,28-243,60,0,0,0,0,3,1,0,0,2,1,0,4,1,0,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Nico O'Reilly,3,LB,21-102,90,0,0,0,0,1,0,0,0,3,1,0,2,0,2,0,,,520a5665
+INT-World Cup,2026,2026-07-01 England-Congo DR,ENG,Noni Madueke,20,AM,24-113,60,0,0,0,0,2,0,0,0,1,1,0,10,2,1,0,,,520a5665
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Aiden O'Neill,13,CM,27-350,90,0,0,0,0,0,0,0,0,0,4,0,1,0,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Alessandro Circati,3,CB,22-252,90,0,0,0,0,1,0,1,0,2,1,0,1,3,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Cameron Burgess,21,CB,30-241,45,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Connor Metcalfe,8,"DF,FW",26-226,45,0,0,0,0,1,1,0,0,0,0,0,1,1,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Cristian Volpato,20,MF,22-216,30,0,0,0,0,1,0,0,0,0,1,0,3,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Harry Souttar,19,CB,27-240,90,0,0,0,0,0,0,1,0,3,1,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Jackson Irvine,22,"DF,MF",33-104,13,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Jacob Italiano,4,RB,24-324,90,0,0,0,0,0,0,1,0,0,0,0,6,1,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Jason Geria,6,DF,33-040,45,0,0,0,0,0,0,0,0,2,0,0,1,1,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Jordy Bos,5,LB,23-233,90,0,0,0,0,0,0,1,0,2,0,0,2,1,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Mathew Leckie,7,RM,35-135,60,0,0,0,0,1,0,0,0,1,1,0,1,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Mo Touré,9,FW,22-085,45,0,0,0,0,1,1,0,0,1,0,0,0,1,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Nestory Irankunda,17,"FW,MF",20-130,45,0,0,0,0,0,0,0,0,2,1,0,1,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Nishan Velupillay,23,LM,25-043,45,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Patrick Beach,18,GK,22-317,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,AUS,Paul Okon-Engstler,24,CM,21-146,77,0,0,0,0,0,0,0,0,2,2,0,1,1,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Alex Freeman,16,CB,21-314,90,1,0,0,0,1,1,0,0,0,1,0,0,0,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Antonee Robinson,5,LM,28-315,79,0,0,0,0,0,0,1,0,0,0,0,3,0,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Auston Trusty,6,DF,27-311,11,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Chris Richards,3,CB,26-083,90,0,0,0,0,0,0,1,0,3,1,0,0,2,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Folarin Balogun,20,FW,24-351,89,0,0,0,0,2,0,1,0,2,2,0,0,0,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Gio Reyna,7,MF,23-218,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Haji Wright,19,"FW,MF",28-084,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Joe Scally,23,"DF,MF",23-170,11,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Malik Tillman,17,CM,24-022,90,0,0,0,0,0,0,0,0,0,3,0,8,3,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Matt Freese,24,GK,27-290,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Ricardo Pepi,9,FW,23-161,73,0,0,0,0,2,0,0,0,2,0,0,0,0,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Sebastian Berhalter,14,MF,25-040,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Sergiño Dest,2,RM,25-228,79,0,0,0,0,3,1,0,0,0,2,0,1,0,1,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Tim Ream,13,CB,38-257,90,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Tyler Adams,4,CM,27-125,90,0,0,0,0,0,0,0,0,1,2,0,0,2,4,0,,,580cb771
+INT-World Cup,2026,2026-06-19 United States-Australia,USA,Weston McKennie,8,CM,27-295,89,0,0,0,0,2,0,0,0,4,1,0,1,2,4,0,,,580cb771
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Alisson,1,GK,33-270,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Bruno Guimarães,8,CM,28-225,89,0,1,0,0,4,1,0,0,0,1,0,8,1,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Casemiro,5,DM,34-126,89,1,0,0,0,2,2,1,0,1,0,0,0,1,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Danilo,13,RB,34-349,90,0,0,0,0,0,0,1,0,1,1,0,4,0,2,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Danilo Santos,18,MF,25-061,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Douglas Santos,16,LB,32-099,90,0,0,0,0,0,0,0,0,0,1,0,5,0,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Endrick,19,FW,19-343,45,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Fabinho,17,"DF,MF",32-249,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Gabriel Magalhães,3,CB,28-192,90,0,1,0,0,0,0,0,0,0,0,0,3,0,2,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Gabriel Martinelli,22,"FW,MF",25-011,25,1,0,0,0,2,1,0,0,1,0,0,2,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Lucas Paquetá,20,CM,28-306,45,0,0,0,0,2,0,0,0,0,1,0,2,2,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Marquinhos,4,CB,32-046,90,0,0,0,0,0,0,0,0,0,1,1,1,1,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Matheus Cunha,9,FW,27-033,65,0,0,0,0,3,1,0,0,1,0,0,0,1,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Rayan,26,FW,19-330,90,0,0,0,0,1,0,0,0,0,1,0,8,2,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,BRA,Vinicius Júnior,7,FW,25-352,90,0,0,0,0,3,2,0,0,0,3,0,7,0,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Ao Tanaka,7,MF,27-292,13,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Ayase Ueda,18,FW,27-292,90,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Daichi Kamada,15,DM,29-328,77,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Daizen Maeda,11,AM,28-252,89,0,0,0,0,0,0,0,0,0,1,0,1,1,2,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Hiroki Ito,21,CB,27-048,90,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Junnosuke Suzuki,25,DF,22-352,25,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Junya Itō,14,AM,33-112,77,0,0,0,0,1,0,0,0,0,2,0,3,1,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Kaishū Sano,24,DM,25-181,90,1,0,0,0,1,1,1,0,2,0,0,0,0,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Keito Nakamura,13,DM,25-336,65,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Kōki Ogawa,19,FW,28-325,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Ritsu Doan,10,DM,28-013,65,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Shogo Taniguchi,3,CB,34-349,90,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Shuto Machino,6,FW,26-272,13,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Takehiro Tomiyasu,22,CB,27-236,90,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Yukinari Sugawara,2,"DF,FW",26-001,25,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,58289f35
+INT-World Cup,2026,2026-06-29 Brazil-Japan,JPN,Zion Suzuki,1,GK,23-312,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58289f35
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Ahmed Alaaeldin,7,FW,33-133,31,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Ahmed Fathy,20,MF,33-139,31,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Akram Afif,11,FW,29-207,90,0,0,0,0,0,0,0,0,0,2,0,4,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Assim Madibo,23,DM,29-234,78,0,0,0,0,0,0,0,0,1,1,0,0,0,3,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Ayoub Al-Oui,13,RB,21-094,59,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Boualem Khoukhi,16,CB,35-339,90,1,0,0,0,1,1,0,0,2,0,0,0,1,2,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Edmilson Junior,8,FW,31-298,87,0,0,0,0,2,2,0,0,3,1,0,2,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Hassan Al-Haydos,10,"FW,MF",35-184,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Homam Ahmed,14,LB,26-292,90,0,1,0,0,1,0,0,0,1,0,0,2,1,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Issa Laye,4,CM,28-173,90,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Jassem Gaber,5,CM,24-113,59,0,0,0,0,0,0,1,0,2,0,0,0,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Karim Boudiaf,12,"DF,MF",35-270,31,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Mahmoud Abunada,1,GK,26-128,90,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Mohamed Manai,26,DF,23-231,12,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Ró-Ró,2,CB,35-311,90,0,0,0,0,0,0,0,0,1,3,0,0,1,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,QAT,Yusuf Abdurisag,15,FW,26-311,59,0,0,0,0,0,0,0,0,0,2,0,0,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Ardon Jashari,14,MF,23-318,2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Breel Embolo,7,FW,29-119,90,1,0,1,1,4,1,0,0,2,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Dan Ndoye,11,AM,25-231,65,0,0,0,0,6,2,0,0,0,4,0,1,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Denis Zakaria,6,RB,29-205,90,0,0,0,0,2,1,1,0,1,0,0,7,2,2,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Fabian Rieder,22,"FW,MF",24-117,25,0,0,0,0,1,0,0,0,0,0,0,3,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Granit Xhaka,10,DM,33-259,90,0,0,0,0,2,0,0,0,0,0,0,0,0,1,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Gregor Kobel,1,GK,28-189,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Johan Manzambi,9,MF,20-242,25,0,0,0,0,2,0,0,0,1,0,0,1,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Manuel Akanji,5,CB,30-329,90,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Michel Aebischer,20,AM,29-158,65,0,0,0,0,1,1,0,0,0,1,0,2,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Miro Muheim,2,"DF,MF",28-081,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Nico Elvedi,4,CB,29-256,90,0,0,0,0,2,0,0,0,2,0,0,0,0,2,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Remo Freuler,8,DM,34-059,88,0,0,0,0,0,0,0,0,2,1,1,2,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Ricardo Rodríguez,13,LB,33-292,88,0,0,0,0,0,0,0,0,2,0,0,8,0,2,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Ruben Vargas,17,AM,27-312,78,0,0,0,0,3,1,0,0,1,4,0,11,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-13 Qatar-Switzerland,SUI,Zeki Amdouni,23,"FW,MF",25-191,12,0,0,0,0,1,0,0,0,0,2,0,0,1,0,0,,,58580af9
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Amadou Onana,24,DM,24-303,55,0,0,0,0,0,0,0,0,1,3,0,0,0,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Brandon Mechele,4,CB,33-138,90,0,0,0,0,2,1,0,0,2,1,0,0,2,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Charles De Ketelaere,17,FW,25-097,65,0,0,0,0,0,0,0,0,0,1,0,0,1,3,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Hans Vanaken,20,MF,33-295,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Jeremy Doku,11,AM,24-019,85,0,0,0,0,1,0,0,0,1,5,0,1,0,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Kevin De Bruyne,7,AM,34-352,85,0,0,0,0,4,1,0,0,0,0,0,4,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Leandro Trossard,10,AM,31-193,90,0,0,0,0,3,0,0,0,0,2,0,1,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Matias Fernandez-Pardo,26,"FW,MF",21-132,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Maxim De Cuyper,5,"DF,MF",25-175,35,0,0,0,0,0,0,1,0,2,0,0,0,1,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Nathan Ngoy,25,CB,23-005,90,0,0,0,0,0,0,0,0,2,1,0,0,0,3,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Nicolas Raskin,23,MF,25-112,35,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Romelu Lukaku,9,FW,33-033,25,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Thibaut Courtois,1,GK,34-035,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Thomas Meunier,15,RB,34-276,90,0,0,0,0,1,1,0,0,5,0,0,1,1,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Timothy Castagne,21,LB,30-192,55,0,0,0,0,0,0,1,0,1,0,0,3,4,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,BEL,Youri Tielemans,8,DM,29-039,90,0,0,0,0,2,0,0,0,1,2,0,4,1,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Ahmed Fatouh,13,LB,28-085,87,0,0,0,0,0,0,1,0,2,1,0,2,2,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Emam Ashour,8,AM,28-115,68,1,0,0,0,2,1,0,0,0,3,0,0,1,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Hamdy Fathy,14,CB,31-259,87,0,0,0,0,0,0,0,0,2,2,0,1,0,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Hamza Abdelkarim,9,FW,18-165,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Ibrahim Adel,20,MF,25-053,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Karim Hafez,15,DF,30-095,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Marwan Attia,19,DM,27-307,90,0,0,0,0,1,0,1,0,3,0,0,1,1,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Mohamed Hany,3,RB,30-141,90,0,0,0,0,2,0,0,0,1,0,0,1,5,1,1,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Mohamed Salah,10,AM,34-000,75,0,1,0,0,1,1,0,0,2,3,0,3,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Mohanad Lasheen,17,DM,30-017,90,0,0,0,0,0,0,0,0,2,1,0,1,6,3,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Mostafa Shobeir,23,GK,26-031,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Mostafa Ziko,11,AM,29-049,75,0,0,0,0,2,1,0,0,0,2,1,0,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Omar Marmoush,22,FW,27-128,90,0,0,0,0,5,0,0,0,2,1,0,1,1,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Ramy Rabia,5,"DF,MF",33-026,22,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Yasser Ibrahim,2,CB,33-125,90,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,5f18a385
+INT-World Cup,2026,2026-06-15 Belgium-Egypt,EGY,Zizo,25,MF,30-156,15,0,0,0,0,1,0,0,0,1,0,0,2,0,0,0,,,5f18a385
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Ali Ahmed,20,LW,25-251,70,0,0,0,0,1,0,0,0,0,1,0,8,0,2,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Alistair Johnston,2,RB,27-253,90,0,0,0,0,1,1,0,0,0,1,0,11,0,2,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Cyle Larin,9,FW,31-062,90,1,0,0,0,6,2,0,0,3,0,0,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Derek Cornelius,13,CB,28-205,45,0,0,0,0,1,0,1,0,2,0,0,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Ismaël Koné,8,CM,24-002,56,0,0,0,0,1,0,0,0,0,1,0,1,1,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Jacob Shaffelburg,14,MF,26-204,20,0,0,0,0,3,0,0,0,0,0,0,6,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Jonathan David,10,FW,26-155,90,3,0,0,0,8,5,0,0,0,0,0,2,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Luc De Fougerolles,4,CB,20-249,70,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Maxime Crépeau,16,GK,32-038,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Moïse Bombito,15,DF,26-080,45,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Nathan Saliba,25,MF,22-131,34,1,1,0,0,3,1,0,0,0,0,0,1,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Niko Sigur,23,"DF,MF",22-282,8,0,0,0,0,1,0,0,0,0,0,0,3,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Richie Laryea,22,LB,31-162,90,0,0,0,0,1,0,0,0,0,3,0,1,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Stephen Eustáquio,7,CM,29-179,90,0,0,0,0,1,0,0,0,0,1,0,11,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Tajon Buchanan,17,RW,27-130,82,0,0,0,0,4,1,0,0,1,3,1,10,2,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,CAN,Tani Oluwaseyi,12,FW,26-034,20,0,0,0,0,1,0,0,0,2,0,0,1,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Ahmed Fathy,20,MF,33-144,41,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Akram Afif,11,AM,29-212,58,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Al-Hashmi Al-Hussain,25,MF,22-307,32,0,0,0,0,0,0,0,0,2,2,0,0,2,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Assim Madibo,23,DM,29-239,53,0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Ayoub Al-Oui,13,RB,21-099,90,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Boualem Khoukhi,16,CB,35-344,90,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Edmilson Junior,8,AM,31-303,45,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Homam Ahmed,14,LB,26-297,32,0,0,0,0,0,0,0,1,3,0,0,1,0,2,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Issa Laye,4,DM,28-178,90,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Jassem Gaber,5,DM,24-118,45,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Lucas Mendes,3,DF,35-350,4,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Mahmoud Abunada,1,GK,26-133,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Mohamed Manai,26,DF,23-236,45,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Ró-Ró,2,CB,35-316,90,0,0,0,0,0,0,0,0,0,2,0,0,1,1,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Sultan Al-Brake,18,DF,30-072,51,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,60dedabb
+INT-World Cup,2026,2026-06-18 Canada-Qatar,QAT,Yusuf Abdurisag,15,FW,26-316,39,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,,,60dedabb
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Alexis Mac Allister,20,CM,27-191,120,0,1,0,0,2,0,0,0,1,1,0,0,2,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Cristian Romero,13,CB,28-067,120,0,0,0,0,1,0,0,0,2,1,0,0,1,3,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Emiliano Martínez,23,GK,33-304,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Enzo Fernández,24,CM,25-167,120,0,0,0,0,4,2,0,0,1,2,0,1,1,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Facundo Medina,25,LB,27-036,85,0,0,0,0,0,0,0,0,0,0,1,0,3,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Gonzalo Montiel,4,DF,29-183,17,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Julián Álvarez,9,"FW,MF",26-153,58,0,0,0,0,1,0,0,0,1,0,0,0,0,2,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Lautaro Martínez,22,FW,28-315,62,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Leandro Paredes,5,MF,32-004,37,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Lionel Messi,10,FW,39-009,120,1,0,0,0,9,6,0,0,1,5,0,9,1,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Lisandro Martínez,6,CB,28-166,120,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Nahuel Molina,26,RB,28-088,103,0,0,0,0,0,0,0,0,1,0,1,2,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Nicolás González,15,"FW,MF",28-088,57,0,0,0,0,2,0,0,0,1,0,0,0,2,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Nicolás Tagliafico,3,DF,33-306,35,0,0,0,0,0,0,0,0,0,2,1,0,1,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Rodrigo De Paul,7,RW,32-040,83,0,0,0,0,0,0,0,0,1,0,0,3,1,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,ARG,Thiago Almada,16,LW,25-068,63,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Dailon Livramento,19,FW,25-060,54,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Deroy Duarte,14,CM,26-364,99,1,0,0,0,2,2,0,0,3,0,0,1,0,2,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Diney,3,CB,31-167,120,0,0,0,0,2,1,0,0,1,0,0,0,2,1,1,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Gilson Benchimol,9,FW,24-186,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Hélio Varela,26,FW,24-061,41,0,0,0,0,2,0,0,0,0,1,1,1,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Jamiro Monteiro,10,"FW,MF",32-222,54,0,0,0,0,1,0,0,0,2,1,0,2,1,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Jovane Cabral,7,FW,28-019,79,0,0,0,0,1,0,0,0,1,2,0,1,2,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Kevin Pina,6,DM,29-157,99,0,0,0,0,1,0,1,0,2,0,0,0,2,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Laros Duarte,15,CM,29-125,66,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Nuno da Costa,21,FW,35-143,66,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Pico,4,CB,34-016,120,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Ryan Mendes,20,FW,36-176,79,0,1,0,0,2,0,0,0,0,0,0,2,0,2,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Sidny Lopes Cabral,13,LB,23-288,120,1,0,0,0,2,2,0,0,0,2,0,7,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Steven Moreira,22,RB,31-324,120,0,0,0,0,1,0,0,0,0,2,0,3,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Vozinha,1,GK,40-030,120,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Willy Semedo,17,"FW,MF",32-067,41,0,0,0,0,1,0,0,0,2,0,0,1,0,0,0,,,675b328b
+INT-World Cup,2026,2026-07-03 Argentina-Cabo Verde,CPV,Yannick,16,MF,30-186,21,0,1,0,0,1,0,0,0,0,0,0,2,0,1,0,,,675b328b
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Alisson,1,GK,33-254,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Bruno Guimarães,8,CM,28-209,79,0,1,0,0,1,0,0,0,1,2,0,3,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Casemiro,5,CM,34-110,45,0,0,0,0,0,0,1,0,1,1,0,1,0,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Danilo,13,"DF,MF",34-333,45,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Danilo Santos,18,MF,25-045,11,0,0,0,0,2,1,0,0,0,0,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Douglas Santos,16,LB,32-083,90,0,0,0,0,0,0,0,0,1,0,0,1,5,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Fabinho,17,"DF,MF",32-233,45,0,0,0,0,0,0,0,0,3,0,0,0,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Gabriel Magalhães,3,CB,28-176,90,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Igor Thiago,25,FW,24-352,61,0,0,0,0,2,1,0,0,2,0,0,0,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Lucas Paquetá,20,RW,28-290,60,0,0,0,0,2,1,0,0,2,3,0,1,0,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Luiz Henrique,21,"FW,MF",25-162,29,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Marquinhos,4,CB,32-030,90,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Matheus Cunha,9,"FW,MF",27-017,30,0,0,0,0,0,0,0,0,0,1,0,2,2,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Raphinha,11,LW,29-181,90,0,0,0,0,2,1,0,0,0,2,0,4,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Roger Ibanez,24,RB,27-202,45,0,0,0,0,0,0,1,0,2,1,0,0,2,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,BRA,Vinicius Júnior,7,FW,25-336,90,1,0,0,0,1,1,0,0,3,2,0,3,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Achraf Hakimi,2,RB,27-221,90,0,0,0,0,3,0,0,0,3,5,0,4,6,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Anass Salah-Eddine,26,DF,24-146,11,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Ayoube Amaimouni,21,MF,21-195,11,0,0,0,0,1,1,0,0,0,0,0,1,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Ayyoub Bouaddi,6,DM,18-254,90,0,0,0,0,0,0,0,0,1,2,0,0,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Azzedine Ounahi,8,AM,26-055,64,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Bilal El Khannouss,23,AM,22-034,79,0,0,0,0,1,0,0,0,2,1,0,1,3,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Brahim Díaz,10,AM,26-314,64,0,1,0,0,3,1,0,0,0,3,0,1,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Chadi Riad,18,CB,22-361,90,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Chemsdine Talbi,7,MF,21-035,26,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Ismael Saibari,11,FW,25-136,88,1,0,0,0,3,1,0,0,2,1,1,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Issa Diop,14,CB,29-155,90,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Neil El Aynaoui,24,DM,24-346,90,0,0,0,0,3,0,0,0,4,3,0,0,3,1,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Noussair Mazraoui,3,LB,28-211,79,0,0,0,0,0,0,0,0,2,0,0,1,3,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Samir El Mourabet,15,MF,20-250,26,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Soufiane Rahimi,9,FW,30-011,2,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-13 Brazil-Morocco,MAR,Yassine Bounou,1,GK,35-069,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,72d993fd
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Alexandro Maidana,26,DF,20-328,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Andrés Cubas,14,CM,30-028,90,0,0,0,0,0,0,0,0,5,1,0,0,1,3,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Damián Bobadilla,16,MF,24-343,45,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Diego Gómez,8,CM,23-084,66,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Gabriel Ávalos,21,FW,35-250,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Gustavo Gómez,15,CB,33-044,90,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Gustavo Velásquez,2,DF,35-063,24,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Isidro Pitta,25,FW,26-309,45,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,José Canale,13,DF,29-334,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Juan Cáceres,4,RB,26-018,80,0,0,0,0,1,1,0,0,2,1,0,1,5,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Julio Enciso,19,FW,22-147,89,0,1,0,0,1,0,0,0,0,2,0,2,1,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Júnior Alonso,6,LB,33-130,90,0,0,0,0,0,0,0,0,0,2,1,0,1,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Matías Galarza,23,LW,24-128,89,1,0,0,0,2,1,1,0,2,3,0,2,2,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Miguel Almirón,10,RW,32-129,44,0,0,0,0,0,0,0,1,1,1,0,0,3,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Omar Alderete,3,CB,29-175,90,0,0,0,0,1,0,0,0,1,1,0,0,0,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,PAR,Orlando Gill,12,GK,26-008,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Abdülkerim Bardakcı,14,CB,31-285,85,0,0,0,0,1,0,0,0,1,0,0,6,1,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Arda Güler,8,AM,21-114,90,0,0,0,0,3,0,0,0,0,6,1,8,1,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Barış Alper Yılmaz,21,"FW,MF",26-027,45,0,0,0,0,1,0,0,0,2,0,0,7,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Can Uzun,26,MF,20-220,31,0,0,0,0,3,1,0,0,0,1,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Deniz Gül,9,FW,21-352,31,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Eren Elmalı,13,DF,25-347,21,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Ferdi Kadioglu,20,LB,26-255,69,0,0,0,0,0,0,0,0,0,3,0,1,2,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Hakan Çalhanoğlu,10,DM,32-131,90,0,0,0,0,6,0,0,0,1,0,0,6,3,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Kenan Yıldız,11,AM,21-046,90,0,0,0,0,6,1,0,0,1,2,0,4,1,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Kerem Aktürkoğlu,7,FW,27-241,45,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Merih Demiral,3,CB,28-106,90,0,0,0,0,5,2,0,0,2,0,1,1,0,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Mert Müldür,18,RB,27-077,90,0,0,0,0,3,0,0,0,1,2,0,5,2,1,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Orkun Kökçü,6,MF,25-172,5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Uğurcan Çakır,23,GK,30-075,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,Yunus Akgün,19,AM,25-347,59,0,0,0,0,0,0,0,0,1,1,0,2,0,0,0,,,82209c60
+INT-World Cup,2026,2026-06-19 Türkiye-Paraguay,TUR,İsmail Yüksek,16,DM,27-144,59,0,0,0,0,2,0,0,0,1,0,0,0,2,2,0,,,82209c60
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Andrej Kramarić,9,"FW,MF",35-013,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Ante Budimir,11,FW,34-345,45,0,0,0,0,2,0,0,0,1,2,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Dominik Livaković,1,GK,31-174,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Igor Matanović,20,FW,23-093,45,0,0,0,0,3,1,0,0,2,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Ivan Perišić,14,LB,37-150,90,1,0,0,0,1,1,1,0,1,1,0,7,1,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Josip Stanišić,2,RB,26-091,90,0,0,0,0,0,0,0,0,0,0,0,2,1,2,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Josip Šutalo,6,CB,26-124,90,0,0,0,0,0,0,0,0,0,1,0,0,2,2,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Joško Gvardiol,4,DF,24-160,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Luka Modrić,10,DM,40-296,90,0,0,0,0,0,0,1,0,2,0,0,5,2,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Marin Pongračić,3,CB,28-294,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Mario Pašalić,15,"FW,MF",31-143,23,0,0,0,0,1,0,0,0,0,0,1,1,0,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Martin Baturina,16,AM,23-136,67,0,0,0,0,1,0,0,0,0,0,0,3,0,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Mateo Kovačić,8,DM,32-057,89,0,0,0,0,3,3,0,0,1,1,0,0,1,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Nikola Vlašić,13,AM,28-271,89,0,0,0,0,1,0,0,0,2,0,2,2,2,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,CRO,Petar Sučić,17,AM,22-250,90,0,0,0,0,1,1,0,0,3,1,1,2,1,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Bernardo Silva,10,"FW,MF",31-326,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Bruno Fernandes,8,AM,31-297,62,0,0,0,0,2,1,0,0,0,2,0,3,1,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Cristiano Ronaldo,7,FW,41-147,80,1,0,1,1,2,1,0,0,0,0,1,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Diogo Costa,1,GK,26-286,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Francisco Conceição,26,MF,23-200,28,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Gonçalo Ramos,9,FW,25-012,28,1,0,0,0,2,1,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,João Cancelo,20,RB,32-036,62,0,0,0,0,1,0,0,0,1,0,0,3,2,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,João Neves,15,DM,21-278,90,0,0,0,0,1,0,0,0,1,1,0,1,3,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Nuno Mendes,25,LB,24-013,90,0,0,0,0,1,0,0,0,0,2,0,6,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Nélson Semedo,2,"DF,MF",32-228,28,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Pedro Neto,18,AM,26-115,62,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Rafael Leão,17,AM,27-022,90,0,1,0,0,2,0,0,0,0,0,0,4,0,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Renato Veiga,13,CB,22-338,90,0,0,0,0,2,0,0,0,1,1,0,0,0,1,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Rúben Dias,3,CB,29-049,90,0,0,0,0,0,0,1,0,2,2,0,0,2,2,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Rúben Neves,21,MF,29-111,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-02 Portugal-Croatia,POR,Vitinha,23,DM,26-139,61,0,0,0,0,1,0,0,0,1,3,0,0,0,0,0,,,87717b95
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Amar Dedić,7,RB,23-317,90,0,0,0,0,1,0,0,0,2,0,0,0,4,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Amar Memić,15,MF,25-162,16,0,0,0,0,1,0,0,0,1,0,0,3,0,2,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Armin Gigovic,8,CM,24-086,50,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Benjamin Tahirovic,6,MF,23-120,40,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Edin Džeko,11,FW,40-106,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Ermedin Demirović,10,FW,28-098,90,0,0,0,0,2,2,0,0,3,1,0,0,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Ermin Mahmić,26,MF,21-109,40,0,0,0,0,2,0,0,0,1,0,0,1,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Esmir Bajraktarevic,20,MF,21-113,40,0,0,0,0,1,1,0,0,0,0,0,3,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Haris Tabaković,23,FW,32-011,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Ivan Šunjić,14,CM,29-265,50,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Kerim Alajbegović,19,CM,18-283,90,0,0,0,0,2,0,0,0,0,1,0,4,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Nikola Katić,18,CB,29-264,74,0,0,0,0,1,0,0,0,1,0,0,0,2,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Nikola Vasilj,1,GK,30-211,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Sead Kolašinac,5,LB,33-011,74,0,0,0,0,0,0,0,0,1,0,0,1,2,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Stjepan Radeljić,21,CB,28-299,90,0,0,0,0,0,0,1,0,1,3,0,0,1,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,BIH,Tarik Muharemovic,4,CB,23-123,90,0,0,0,0,0,0,0,0,1,1,0,1,0,3,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Alex Freeman,16,RB,21-326,90,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Antonee Robinson,5,LB,28-327,90,0,0,0,0,0,0,0,0,1,1,0,4,1,2,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Chris Richards,3,CB,26-095,90,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Christian Pulisic,10,LW,27-286,87,0,0,0,0,1,0,0,0,0,4,1,1,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Folarin Balogun,20,FW,24-363,63,1,0,0,0,4,1,0,1,1,1,1,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Gio Reyna,7,MF,23-230,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Malik Tillman,17,AM,24-034,90,1,0,0,0,2,1,0,0,0,2,0,5,2,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Matt Freese,24,GK,27-302,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Ricardo Pepi,9,FW,23-173,3,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Sebastian Berhalter,14,MF,25-052,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Sergiño Dest,2,RW,25-240,87,0,0,0,0,0,0,0,0,1,2,0,0,1,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Tim Ream,13,CB,38-269,90,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Tyler Adams,4,DM,27-137,90,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,,,89aea7f3
+INT-World Cup,2026,2026-07-01 United States-Bosnia–Herz,USA,Weston McKennie,8,AM,27-307,89,0,0,0,0,0,0,0,0,1,0,0,4,3,1,0,,,89aea7f3
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Aleksandar Pavlovic,5,CM,22-057,78,0,0,0,0,1,0,0,0,5,0,0,0,0,2,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Antonio Rüdiger,2,CB,33-118,109,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Deniz Undav,26,FW,29-345,62,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Felix Nmecha,23,CM,25-262,45,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Florian Wirtz,17,LW,23-057,109,0,1,0,0,2,0,0,0,0,2,1,10,2,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Jamal Musiala,10,MF,23-123,58,0,0,0,0,0,0,1,0,1,2,0,4,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Jonathan Tah,4,CB,30-138,120,0,0,0,0,1,1,0,0,2,0,0,1,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Joshua Kimmich,6,RB,31-141,120,0,0,0,0,5,1,0,0,0,2,0,16,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Kai Havertz,7,FW,27-018,120,1,0,0,0,4,3,1,0,2,3,1,1,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Leon Goretzka,8,MF,31-143,75,0,0,0,0,2,0,0,0,0,0,0,1,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Leroy Sané,19,RW,30-169,87,0,0,0,0,1,0,0,0,0,0,1,8,0,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Malick Thiaw,24,"DF,MF",24-325,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Manuel Neuer,1,GK,40-094,120,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Nadiem Amiri,20,MF,29-245,11,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Nathaniel Brown,18,LB,23-013,120,0,0,0,0,0,0,0,0,2,1,0,9,3,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Nick Woltemade,11,"FW,MF",24-135,33,0,0,0,0,2,0,0,0,0,0,0,0,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,GER,Waldemar Anton,3,"DF,MF",29-344,42,0,0,0,0,1,1,0,0,3,1,1,1,0,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Andrés Cubas,14,DM,30-038,120,0,0,0,0,0,0,1,0,1,1,0,0,3,3,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Antonio Sanabria,9,FW,30-117,22,0,0,0,0,0,0,0,0,0,1,0,0,2,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Braian Ojeda,20,MF,26-002,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Damián Bobadilla,16,CM,24-353,98,0,0,0,0,0,0,0,0,1,0,0,1,3,3,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Fabián Balbuena,5,DF,34-310,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Gabriel Ávalos,21,FW,35-260,54,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Gustavo Caballero,24,"FW,MF",24-281,66,0,0,0,0,1,1,0,0,0,2,1,0,1,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Gustavo Gómez,15,CB,33-054,120,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Gustavo Velásquez,2,DF,35-073,30,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,José Canale,13,CB,29-344,120,0,0,0,0,0,0,0,0,0,2,0,1,5,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Juan Cáceres,4,RB,26-028,98,0,0,0,0,0,0,0,0,1,0,0,4,0,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Julio Enciso,19,FW,22-157,57,1,0,0,0,3,1,0,0,1,0,0,2,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Júnior Alonso,6,LB,33-140,119,0,0,0,0,1,1,0,0,2,0,0,1,3,0,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Matías Galarza,23,CM,24-138,120,0,1,0,0,0,0,1,0,4,3,0,1,2,2,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Mauricio,11,MF,25-038,63,0,0,0,0,0,0,0,0,1,1,0,8,1,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Miguel Almirón,10,FW,32-139,90,0,0,0,0,1,0,0,0,0,3,0,3,1,1,0,,,89da405b
+INT-World Cup,2026,2026-06-29 Germany-Paraguay,PAR,Orlando Gill,12,GK,26-018,120,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,,,89da405b
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Bernardo Silva,10,"FW,MF",31-317,15,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Bruno Fernandes,8,AM,31-288,90,0,1,0,0,2,1,0,0,1,1,0,6,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Cristiano Ronaldo,7,FW,41-138,90,2,0,0,0,7,5,0,0,1,1,2,0,1,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Diogo Costa,1,GK,26-277,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Francisco Conceição,26,MF,23-191,45,0,0,0,0,0,0,0,0,0,1,0,1,2,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Francisco Trincão,16,"FW,MF",26-176,28,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,João Cancelo,20,RB,32-027,45,0,1,0,0,1,0,0,0,2,1,0,5,0,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,João Félix,11,AM,26-225,62,0,0,0,0,3,1,0,0,1,2,0,1,2,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,João Neves,15,DM,21-269,75,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Nuno Mendes,25,LB,24-004,90,1,0,0,0,1,1,0,0,3,4,0,6,2,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Nélson Semedo,2,"DF,MF",32-219,45,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Pedro Neto,18,AM,26-106,45,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Rafael Leão,17,"FW,MF",27-013,8,1,0,0,0,1,1,0,0,1,1,0,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Renato Veiga,13,CB,22-329,90,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Rúben Dias,3,CB,29-040,90,0,0,0,0,0,0,0,0,1,1,0,0,1,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,POR,Vitinha,23,DM,26-130,82,0,0,0,0,1,0,0,0,2,0,0,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Abbosbek Fayzullayev,22,LM,22-263,72,0,0,0,0,1,1,0,0,1,1,0,1,2,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Abdukodir Khusanov,2,CB,22-114,90,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Abdulla Abdullaev,18,CB,28-295,90,0,0,0,0,0,0,0,0,2,1,0,0,1,3,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Abduvohid Nematov,12,GK,25-095,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Akmal Mozgovoy,6,MF,27-082,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Aziz Gʻaniyev,19,RM,28-121,90,0,0,0,0,1,0,0,0,1,1,0,4,2,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Bekhruz Karimov,24,RB,18-320,89,0,0,0,0,0,0,0,0,5,4,0,1,4,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Eldor Shomurodov,14,FW,30-359,90,0,0,0,0,1,0,0,0,2,2,1,0,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Igor Sergeev,21,FW,33-054,18,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Khojiakbar Alijonov,3,DF,29-065,45,0,0,0,0,0,0,0,0,1,1,0,1,0,2,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Odiljon Hamrobekov,9,CM,30-130,45,0,0,0,0,1,0,1,0,1,1,0,0,0,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Otabek Shukurov,7,CM,30-001,89,0,0,0,0,2,0,0,0,1,2,0,0,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Ruslanbek Jiyanov,10,FW,25-018,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Rustam Ashurmatov,5,CB,29-351,90,0,0,0,0,0,0,0,0,1,0,0,0,2,2,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Sherzod Esanov,23,MF,23-142,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-23 Portugal-Uzbekistan,UZB,Sherzod Nasrullaev,13,LB,27-335,45,0,0,0,0,1,1,0,0,0,0,0,1,0,1,0,,,904bbbdc
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Ahmed Fatouh,13,LB,28-096,90,0,0,0,0,0,0,0,0,0,1,0,3,0,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Emam Ashour,8,RW,28-126,45,0,0,0,0,0,0,0,0,0,0,0,2,1,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Hamza Abdelkarim,9,FW,18-176,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mahmoud Saber,21,CM,24-331,45,1,0,0,0,3,1,1,0,2,1,0,1,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Marwan Attia,19,MF,27-318,45,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mohamed Abdelmonem,6,CB,27-145,13,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mohamed Hany,3,RB,30-152,90,0,0,0,0,1,0,0,0,0,1,0,3,3,2,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mohamed Salah,10,FW,34-011,56,0,0,0,0,1,0,0,0,1,2,0,2,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mohanad Lasheen,17,CM,30-028,90,0,0,0,0,2,0,1,0,1,2,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mostafa Shobeir,23,GK,26-042,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Mostafa Ziko,11,FW,29-060,75,0,0,0,0,1,0,0,0,2,1,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Omar Marmoush,22,"FW,MF",27-139,45,0,0,0,0,1,0,0,0,1,2,0,1,2,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Ramy Rabia,5,CB,33-037,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Trézéguet,7,LW,31-268,90,0,1,0,0,5,2,0,0,1,2,0,0,0,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Yasser Ibrahim,2,DF,33-136,77,0,0,0,0,0,0,1,0,1,1,0,0,3,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,EGY,Zizo,25,MF,30-167,34,0,0,0,0,1,0,0,0,1,0,0,3,1,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Ali Nemati,19,CB,30-138,90,0,0,0,0,0,0,1,0,2,0,0,2,1,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Alireza Beiranvand,1,GK,33-278,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Alireza Jahanbakhsh,7,"FW,MF",32-319,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Hossein Kanaanizadegan,13,CB,32-095,45,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Mehdi Taremi,9,FW,33-343,90,0,0,0,1,2,1,0,0,1,2,0,0,2,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Milad Mohammadi,5,LB,32-270,90,0,0,0,0,1,1,0,0,1,1,1,0,2,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Mohammad Ghorbani,21,CM,25-036,90,0,0,0,0,2,1,0,0,2,1,0,0,2,2,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Mohammad Mohebi,8,LM,27-188,89,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Ramin Rezaeian,23,RB,36-097,90,1,0,0,0,3,1,0,0,2,1,1,4,3,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Saeid Ezatolahi,6,CM,29-268,90,0,0,0,0,2,0,1,0,3,4,0,0,2,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Saleh Hardani,2,DF,27-182,45,0,0,0,0,0,0,0,0,0,1,0,1,2,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Saman Ghoddos,14,RM,32-293,66,0,0,0,0,2,0,0,0,2,0,0,1,1,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Shahriar Moghanlou,20,MF,31-187,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,acc93b55
+INT-World Cup,2026,2026-06-26 Egypt-IR Iran,IRN,Shoja' Khalilzadeh,4,CB,37-043,90,0,0,0,0,1,0,1,0,1,0,1,0,0,1,0,,,acc93b55
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Achraf Hakimi,2,RB,27-237,120,0,0,0,0,3,1,0,0,0,2,0,9,1,2,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Anass Salah-Eddine,26,DF,24-162,46,0,0,0,0,1,0,0,0,2,1,0,0,2,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Ayyoub Bouaddi,6,DM,18-270,78,0,0,0,0,2,0,0,0,0,2,0,0,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Azzedine Ounahi,8,AM,26-071,85,0,0,0,0,1,0,0,0,1,1,0,1,0,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Bilal El Khannouss,23,AM,22-050,86,0,0,0,0,1,1,0,0,0,1,0,4,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Brahim Díaz,10,AM,26-330,78,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Chadi Riad,18,CB,23-012,74,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Chemsdine Talbi,7,MF,21-051,34,0,1,0,0,0,0,0,0,0,1,0,4,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Gessime Yassine,16,MF,20-219,42,0,0,0,0,0,0,0,0,0,1,0,0,2,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Ismael Saibari,11,FW,25-152,120,0,0,0,0,0,0,0,0,5,1,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Issa Diop,14,CB,29-171,120,1,0,0,0,1,1,1,0,2,0,0,0,0,3,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Neil El Aynaoui,24,DM,24-362,120,0,0,0,0,1,1,0,0,5,1,0,0,2,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Noussair Mazraoui,3,LB,28-227,120,0,0,0,0,0,0,0,0,0,0,0,0,4,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Samir El Mourabet,15,MF,20-266,42,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Soufiane Rahimi,9,FW,30-027,35,0,0,0,0,1,1,0,0,0,2,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,MAR,Yassine Bounou,1,GK,35-085,120,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Bart Verbruggen,1,GK,23-315,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Brian Brobbey,19,FW,24-148,70,0,0,0,0,0,0,0,0,2,2,1,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Cody Gakpo,11,FW,27-053,112,1,0,0,0,1,1,0,0,2,1,0,1,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Crysencio Summerville,24,FW,24-242,120,0,1,0,0,0,0,0,0,1,1,1,3,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Denzel Dumfries,22,RM,30-072,120,0,0,0,0,1,0,0,0,4,1,1,2,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Frenkie de Jong,21,CM,29-048,109,0,0,0,0,0,0,0,0,3,3,0,0,2,2,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Jan Paul van Hecke,6,CB,26-021,120,0,0,0,0,0,0,0,0,1,1,0,1,1,2,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Jorrel Hato,25,DF,20-114,35,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Justin Kluivert,7,"FW,MF",27-055,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Marten de Roon,3,"DF,MF",35-092,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Micky van de Ven,15,LM,25-071,85,0,0,0,0,2,1,0,0,2,0,0,0,1,2,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Nathan Aké,5,CB,31-131,70,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Quinten Timber,26,MF,25-012,35,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Ryan Gravenberch,8,CM,24-044,85,0,0,0,0,2,0,0,0,1,1,0,0,0,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Teun Koopmeiners,20,"DF,MF",28-121,50,0,0,0,0,0,0,0,0,1,0,0,2,1,1,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Virgil van Dijk,4,CB,34-356,120,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,bebca560
+INT-World Cup,2026,2026-06-29 Netherlands-Morocco,NED,Wout Weghorst,9,FW,33-326,50,0,0,0,0,0,0,0,0,1,2,0,0,1,0,0,,,bebca560
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Dailon Livramento,19,FW,25-042,60,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Deroy Duarte,14,MF,26-346,30,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Diney,3,CB,31-149,90,0,0,0,0,1,1,0,0,0,0,0,0,2,2,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Jamiro Monteiro,10,CM,32-204,78,0,0,0,0,0,0,0,0,0,0,0,0,3,2,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Jovane Cabral,7,FW,28-001,60,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,João Paulo Fernandes,8,"DF,MF",28-020,15,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Kevin Pina,6,DM,29-139,90,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Laros Duarte,15,CM,29-107,60,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Nuno da Costa,21,"FW,MF",35-125,30,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Pico,4,CB,33-363,90,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Ryan Mendes,20,FW,36-158,90,0,0,0,0,1,0,0,0,0,2,2,0,1,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Sidny Lopes Cabral,13,LB,23-270,75,0,0,0,0,0,0,1,0,1,2,0,1,1,3,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Steven Moreira,22,RB,31-306,90,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Telmo Arcanjo,18,MF,24-359,12,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Vozinha,1,GK,40-012,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,CPV,Willy Semedo,17,"FW,MF",32-049,30,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Aymeric Laporte,14,CB,32-019,90,0,0,0,0,2,1,0,0,0,0,0,1,0,2,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Dani Olmo,10,"FW,MF",28-039,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Fabián Ruiz Peña,8,CM,30-073,70,0,0,0,0,5,1,0,0,0,0,0,2,1,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Ferrán Torres,7,FW,26-106,80,0,0,0,0,4,1,0,0,2,0,0,4,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Gavi,9,FW,21-314,70,0,0,0,0,1,0,0,0,2,0,0,2,2,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Lamine Yamal,19,"FW,MF",18-337,20,0,0,0,0,2,0,0,0,1,0,0,7,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Marc Cucurella,24,LB,27-328,90,0,0,0,0,2,1,0,0,1,0,1,4,1,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Marcos Llorente,5,RB,31-136,90,0,0,0,0,0,0,0,0,1,1,0,2,2,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Mikel Merino,6,MF,29-358,20,0,0,0,0,1,1,0,0,1,0,0,0,1,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Mikel Oyarzabal,21,FW,29-055,90,0,0,0,0,5,1,0,0,0,0,0,1,1,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Nico Williams,17,MF,23-338,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Pau Cubarsí,22,CB,19-144,90,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Pedri,20,CM,23-202,90,0,0,0,0,2,1,1,0,1,0,1,11,2,1,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Rodri,16,DM,29-358,86,0,0,0,0,2,0,0,0,1,0,0,2,2,0,0,,,c100284d
+INT-World Cup,2026,2026-06-15 Spain-Cabo Verde,ESP,Unai Simón,23,GK,29-004,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c100284d
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Alistair Johnston,2,RB,27-263,90,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Alphonso Davies,19,"DF,FW",25-238,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Derek Cornelius,13,CB,28-215,90,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Jacob Shaffelburg,14,MF,26-214,21,0,0,0,0,0,0,0,0,1,0,0,2,0,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Jonathan David,10,FW,26-165,90,0,0,0,0,2,1,0,0,2,0,0,0,0,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Liam Millar,11,LW,26-274,69,0,0,0,0,0,0,0,0,1,0,0,2,2,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Luc De Fougerolles,4,DF,20-259,32,0,0,0,0,1,0,0,0,0,0,0,0,3,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Maxime Crépeau,16,GK,32-048,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Moïse Bombito,15,CB,26-090,58,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Nathan Saliba,25,CM,22-141,58,0,0,0,0,0,0,1,0,3,2,0,0,1,3,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Niko Sigur,23,"DF,MF",22-292,32,0,0,0,0,0,0,1,0,3,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Promise David,24,FW,24-360,21,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Richie Laryea,22,LB,31-172,90,0,0,0,0,0,0,0,0,4,3,0,0,4,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Stephen Eustáquio,7,CM,29-189,90,1,0,0,0,2,1,0,0,0,1,0,7,2,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Tajon Buchanan,17,RW,27-140,74,0,0,0,0,1,1,0,0,1,0,0,0,1,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,CAN,Tani Oluwaseyi,12,FW,26-044,69,0,0,0,0,3,2,0,0,1,2,0,0,1,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Aubrey Modiba,6,LB,30-341,90,0,0,0,0,0,0,0,0,0,3,0,2,0,3,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Evidence Makgopa,17,FW,26-023,85,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Ime Okon,21,CB,22-128,90,0,0,0,0,1,0,0,0,1,0,0,0,0,2,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Iqraam Rayners,15,"FW,MF",30-191,5,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Khuliso Mudau,20,RB,31-063,90,0,0,0,0,0,0,0,0,0,4,0,0,3,4,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Mbekezeli Mbokazi,14,CB,20-282,90,0,0,0,0,0,0,0,0,2,2,1,1,2,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Oswin Appollis,7,AM,24-307,90,0,0,0,0,2,0,0,0,0,1,0,3,1,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Relebohile Mofokeng,10,AM,21-248,45,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Ronwen Williams,1,GK,34-158,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Sphephelo Sithole,13,DM,27-117,90,0,0,0,0,0,0,0,0,1,0,0,0,5,2,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Teboho Mokoena,4,DM,29-155,90,0,0,0,0,2,1,0,0,0,1,0,1,2,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Thalente Mbatha,5,MF,26-104,45,0,0,0,0,1,0,0,0,2,0,0,1,0,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Thapelo Maseko,12,AM,22-229,85,0,0,0,0,0,0,0,0,2,3,0,0,1,1,0,,,c4104726
+INT-World Cup,2026,2026-06-28 South Africa-Canada,RSA,Tshepang Moremi,8,MF,25-269,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c4104726
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Aiden O'Neill,13,DM,27-356,90,0,0,0,0,1,0,0,0,0,1,0,1,2,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Ajdin Hrustic,10,MF,29-355,33,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Alessandro Circati,3,CB,22-258,90,0,0,0,0,0,0,0,0,1,1,0,0,2,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Aziz Behich,16,DM,35-191,90,0,0,0,0,0,0,0,0,0,2,0,2,2,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Connor Metcalfe,8,AM,26-232,90,0,0,0,0,1,0,0,0,0,0,0,1,3,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Cristian Volpato,20,AM,22-222,57,0,0,0,0,1,1,0,0,1,0,0,5,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Harry Souttar,19,CB,27-246,90,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Jackson Irvine,22,DM,33-110,83,0,0,0,0,2,1,1,0,1,1,0,1,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Jordy Bos,5,DM,23-239,90,0,0,0,0,3,2,0,0,1,3,0,3,2,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Lucas Herrington,25,CB,18-293,90,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Nestory Irankunda,17,FW,20-136,83,0,0,0,0,2,0,0,0,1,1,0,0,0,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Patrick Beach,18,GK,22-323,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Paul Okon-Engstler,24,MF,21-152,7,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,AUS,Tete Yengi,26,FW,25-209,7,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Alexandro Maidana,26,LB,20-334,45,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Andrés Cubas,14,CM,30-034,90,0,0,0,0,1,0,0,0,1,1,0,0,2,2,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Damián Bobadilla,16,MF,24-349,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Diego Gómez,8,CM,23-090,89,0,0,0,0,0,0,1,0,2,1,0,1,3,4,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Gabriel Ávalos,21,FW,35-256,66,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Gustavo Gómez,15,CB,33-050,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Gustavo Velásquez,2,CB,35-069,90,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,José Canale,13,DF,29-340,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Juan Cáceres,4,RB,26-024,90,0,0,0,0,1,0,0,0,2,0,0,2,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Julio Enciso,19,FW,22-153,90,0,0,0,0,2,0,0,0,1,2,0,0,1,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Júnior Alonso,6,DF,33-136,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Matías Galarza,23,CM,24-134,89,0,0,0,0,0,0,0,0,1,0,0,1,5,1,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Mauricio,11,MF,25-034,45,0,0,0,0,2,2,0,0,2,0,0,0,2,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Omar Alderete,3,CB,29-181,83,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Orlando Gill,12,GK,26-014,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-25 Paraguay-Australia,PAR,Álex Arce,18,FW,31-009,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c8fa19f5
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Aaron Wan-Bissaka,2,RB,28-203,84,0,0,0,0,0,0,0,0,1,0,0,2,1,1,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Arthur Masuaku,26,LB,32-222,74,0,1,0,0,0,0,0,0,0,1,0,4,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Axel Tuanzebe,4,CB,28-215,90,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Chancel Mbemba,22,CB,31-313,90,0,0,0,0,0,0,1,0,1,0,0,1,1,1,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Charles Pickel,18,"DF,MF",29-033,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Cédric Bakambu,17,FW,35-067,84,0,0,0,0,2,0,0,0,1,1,2,1,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Edo Kayembe,25,CM,28-014,74,0,0,0,0,1,1,0,0,2,2,0,0,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Gédéon Kalulu,24,DF,28-292,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Joris Kayembe,12,"DF,FW",31-313,16,0,0,0,0,0,0,0,0,0,1,0,0,2,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Lionel Mpasi,1,GK,31-320,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Ngal'Ayel Mukau,6,CM,21-226,56,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Noah Sadiki,14,MF,21-182,34,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Samuel Moutoussamy,8,CM,29-309,90,0,0,0,0,2,0,0,0,2,1,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Simon Banza,23,"FW,MF",29-308,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Steve Kapuadi,3,CB,28-048,90,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,COD,Yoane Wissa,20,FW,29-287,90,1,0,0,0,2,1,0,0,3,3,0,0,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Bernardo Silva,10,AM,31-311,45,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Bruno Fernandes,8,AM,31-282,90,0,0,0,0,2,0,0,0,1,2,0,6,2,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Cristiano Ronaldo,7,FW,41-132,90,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Diogo Costa,1,GK,26-271,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Francisco Conceição,26,MF,23-185,45,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Gonçalo Ramos,9,FW,24-362,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,João Cancelo,20,RB,32-021,90,0,0,0,0,0,0,0,0,2,1,1,6,2,1,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,João Neves,15,DM,21-263,90,1,0,0,0,1,1,0,0,0,1,0,0,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Nuno Mendes,25,LB,23-363,71,0,0,0,0,0,0,0,0,0,3,1,3,1,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Nélson Semedo,2,"DF,MF",32-213,19,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Pedro Neto,18,AM,26-100,71,0,1,0,0,0,0,0,0,0,1,0,4,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Rafael Leão,17,"FW,MF",27-007,19,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Renato Veiga,13,CB,22-323,90,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Tomás Araújo,4,CB,24-032,90,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,,,c95830e9
+INT-World Cup,2026,2026-06-17 Portugal-Congo DR,POR,Vitinha,23,DM,26-124,82,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,c95830e9
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Alexis Saelemaekers,22,AM,26-359,57,0,0,0,0,2,0,0,0,0,0,1,1,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Arthur Theate,3,DF,26-027,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Brandon Mechele,4,CB,33-144,90,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Dodi Lukebakio,14,"FW,MF",28-270,33,0,0,0,0,2,1,0,0,0,1,0,2,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Hans Vanaken,20,MF,33-301,33,0,0,0,0,2,0,0,0,0,0,0,1,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Kevin De Bruyne,7,AM,34-358,86,0,0,0,0,5,1,0,0,0,3,0,10,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Leandro Trossard,10,AM,31-199,90,0,0,0,0,1,0,0,0,1,1,1,3,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Matias Fernandez-Pardo,26,"FW,MF",21-138,4,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Maxim De Cuyper,5,LB,25-181,90,0,0,0,0,5,4,0,0,0,1,0,3,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Nathan Ngoy,25,CB,23-011,65,0,0,0,0,1,0,0,1,2,0,0,0,2,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Nicolas Raskin,23,DM,25-118,57,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Romelu Lukaku,9,FW,33-039,72,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Thibaut Courtois,1,GK,34-041,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Thomas Meunier,15,RB,34-282,57,0,0,0,0,0,0,0,0,1,0,0,3,1,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Timothy Castagne,21,"DF,MF",30-198,33,0,0,0,0,0,0,0,0,0,0,0,5,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,BEL,Youri Tielemans,8,DM,29-045,90,0,0,0,0,2,1,0,0,0,2,1,4,2,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Ali Nemati,19,CB,30-133,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Alireza Beiranvand,1,GK,33-273,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Alireza Jahanbakhsh,7,"FW,MF",32-314,45,0,0,0,0,1,0,0,0,2,0,0,0,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Amirhossein Hosseinzadeh,18,FW,25-234,6,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Ehsan Hajsafi,3,LB,36-116,65,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Hossein Kanaanizadegan,13,CB,32-090,90,0,0,0,0,1,1,0,0,0,0,0,0,0,2,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Mehdi Taremi,9,FW,33-338,90,0,0,0,0,1,1,0,0,2,2,2,0,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Mehdi Torabi,16,MF,31-284,25,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Milad Mohammadi,5,"DF,MF",32-265,25,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Mohammad Mohebi,8,LM,27-183,65,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Ramin Rezaeian,23,RM,36-092,90,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Saeid Ezatolahi,6,CM,29-263,84,0,0,0,0,2,1,1,0,2,0,0,0,2,4,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Saleh Hardani,2,RB,27-177,45,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Saman Ghoddos,14,CM,32-288,78,0,0,0,0,0,0,0,0,1,0,0,0,2,1,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Shahriar Moghanlou,20,MF,31-182,12,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,,,c96f559b
+INT-World Cup,2026,2026-06-21 Belgium-IR Iran,IRN,Shoja' Khalilzadeh,4,CB,37-038,90,0,0,0,0,1,0,0,0,1,0,0,0,2,1,0,,,c96f559b
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Amadou Onana,24,MF,24-319,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Arthur Theate,3,CB,26-037,120,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Brandon Mechele,4,CB,33-154,120,0,0,0,0,1,0,1,0,2,0,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Charles De Ketelaere,17,AM,25-113,45,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Diego Moreira,19,MF,21-329,58,0,0,0,0,0,0,0,0,2,1,1,5,1,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Dodi Lukebakio,14,"FW,MF",28-280,65,0,0,0,0,3,0,0,0,0,0,0,1,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Hans Vanaken,20,DM,33-311,62,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Jeremy Doku,11,AM,24-035,55,0,0,0,0,0,0,0,0,0,4,0,2,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Kevin De Bruyne,7,AM,35-003,55,0,0,0,0,2,0,0,0,0,0,0,2,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Leandro Trossard,10,FW,31-209,108,0,1,0,0,2,1,0,0,1,3,0,1,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Maxim De Cuyper,5,LB,25-191,77,0,0,0,0,2,1,0,0,2,0,0,2,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Nicolas Raskin,23,MF,25-128,65,0,0,0,0,1,0,0,0,3,0,0,1,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Romelu Lukaku,9,FW,33-049,75,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Thibaut Courtois,1,GK,34-051,120,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Thomas Meunier,15,"DF,MF",34-292,43,0,1,0,0,1,0,0,0,3,0,0,3,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Timothy Castagne,21,RB,30-208,120,0,0,0,0,1,0,0,0,4,0,0,2,2,2,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,BEL,Youri Tielemans,8,DM,29-055,120,2,0,1,1,4,2,0,0,4,2,0,5,1,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Bara Sapoko Ndiaye,22,MF,18-182,26,0,0,0,0,1,1,0,0,0,2,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,El Hadji Malick Diouf,25,"DF,MF",21-185,28,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Habib Diarra,21,CM,22-179,72,1,0,0,0,2,1,0,0,0,1,0,0,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Ibrahim Mbaye,20,FW,18-158,48,0,0,0,0,2,0,0,0,0,1,0,2,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Idrissa Gueye,5,DM,36-278,94,0,0,0,0,2,1,0,0,0,0,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Iliman Ndiaye,13,FW,26-117,72,0,0,0,0,1,0,0,0,1,1,0,1,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Ismail Jakobs,14,LB,26-318,92,0,0,0,0,0,0,0,0,1,0,0,5,1,2,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Ismaila Sarr,18,FW,28-126,120,1,0,0,0,5,1,0,0,1,5,0,0,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Krépin Diatta,15,RB,27-126,120,0,0,0,0,0,0,0,0,3,4,0,3,2,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Lamine Camara,8,MF,22-181,55,0,0,0,0,0,0,1,0,2,0,0,1,1,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Mory Diaw,23,GK,33-009,120,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Moussa Niakhaté,19,CB,30-115,120,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Nicolas Jackson,11,FW,25-011,28,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Pape Gueye,26,CM,27-158,65,0,0,0,0,2,0,0,0,2,1,0,3,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Pape Matar Sarr,17,MF,23-290,48,0,0,0,0,2,0,0,0,0,0,0,0,0,1,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Pathé Ciss,6,CB,32-107,120,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,cf968279
+INT-World Cup,2026,2026-07-01 Belgium-Senegal,SEN,Sadio Mané,10,FW,34-082,92,0,0,0,0,1,1,0,0,2,4,2,4,0,1,0,,,cf968279
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Amad Diallo,15,"FW,MF",23-354,31,1,0,0,0,2,2,0,0,0,0,1,2,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Ange-Yoan Bonny,9,FW,22-248,59,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Bazoumana Touré,24,MF,20-120,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Christ Inao Oulaï,26,CM,20-085,59,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Elye Wahi,12,FW,23-179,31,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Emmanuel Agbadou,20,CB,29-013,90,0,0,0,0,3,1,0,0,0,0,0,0,2,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Evann Guessand,22,"FW,MF",24-364,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Franck Kessié,8,CM,29-193,90,0,0,0,0,1,1,0,0,2,0,0,2,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Ghislain Konan,3,LB,30-185,89,0,0,0,0,2,0,0,0,0,1,0,5,2,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Guéla Doué,17,RB,23-256,90,0,0,0,0,1,0,0,0,2,1,0,5,4,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Ibrahim Sangaré,18,DM,28-210,90,0,0,0,0,1,0,0,0,1,1,0,0,0,2,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Nicolas Pépé,19,FW,31-032,86,0,1,0,0,2,1,0,0,0,1,0,7,0,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Odilon Kossounou,7,CB,25-177,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Oumar Diakité,14,FW,22-192,4,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Yahia Fofana,1,GK,25-313,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,CIV,Yan Diomandé,11,FW,19-228,89,0,0,0,0,1,0,0,0,1,3,0,7,3,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Alexander Sørloth,7,FW,30-207,70,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Andreas Schjelderup,21,"FW,MF",22-029,20,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Antonio Nusa,20,FW,21-074,70,1,0,0,0,1,1,1,0,1,1,1,0,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,David Møller Wolfe,5,LB,24-068,90,0,0,0,0,0,0,0,0,2,0,0,0,0,2,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Erling Haaland,9,FW,25-344,90,1,0,0,0,4,2,0,0,0,0,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Fredrik Aursnes,14,"DF,MF",30-202,8,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Kristoffer Ajer,3,CB,28-074,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Marcus Pedersen,16,RB,25-349,82,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Martin Ødegaard,10,CM,27-195,90,0,1,0,0,1,0,0,0,2,1,0,3,1,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Oscar Bobb,22,"FW,MF",22-353,20,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Patrick Berg,6,CM,28-218,90,0,1,0,0,0,0,0,0,0,0,0,2,3,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Sander Berge,8,DM,28-136,90,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Torbjørn Heggem,17,CB,27-169,90,0,0,0,0,1,1,0,0,0,0,0,0,1,1,0,,,d280258e
+INT-World Cup,2026,2026-06-30 Côte d'Ivoire-Norway,NOR,Ørjan Nyland,1,GK,35-293,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d280258e
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Camilo Vargas,12,GK,37-116,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Daniel Muñoz,2,RB,30-038,90,0,0,0,0,0,0,0,0,1,0,0,2,2,2,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Davinson Sánchez,23,CB,30-021,90,0,0,0,0,2,1,0,0,1,2,0,0,0,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Gustavo Puerta,14,CM,22-345,90,0,0,0,0,2,1,0,0,3,3,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,James Rodríguez,10,FW,34-356,45,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Jaminton Campaz,21,"FW,MF",26-040,1,0,0,0,0,2,1,0,0,0,0,0,1,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Jefferson Lerma,16,DM,31-251,90,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Jhon Arias,11,CM,28-285,72,1,0,0,0,1,1,1,0,1,0,0,0,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Jhon Córdoba,9,FW,33-053,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Jhon Lucumí,3,CB,28-007,90,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Johan Mojica,17,LB,33-316,90,0,0,0,0,1,1,0,0,0,1,0,4,1,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Juan Quintero,20,"FW,MF",33-166,18,0,0,0,0,2,0,0,0,0,0,0,3,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Luis Díaz,7,FW,29-171,89,0,0,0,0,5,2,0,0,1,0,2,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Luis Suárez,25,FW,28-213,83,0,1,0,0,2,0,0,0,4,2,0,2,3,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,COL,Richard Ríos,6,MF,26-031,45,0,0,0,0,3,1,1,0,3,1,0,1,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Abdul Fatawu Issahaku,7,"FW,MF",22-117,29,0,0,0,0,0,0,1,0,1,2,0,2,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Alidu Seidu,2,DF,26-029,78,0,0,0,0,0,0,1,0,1,0,0,1,1,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Antoine Semenyo,11,FW,26-177,90,0,0,0,0,3,0,0,0,1,3,0,2,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Caleb Yirenkyi,3,CM,20-169,78,0,0,0,0,0,0,1,0,2,0,0,1,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Derrick Luckassen,23,CB,31-000,90,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Elisha Owusu,15,MF,28-238,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Ernest Nuamah,24,"FW,MF",22-244,12,0,0,0,0,0,0,0,0,2,1,0,0,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Gideon Mensah,14,LB,27-350,90,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Iñaki Williams,19,FW,32-018,61,0,0,0,0,3,0,0,0,0,1,0,4,0,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Jerome Opoku,18,CB,27-262,90,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Jordan Ayew,9,FW,34-295,78,0,0,0,0,0,0,0,0,0,2,0,3,1,1,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Kwasi Sibo,8,CM,28-009,61,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Lawrence Ati-Zigi,1,GK,29-216,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Marvin Senaya,26,RB,25-156,12,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Prince Kwabena Adu,25,FW,22-283,12,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,d4ac0040
+INT-World Cup,2026,2026-07-03 Colombia-Ghana,GHA,Thomas Partey,5,DM,33-020,90,0,0,0,0,2,0,0,0,0,2,0,0,0,1,0,,,d4ac0040
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Ahmed Fatouh,13,LB,28-091,90,0,0,0,0,1,1,0,0,0,1,0,3,3,2,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Emam Ashour,8,LW,28-121,84,0,0,0,0,3,0,0,0,1,3,0,2,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Hamdy Fathy,14,CB,31-265,40,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Hamza Abdelkarim,9,FW,18-171,15,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Hossam Abdelmaguid,4,DF,25-052,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Marwan Attia,19,CM,27-313,90,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mohamed Abdelmonem,6,DF,27-140,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mohamed Hany,3,RB,30-147,90,0,1,0,0,1,0,0,0,0,0,0,4,1,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mohamed Salah,10,FW,34-006,84,1,1,0,0,5,2,0,0,0,1,0,4,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mohanad Lasheen,17,CM,30-023,90,0,0,0,0,0,0,1,0,1,0,0,0,4,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mostafa Shobeir,23,GK,26-037,90,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Mostafa Ziko,11,RW,29-055,75,1,1,0,0,4,1,0,0,2,1,0,2,1,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Omar Marmoush,22,FW,27-134,75,0,0,0,0,3,1,0,0,0,4,0,1,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Ramy Rabia,5,"DF,MF",33-032,50,0,0,0,0,0,0,0,0,2,0,0,0,2,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Trézéguet,7,"FW,MF",31-263,15,1,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Yasser Ibrahim,2,CB,33-131,90,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,EGY,Zizo,25,MF,30-162,6,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Ben Old,19,MF,23-312,25,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Callum McCowatt,20,AM,27-052,65,0,0,0,0,2,2,1,0,2,0,0,2,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Chris Wood,9,FW,34-196,90,0,0,0,0,1,0,0,0,1,0,3,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Elijah Just,11,AM,26-051,84,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Finn Surman,16,CB,22-271,90,1,0,0,0,1,1,0,0,3,0,0,0,0,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Francis de Vries,3,DF,31-205,6,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Jesse Randall,21,MF,23-306,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Joe Bell,6,DM,27-055,90,0,0,0,0,1,0,0,0,2,0,0,0,1,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Liberato Cacace,13,LB,25-267,75,0,0,0,0,0,0,0,0,1,3,0,2,0,1,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Marko Stamenic,8,DM,24-122,90,0,0,0,0,2,0,0,0,0,0,0,0,0,2,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Max Crocombe,1,GK,32-313,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Michael Boxall,5,CB,37-307,90,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Ryan Thomas,23,"FW,MF",31-183,15,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Sarpreet Singh,10,AM,27-121,75,0,0,0,0,1,0,1,0,1,2,0,2,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Tim Payne,2,RB,32-162,84,0,1,0,0,0,0,0,0,1,0,0,5,1,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-21 New Zealand-Egypt,NZL,Tyler Bindon,4,DF,21-145,6,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,,,d5699a16
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Bukayo Saka,7,AM,24-295,62,0,1,0,0,3,0,0,0,1,1,1,5,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Djed Spence,25,"DF,MF",25-322,28,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Eberechi Eze,21,"FW,MF",27-363,20,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Elliot Anderson,8,DM,23-233,83,0,0,0,0,1,1,0,0,1,3,0,5,2,2,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Ezri Konsa,2,CB,28-247,90,0,0,0,0,0,0,0,0,3,3,0,0,1,1,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Harry Kane,9,FW,32-334,83,1,0,0,0,3,2,0,0,2,1,1,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Jarell Quansah,26,RB,23-149,62,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Jordan Henderson,14,MF,36-010,7,0,0,0,0,0,0,0,0,0,1,0,2,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Jordan Pickford,1,GK,32-112,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Jude Bellingham,10,DM,22-363,70,1,1,0,0,2,1,0,0,0,4,0,2,4,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Marc Guéhi,6,CB,25-349,90,0,0,0,0,0,0,0,0,0,2,0,0,0,2,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Marcus Rashford,11,AM,28-239,90,0,0,0,0,5,1,0,0,1,0,1,6,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Morgan Rogers,17,AM,23-336,90,0,0,0,0,0,0,0,0,2,1,1,0,2,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Nico O'Reilly,3,LB,21-098,90,0,0,0,0,1,0,0,0,2,0,0,1,3,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Noni Madueke,20,"FW,MF",24-109,28,0,0,0,0,1,1,0,0,0,0,0,2,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,ENG,Ollie Watkins,19,"FW,MF",30-179,7,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Alberto Quintero,19,"FW,MF",38-191,3,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Andrés Andrade Cedeño,16,CB,27-254,90,0,0,0,0,0,0,1,0,1,0,0,1,1,2,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Azarías Londoño,24,MF,25-006,20,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Carlos Harvey,14,CM,26-144,87,0,0,0,0,2,0,0,0,2,1,0,0,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Cristian Martínez,6,RM,29-141,90,0,0,0,0,0,0,0,0,1,2,0,2,1,1,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Erick Davis,15,DF,35-088,3,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Fidel Escobar,4,CB,31-169,90,0,0,0,0,0,0,0,0,1,0,0,1,2,1,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Ismael Díaz,10,"FW,MF",29-046,20,0,0,0,0,4,0,0,0,0,0,2,0,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Jorge Gutiérrez,26,LB,27-299,87,0,0,0,0,0,0,0,0,1,2,0,0,1,1,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,José Córdoba,3,CB,25-113,90,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,José Fajardo,17,FW,32-313,45,0,0,0,0,0,0,1,0,2,1,1,0,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,José Luis Rodríguez,7,LM,28-008,70,0,0,0,0,2,1,0,0,2,1,0,1,1,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Michael Amir Murillo,23,RB,30-136,90,0,0,0,0,2,0,0,0,0,3,1,1,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Orlando Mosquera,22,GK,31-184,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Tomás Rodríguez,9,FW,27-110,45,0,0,0,0,1,1,0,0,3,0,0,0,0,0,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Panama-England,PAN,Yoel Bárcenas,11,CM,32-247,70,0,0,0,0,0,0,0,0,1,1,0,2,0,1,0,,,d7e30dec
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Camilo Vargas,12,GK,37-110,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Daniel Muñoz,2,"DF,MF",30-032,4,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Davinson Sánchez,23,CB,30-015,90,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Deiver Machado,22,LB,32-298,90,0,0,0,0,0,0,0,0,1,2,0,1,0,2,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Gustavo Puerta,14,CM,22-339,90,0,0,0,0,4,1,1,0,2,0,0,0,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,James Rodríguez,10,FW,34-350,75,0,0,0,0,3,1,0,0,0,1,0,3,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Jefferson Lerma,16,DM,31-245,59,0,0,0,0,2,1,0,0,0,0,0,0,0,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Jhon Arias,11,CM,28-279,75,0,0,0,0,3,2,0,0,3,1,0,0,2,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Jhon Córdoba,9,FW,33-047,59,0,0,0,0,2,1,0,0,0,1,1,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Jhon Lucumí,3,CB,28-001,90,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Juan Quintero,20,"FW,MF",33-160,15,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Kevin Castaño,5,MF,25-271,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Luis Díaz,7,FW,29-165,90,0,0,0,0,4,0,0,0,0,0,1,1,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Luis Suárez,25,FW,28-207,31,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Richard Ríos,6,MF,26-025,31,0,0,0,0,1,0,0,0,3,1,0,0,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,COL,Santiago Arias,4,RB,34-165,86,0,0,0,0,0,0,0,0,1,0,0,2,2,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Bruno Fernandes,8,AM,31-292,90,0,0,0,0,2,1,0,0,0,2,0,2,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Cristiano Ronaldo,7,FW,41-142,90,0,0,0,0,3,1,0,0,1,2,2,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Diogo Costa,1,GK,26-281,90,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Diogo Dalot,5,"DF,MF",27-101,45,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,João Cancelo,20,RB,32-031,45,0,0,0,0,0,0,0,0,0,0,0,3,0,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,João Félix,11,AM,26-229,69,0,0,0,0,3,0,0,0,0,0,0,3,1,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,João Neves,15,MF,21-273,45,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Matheus Nunes,6,"DF,MF",27-304,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Nuno Mendes,25,LB,24-008,89,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Pedro Neto,18,AM,26-110,90,0,0,0,0,0,0,0,0,2,1,0,3,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Rafael Leão,17,"FW,MF",27-017,21,0,0,0,0,1,0,0,0,0,1,0,1,0,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Renato Veiga,13,CB,22-333,90,0,0,0,0,0,0,0,0,1,0,0,0,0,3,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Rúben Dias,3,CB,29-044,90,0,0,0,0,0,0,0,0,2,0,0,0,0,2,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Rúben Neves,21,DM,29-106,45,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Samu Costa,24,MF,25-212,21,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,ded93e98
+INT-World Cup,2026,2026-06-27 Colombia-Portugal,POR,Vitinha,23,DM,26-134,69,0,0,0,0,1,0,0,0,0,2,0,0,0,1,0,,,ded93e98
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Alexis Mac Allister,20,CM,27-180,90,0,0,0,0,0,0,0,0,2,1,0,0,3,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Cristian Romero,13,CB,28-056,56,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Emiliano Martínez,23,GK,33-293,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Enzo Fernández,24,CM,25-156,90,0,0,0,0,2,0,0,0,2,1,0,0,1,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Facundo Medina,25,LB,27-025,81,0,1,0,0,0,0,1,0,1,1,0,0,1,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Julián Álvarez,9,"FW,MF",26-142,27,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Lautaro Martínez,22,FW,28-304,64,0,0,0,0,0,0,0,0,2,2,0,0,1,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Leandro Paredes,5,MF,31-358,9,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Lionel Messi,10,FW,38-363,90,2,0,0,1,7,4,0,0,0,4,1,2,2,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Lisandro Martínez,6,CB,28-155,90,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Nahuel Molina,26,RB,28-077,90,0,0,0,0,0,0,0,0,1,0,0,0,1,2,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Nicolás González,15,"FW,MF",28-077,26,0,0,0,0,2,0,0,0,0,2,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Nicolás Otamendi,19,DF,38-130,34,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Nicolás Tagliafico,3,DF,33-295,9,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Rodrigo De Paul,7,RW,32-029,81,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,ARG,Thiago Almada,16,LW,25-057,63,0,0,0,0,0,0,0,0,0,0,1,0,2,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Alexander Prass,22,"DF,MF",25-027,23,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Alexander Schlager,1,GK,30-141,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Carney Chukwuemeka,17,MF,22-245,6,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,David Alaba,8,CB,33-363,66,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Kevin Danso,3,CB,27-276,90,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Konrad Laimer,20,LB,29-026,90,0,0,0,0,0,0,1,0,1,3,0,0,0,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Marcel Sabitzer,9,AM,32-097,90,0,0,0,0,3,1,0,0,0,1,0,7,1,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Marco Friedl,23,DF,28-098,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Marko Arnautović,7,"FW,MF",37-064,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Michael Gregoritsch,11,FW,32-065,84,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Nicolas Seiwald,6,DM,25-049,90,0,0,0,0,0,0,0,0,0,0,0,1,1,3,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Patrick Wimmer,21,"FW,MF",25-023,13,0,0,0,0,1,0,0,0,3,1,0,0,0,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Paul Wanner,24,AM,20-181,67,0,0,0,0,1,0,0,0,2,1,0,1,1,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Romano Schmid,18,AM,26-146,77,0,0,0,0,0,0,0,0,2,4,0,0,2,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Stefan Posch,5,RB,29-039,67,0,0,0,0,0,0,1,0,1,0,0,2,1,0,0,,,e7d8a062
+INT-World Cup,2026,2026-06-22 Argentina-Austria,AUT,Xaver Schlager,4,DM,28-267,90,0,0,0,0,0,0,0,0,3,0,0,1,2,1,0,,,e7d8a062
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Adam Hložek,9,FW,23-334,63,0,0,0,0,0,0,0,0,1,3,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Alexandr Sojka,24,MF,23-083,4,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,David Douděra,21,LM,28-024,90,0,0,0,0,4,0,0,0,0,1,0,5,0,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Denis Višinský,26,FW,23-095,55,0,0,0,0,3,0,0,0,0,1,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Ladislav Krejčí,7,CB,27-065,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Lukáš Provod,17,"FW,MF",29-244,35,0,0,0,0,0,0,0,0,1,0,0,3,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Lukáš Červ,12,CM,25-075,86,0,0,0,0,2,1,0,0,1,1,0,0,3,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Matej Kovar,1,GK,26-038,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Michal Sadílek,18,CM,27-024,90,0,0,0,0,2,0,0,0,0,2,0,7,2,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Patrik Schick,10,FW,30-151,27,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Pavel Šulc,15,FW,25-177,90,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Robin Hranáč,4,CB,26-146,90,0,0,0,0,0,0,0,0,2,0,0,1,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Tomáš Chorý,19,FW,31-149,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Tomáš Holeš,3,CB,33-085,63,0,0,0,0,0,0,0,0,1,2,0,0,3,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Tomáš Souček,22,MF,31-117,23,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,CZE,Vladimír Coufal,5,RM,33-306,90,0,0,0,0,1,0,0,0,1,2,0,8,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,César Montes,3,CB,29-120,90,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Edson Álvarez,4,DM,28-243,90,0,0,0,0,0,0,1,0,4,1,0,0,3,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Gilberto Mora,19,CM,17-253,71,0,0,0,0,1,0,0,0,0,1,0,1,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Guillermo Martínez Ayala,22,FW,31-101,62,0,0,0,0,0,0,0,0,3,1,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Guillermo Ochoa,13,GK,40-346,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Israel Reyes,15,CB,26-032,90,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Jesús Gallardo,23,"DF,MF",31-313,13,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Jorge Sánchez,2,RB,28-196,90,0,1,0,0,1,1,0,0,1,1,0,5,1,2,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Julián Quiñones,16,FW,29-092,90,1,0,0,0,4,1,0,0,1,1,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Luis Romo,7,CM,31-019,62,0,1,0,0,0,0,0,0,1,1,0,0,1,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Mateo Chávez,20,LB,22-043,77,1,0,0,0,1,1,0,0,1,1,0,1,1,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Obed Vargas,18,MF,20-323,28,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Raúl Rangel,1,GK,26-119,77,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Roberto Alvarado,25,FW,27-290,90,0,1,0,0,1,0,0,0,0,0,0,5,0,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Santiago Giménez,11,FW,25-067,28,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,,,f26b468c
+INT-World Cup,2026,2026-06-24 Czechia-Mexico,MEX,Álvaro Fidalgo,8,MF,29-076,19,1,0,0,0,1,1,0,0,0,0,0,1,0,1,0,,,f26b468c
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Camilo Vargas,12,GK,37-106,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Daniel Muñoz,2,RB,30-028,90,1,0,0,0,2,1,0,0,2,0,1,1,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Davinson Sánchez,23,CB,30-011,90,0,0,0,0,1,1,0,0,1,1,0,0,1,2,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Gustavo Puerta,14,CM,22-335,90,0,0,0,0,5,2,0,0,1,4,0,1,1,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,James Rodríguez,10,FW,34-346,57,0,0,0,0,1,1,0,0,0,2,0,5,0,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Jefferson Lerma,16,DM,31-241,90,0,0,0,0,0,0,1,0,1,2,0,0,0,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Jhon Arias,11,CM,28-275,76,0,0,0,0,2,1,0,0,0,1,0,1,3,2,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Jhon Córdoba,9,FW,33-043,33,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Jhon Lucumí,3,CB,27-362,90,0,0,0,0,1,0,1,0,1,0,0,0,0,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Johan Mojica,17,LB,33-306,90,0,0,0,0,1,1,0,0,0,2,0,2,1,2,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Juan Quintero,20,"FW,MF",33-156,33,0,1,0,0,1,0,0,0,0,0,0,2,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Luis Díaz,7,FW,29-161,90,0,0,0,0,5,2,0,0,3,0,5,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Luis Suárez,25,FW,28-203,57,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COL,Richard Ríos,6,MF,26-021,14,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Aaron Wan-Bissaka,2,RB,28-209,90,0,0,0,0,0,0,0,0,0,0,0,1,3,3,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Arthur Masuaku,26,LB,32-228,71,0,0,0,0,0,0,0,0,0,1,0,5,1,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Axel Tuanzebe,4,CB,28-221,90,0,0,0,0,0,0,0,0,2,1,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Chancel Mbemba,22,CB,31-319,90,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Charles Pickel,18,"DF,MF",29-039,19,0,0,0,0,1,0,1,0,2,1,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Cédric Bakambu,17,FW,35-073,56,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Edo Kayembe,25,CM,28-020,71,0,0,0,0,1,0,0,0,3,1,0,2,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Joris Kayembe,12,"DF,FW",31-319,19,0,0,0,0,1,0,0,0,0,0,0,2,2,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Lionel Mpasi,1,GK,31-326,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Nathanaël Mbuku,7,"FW,MF",24-099,9,0,0,0,0,1,1,0,0,1,2,0,2,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Ngal'Ayel Mukau,6,CM,21-232,45,0,0,0,0,0,0,0,0,0,2,0,0,1,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Noah Sadiki,14,MF,21-188,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Samuel Moutoussamy,8,CM,29-315,81,0,0,0,0,1,0,0,0,3,0,0,1,2,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Simon Banza,23,"FW,MF",29-314,34,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Steve Kapuadi,3,CB,28-054,90,0,0,0,0,0,0,0,0,2,0,0,0,0,1,0,,,f2e8741b
+INT-World Cup,2026,2026-06-23 Colombia-Congo DR,COD,Yoane Wissa,20,FW,29-293,90,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,,,f2e8741b
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Andrés Cubas,14,CM,30-021,90,0,0,0,0,0,0,0,0,5,0,0,0,4,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Antonio Sanabria,9,FW,30-100,61,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Damián Bobadilla,16,CM,24-336,45,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Diego Gómez,8,RW,23-077,79,0,0,0,0,4,0,1,0,1,0,0,0,1,2,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Gustavo Gómez,15,CB,33-037,90,0,0,0,0,0,0,0,0,2,0,1,0,0,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Gustavo Velásquez,2,DF,35-056,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Juan Cáceres,4,RB,26-011,78,0,0,0,0,0,0,1,0,3,2,0,3,3,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Julio Enciso,19,FW,22-140,90,0,1,0,0,2,0,0,0,0,4,0,1,2,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Júnior Alonso,6,LB,33-123,90,0,0,0,0,0,0,1,0,1,1,0,1,2,2,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Kaku,17,MF,31-152,11,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Mauricio,11,MF,25-021,45,1,0,0,0,1,1,0,0,0,1,0,0,2,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Miguel Almirón,10,LW,32-122,78,0,0,0,0,2,0,1,0,1,1,0,0,1,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Omar Alderete,3,CB,29-168,90,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Orlando Gill,12,GK,26-001,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Ramón Sosa,7,"FW,MF",26-285,12,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,PAR,Álex Arce,18,FW,30-361,29,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Alex Freeman,16,RB,21-307,90,0,1,0,0,0,0,0,0,1,0,0,1,1,2,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Antonee Robinson,5,LB,28-308,90,0,0,0,0,0,0,0,0,1,0,0,7,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Chris Richards,3,CB,26-076,90,0,0,0,0,1,0,0,0,3,1,0,0,1,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Christian Pulisic,10,AM,27-267,45,0,1,0,0,0,0,0,0,1,1,0,2,1,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Folarin Balogun,20,FW,24-344,71,2,0,0,0,5,3,0,0,0,4,2,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Gio Reyna,7,MF,23-211,9,1,0,0,0,1,1,0,0,1,2,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Malik Tillman,17,DM,24-015,81,0,1,0,0,5,2,0,0,1,4,0,1,0,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Matt Freese,24,GK,27-283,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Ricardo Pepi,9,FW,23-154,19,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Sebastian Berhalter,14,MF,25-033,45,0,0,0,0,1,0,0,0,0,1,0,1,0,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Sergiño Dest,2,AM,25-221,71,0,0,0,0,0,0,0,0,0,0,0,2,0,2,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Tim Ream,13,CB,38-250,90,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Timothy Weah,21,"DF,FW",26-110,19,0,0,0,0,2,0,0,0,2,0,0,0,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Tyler Adams,4,DM,27-118,90,0,0,0,0,0,0,1,0,2,3,0,0,2,3,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 United States-Paraguay,USA,Weston McKennie,8,AM,27-288,90,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,,,f6c0596c
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Amar Dedić,7,RB,23-298,90,0,0,0,0,0,0,0,0,1,1,0,0,2,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Amar Memić,15,LW,25-143,73,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Armin Gigovic,8,MF,24-067,29,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Benjamin Tahirovic,6,CM,23-101,90,0,0,0,0,1,0,0,0,0,1,0,2,1,1,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Dženis Burnić,17,MF,28-021,7,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Ermedin Demirović,10,FW,28-079,90,0,0,0,0,1,1,1,0,4,1,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Esmir Bajraktarevic,20,RW,21-094,73,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Ivan Bašić,13,CM,24-043,61,0,0,0,0,0,0,0,0,2,0,0,5,0,2,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Ivan Šunjić,14,MF,29-246,17,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Jovo Lukić,25,FW,27-196,61,1,0,0,0,3,2,1,0,1,0,0,0,1,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Kerim Alajbegović,19,MF,18-264,17,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Nikola Katić,18,CB,29-245,90,0,0,0,0,0,0,1,0,2,0,0,0,4,3,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Nikola Vasilj,1,GK,30-192,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Samed Baždar,9,FW,22-132,29,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Sead Kolašinac,5,LB,32-357,83,0,1,0,0,0,0,0,0,3,2,0,2,3,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,BIH,Tarik Muharemovic,4,CB,23-104,90,0,0,0,0,1,0,0,0,1,1,0,0,1,2,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Ali Ahmed,20,MF,25-245,30,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Alistair Johnston,2,RB,27-247,90,0,0,0,0,1,0,1,0,2,2,0,2,1,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Cyle Larin,9,"FW,MF",31-056,15,1,0,0,0,2,1,0,0,0,1,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Derek Cornelius,13,CB,28-199,90,0,0,0,0,1,0,0,0,0,1,0,1,2,1,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Ismaël Koné,8,CM,23-361,90,0,0,0,0,1,0,0,0,1,2,0,2,1,2,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Jacob Shaffelburg,14,MF,26-198,30,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Jonathan David,10,FW,26-149,60,0,0,0,0,3,1,0,0,0,1,0,0,1,1,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Jonathan Osorio,21,MF,34-000,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Liam Millar,11,LW,26-258,60,0,0,0,0,0,0,0,0,1,0,0,4,2,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Luc De Fougerolles,4,CB,20-243,90,0,0,0,0,0,0,1,0,2,4,0,0,2,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Maxime Crépeau,16,GK,32-032,90,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Promise David,24,FW,24-344,30,0,1,0,0,1,0,0,0,2,1,0,0,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Richie Laryea,22,LB,31-156,90,0,0,0,0,1,1,0,0,0,1,0,0,4,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Stephen Eustáquio,7,CM,29-173,89,0,0,0,0,1,0,0,0,2,3,0,9,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Tajon Buchanan,17,RW,27-124,60,0,0,0,0,0,0,0,0,0,2,0,3,0,0,0,,,f6d2bd84
+INT-World Cup,2026,2026-06-12 Canada-Bosnia–Herz,CAN,Tani Oluwaseyi,12,FW,26-028,75,0,0,0,0,2,1,0,0,0,2,1,0,0,0,0,,,f6d2bd84

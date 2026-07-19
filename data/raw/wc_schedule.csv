@@ -1,0 +1,89 @@
+game_id,date,round,home,away,home_goals,away_goals,venue,neutral
+beebb792,2026-06-11,Group stage,KOR,CZE,2,1,Estadio Akron,True
+3c1e3816,2026-06-11,Group stage,MEX,RSA,2,0,Estadio Banorte,True
+f6d2bd84,2026-06-12,Group stage,CAN,BIH,1,1,BMO Field,True
+f6c0596c,2026-06-12,Group stage,USA,PAR,4,1,SoFi Stadium,True
+4ff2342a,2026-06-13,Group stage,AUS,TUR,2,0,BC Place Stadium,True
+72d993fd,2026-06-13,Group stage,BRA,MAR,1,1,MetLife Stadium,True
+58c3106f,2026-06-13,Group stage,HAI,SCO,0,1,Gillette Stadium,True
+58580af9,2026-06-13,Group stage,QAT,SUI,1,1,Levi's Stadium,True
+f8ee7eef,2026-06-14,Group stage,CIV,ECU,1,0,Lincoln Financial Field,True
+a2c54ed9,2026-06-14,Group stage,GER,CUW,7,1,Reliant Stadium,True
+faa0cb98,2026-06-14,Group stage,NED,JPN,2,2,AT&T Stadium,True
+6df52cfd,2026-06-14,Group stage,SWE,TUN,5,1,Estadio BBVA,True
+5f18a385,2026-06-15,Group stage,BEL,EGY,1,1,Lumen Field,True
+a039dc32,2026-06-15,Group stage,IRN,NZL,2,2,SoFi Stadium,True
+82de5964,2026-06-15,Group stage,KSA,URU,1,1,Hard Rock Stadium,True
+c100284d,2026-06-15,Group stage,ESP,CPV,0,0,Mercedes-Benz Stadium,True
+881ab666,2026-06-16,Group stage,ARG,ALG,3,0,GEHA Field at Arrowhead Stadium,True
+140e19d9,2026-06-16,Group stage,AUT,JOR,3,1,Levi's Stadium,True
+2712fac7,2026-06-16,Group stage,FRA,SEN,3,1,MetLife Stadium,True
+17eda16a,2026-06-16,Group stage,IRQ,NOR,1,4,Gillette Stadium,True
+c42ce3be,2026-06-17,Group stage,ENG,CRO,4,2,AT&T Stadium,True
+9f71086a,2026-06-17,Group stage,GHA,PAN,1,0,BMO Field,True
+c95830e9,2026-06-17,Group stage,POR,COD,1,1,Reliant Stadium,True
+3329959e,2026-06-17,Group stage,UZB,COL,1,3,Estadio Banorte,True
+60dedabb,2026-06-18,Group stage,CAN,QAT,6,0,BC Place Stadium,True
+02f675d6,2026-06-18,Group stage,CZE,RSA,1,1,Mercedes-Benz Stadium,True
+50a429da,2026-06-18,Group stage,MEX,KOR,1,0,Estadio Akron,True
+5134daab,2026-06-18,Group stage,SUI,BIH,4,1,SoFi Stadium,True
+48cce92a,2026-06-19,Group stage,BRA,HAI,3,0,Lincoln Financial Field,True
+2a469714,2026-06-19,Group stage,SCO,MAR,0,1,Gillette Stadium,True
+82209c60,2026-06-19,Group stage,TUR,PAR,0,1,Levi's Stadium,True
+580cb771,2026-06-19,Group stage,USA,AUS,2,0,Lumen Field,True
+ca7eecdb,2026-06-20,Group stage,ECU,CUW,0,0,GEHA Field at Arrowhead Stadium,True
+43fec9f3,2026-06-20,Group stage,GER,CIV,2,1,BMO Field,True
+816f4180,2026-06-20,Group stage,NED,SWE,5,1,Reliant Stadium,True
+27695f4a,2026-06-20,Group stage,TUN,JPN,0,4,Estadio BBVA,True
+c96f559b,2026-06-21,Group stage,BEL,IRN,0,0,SoFi Stadium,True
+d5699a16,2026-06-21,Group stage,NZL,EGY,1,3,BC Place Stadium,True
+0fcac1d8,2026-06-21,Group stage,ESP,KSA,4,0,Mercedes-Benz Stadium,True
+bc0e570b,2026-06-21,Group stage,URU,CPV,2,2,Hard Rock Stadium,True
+e7d8a062,2026-06-22,Group stage,ARG,AUT,2,0,AT&T Stadium,True
+31f1f241,2026-06-22,Group stage,FRA,IRQ,3,0,Lincoln Financial Field,True
+eb19002c,2026-06-22,Group stage,JOR,ALG,1,2,Levi's Stadium,True
+7382111b,2026-06-22,Group stage,NOR,SEN,3,2,MetLife Stadium,True
+f2e8741b,2026-06-23,Group stage,COL,COD,1,0,Estadio Akron,True
+3dac8725,2026-06-23,Group stage,ENG,GHA,0,0,Gillette Stadium,True
+28a6d770,2026-06-23,Group stage,PAN,CRO,0,1,BMO Field,True
+904bbbdc,2026-06-23,Group stage,POR,UZB,5,0,Reliant Stadium,True
+a59cb59d,2026-06-24,Group stage,BIH,QAT,3,1,Lumen Field,True
+f26b468c,2026-06-24,Group stage,CZE,MEX,0,3,Estadio Banorte,True
+2307866a,2026-06-24,Group stage,MAR,HAI,4,2,Mercedes-Benz Stadium,True
+0ef71ab6,2026-06-24,Group stage,SCO,BRA,0,3,Hard Rock Stadium,True
+311661a5,2026-06-24,Group stage,RSA,KOR,1,0,Estadio BBVA,True
+199a57aa,2026-06-24,Group stage,SUI,CAN,2,1,BC Place Stadium,True
+89835aff,2026-06-25,Group stage,CUW,CIV,0,2,Lincoln Financial Field,True
+cc4ebc5b,2026-06-25,Group stage,ECU,GER,2,1,MetLife Stadium,True
+994aa701,2026-06-25,Group stage,JPN,SWE,1,1,AT&T Stadium,True
+c8fa19f5,2026-06-25,Group stage,PAR,AUS,0,0,Levi's Stadium,True
+63b14e23,2026-06-25,Group stage,TUN,NED,1,3,GEHA Field at Arrowhead Stadium,True
+358fd0fc,2026-06-25,Group stage,TUR,USA,3,2,SoFi Stadium,True
+8d6d70b6,2026-06-26,Group stage,CPV,KSA,0,0,Reliant Stadium,True
+acc93b55,2026-06-26,Group stage,EGY,IRN,1,1,Lumen Field,True
+f527457d,2026-06-26,Group stage,NZL,BEL,1,5,BC Place Stadium,True
+1bcdcfc8,2026-06-26,Group stage,NOR,FRA,1,4,Gillette Stadium,True
+583c1910,2026-06-26,Group stage,SEN,IRQ,5,0,BMO Field,True
+48dd64d5,2026-06-26,Group stage,URU,ESP,0,1,Estadio Akron,True
+79a8f8c8,2026-06-27,Group stage,ALG,AUT,3,3,GEHA Field at Arrowhead Stadium,True
+ded93e98,2026-06-27,Group stage,COL,POR,0,0,Hard Rock Stadium,True
+6287f9c7,2026-06-27,Group stage,COD,UZB,3,1,Mercedes-Benz Stadium,True
+a051b2ea,2026-06-27,Group stage,CRO,GHA,2,1,Lincoln Financial Field,True
+5ec98037,2026-06-27,Group stage,JOR,ARG,1,3,AT&T Stadium,True
+d7e30dec,2026-06-27,Group stage,PAN,ENG,0,2,MetLife Stadium,True
+c4104726,2026-06-28,Round of 32,RSA,CAN,0,1,SoFi Stadium,True
+58289f35,2026-06-29,Round of 32,BRA,JPN,2,1,Reliant Stadium,True
+89da405b,2026-06-29,Round of 32,GER,PAR,1,1,Gillette Stadium,True
+bebca560,2026-06-29,Round of 32,NED,MAR,1,1,Estadio BBVA,True
+d280258e,2026-06-30,Round of 32,CIV,NOR,1,2,AT&T Stadium,True
+da47849b,2026-06-30,Round of 32,FRA,SWE,3,0,MetLife Stadium,True
+5eca3d3a,2026-06-30,Round of 32,MEX,ECU,2,0,Estadio Banorte,True
+cf968279,2026-07-01,Round of 32,BEL,SEN,3,2,Lumen Field,True
+520a5665,2026-07-01,Round of 32,ENG,COD,2,1,Mercedes-Benz Stadium,True
+89aea7f3,2026-07-01,Round of 32,USA,BIH,2,0,Levi's Stadium,True
+87717b95,2026-07-02,Round of 32,POR,CRO,2,1,BMO Field,True
+288fba4d,2026-07-02,Round of 32,ESP,AUT,3,0,SoFi Stadium,True
+b2f307a9,2026-07-02,Round of 32,SUI,ALG,2,0,BC Place Stadium,True
+675b328b,2026-07-03,Round of 32,ARG,CPV,3,2,Hard Rock Stadium,True
+3ccca695,2026-07-03,Round of 32,AUS,EGY,1,1,AT&T Stadium,True
+d4ac0040,2026-07-03,Round of 32,COL,GHA,1,0,GEHA Field at Arrowhead Stadium,True

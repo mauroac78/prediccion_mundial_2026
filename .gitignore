@@ -1,9 +1,21 @@
+# Entorno virtual y cachés de Python (pesados / regenerables)
 .venv/
 __pycache__/
 *.pyc
-data/raw/*.parquet
-data/raw/*.csv
-data/cache/*.parquet
+
+# Basura del sistema operativo y de herramientas de scraping
+.DS_Store
+.Rhistory
+downloaded_files/
+*.lock
+
+# Config local de Claude Code (la del proyecto, launch.json, sí se sube)
+.claude/settings.local.json
+
+# Salidas regenerables: se sube el dashboard.html (es el producto), no los
+# CSV/PNG intermedios que se regeneran con python -m src.evaluate / simulate.
 outputs/*.csv
 outputs/*.png
-outputs/*.html
+
+# Datos del torneo (data/raw/*, data/cache/*) SÍ se suben: son chicos y dejan
+# el proyecto completo y reproducible sin tener que re-scrapear.

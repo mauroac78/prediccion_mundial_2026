@@ -1,0 +1,331 @@
+date,home,away,team,is_home,scorer,assist,minute,body_part,situation,goal_type,xg,xgot,shot_x,shot_y,assist_x,assist_y,gm_y,gm_z,gm_location
+2026-06-11,MEX,RSA,MEX,True,Julián Quiñones,Erik Lira,9,right-foot,assisted,regular,0.195,0.098,15.6,43.6,,,49.7,3.2,low-centre
+2026-06-11,MEX,RSA,MEX,True,Raúl Jiménez,Roberto Alvarado,67,head,assisted,regular,0.512,0.978,4.6,47.0,22.1,81.2,53.0,9.5,low-left
+2026-06-12,CAN,BIH,BIH,False,Jovo Lukić,Sead Kolašinac,21,head,corner,regular,0.64,0.987,1.8,51.2,2.6,59.7,50.7,13.3,low-centre
+2026-06-12,KOR,CZE,CZE,False,Ladislav Krejčí,Vladimír Coufal,59,head,throw-in-set-piece,regular,0.215,0.584,5.0,53.8,9.7,100.0,47.4,19.6,low-right
+2026-06-12,KOR,CZE,KOR,True,Hwang In-beom,Kang-in Lee,67,right-foot,assisted,regular,0.311,0.879,10.9,38.1,32.4,47.4,45.8,5.7,low-right
+2026-06-12,CAN,BIH,CAN,True,Cyle Larin,Promise David,78,right-foot,assisted,regular,0.071,0.642,14.6,48.0,21.6,43.3,46.1,8.9,low-right
+2026-06-12,KOR,CZE,KOR,True,Hyeon-gyu Oh,Hwang In-beom,80,left-foot,assisted,regular,0.373,0.569,4.8,54.6,4.6,76.9,52.0,14.6,low-left
+2026-06-13,USA,PAR,USA,True,Damián Bobadilla,,7,right-foot,regular,own,,,7.9,45.8,,,48.3,2.5,low-centre
+2026-06-13,QAT,SUI,SUI,False,Breel Embolo,,17,right-foot,penalty,penalty,0.788,0.864,11.5,50.0,,,54.2,6.3,low-left
+2026-06-13,BRA,MAR,MAR,False,Ismael Saibari,Brahim Díaz,21,right-foot,fast-break,regular,0.636,0.269,23.1,48.3,,,50.1,12.0,low-centre
+2026-06-13,USA,PAR,USA,True,Folarin Balogun,Christian Pulišić,31,right-foot,assisted,regular,0.155,0.482,12.5,42.0,,,47.6,3.8,low-right
+2026-06-13,BRA,MAR,BRA,True,Vinícius Júnior,Bruno Guimarães,32,right-foot,assisted,regular,0.08,0.539,7.9,33.1,,,47.1,22.2,high-right
+2026-06-13,USA,PAR,USA,True,Folarin Balogun,Malik Tillman,45,left-foot,assisted,regular,0.143,0.894,12.8,56.5,46.8,67.8,54.3,32.9,high-left
+2026-06-13,USA,PAR,PAR,False,Mauricio,Julio Enciso,73,left-foot,set-piece,regular,0.217,0.417,11.9,41.9,22.6,57.4,47.8,1.9,low-right
+2026-06-13,USA,PAR,USA,True,Giovanni Reyna,Alexander Freeman,90,right-foot,assisted,regular,0.077,0.621,13.9,62.9,16.9,85.9,54.0,16.5,low-left
+2026-06-13,QAT,SUI,QAT,True,Miro Muheim,,90,head,regular,own,,0.75,6.8,52.6,,,46.8,17.1,low-right
+2026-06-14,GER,CUW,GER,True,Felix Nmecha,Florian Wirtz,6,right-foot,assisted,regular,0.059,0.537,14.7,38.0,20.4,44.8,46.5,17.7,low-right
+2026-06-14,GER,CUW,CUW,False,Livano Comenencia,,21,left-foot,regular,regular,0.084,0.296,15.4,60.9,,,53.9,17.7,low-left
+2026-06-14,AUS,TUR,AUS,True,Nestory Irankunda,Paul Okon-Engstler,27,right-foot,assisted,regular,0.4,0.821,13.0,43.6,63.1,17.8,53.4,1.9,low-left
+2026-06-14,HAI,SCO,SCO,False,John McGinn,,28,left-foot,regular,regular,0.14,0.337,14.2,51.7,,,49.4,24.7,high-centre
+2026-06-14,GER,CUW,GER,True,Nico Schlotterbeck,Nathaniel Brown,38,head,corner,regular,0.25,0.887,4.8,54.2,0.5,99.5,52.3,11.4,low-left
+2026-06-14,GER,CUW,GER,True,Kai Havertz,,45,left-foot,penalty,penalty,0.788,0.853,11.5,50.0,,,53.7,2.5,low-left
+2026-06-14,GER,CUW,GER,True,Jamal Musiala,Joshua Kimmich,47,right-foot,assisted,regular,0.072,0.559,6.4,66.0,27.1,75.1,53.9,3.2,low-left
+2026-06-14,NED,JPN,NED,True,Virgil van Dijk,Ryan Gravenberch,51,head,set-piece,regular,0.06,0.354,8.8,41.3,25.6,84.0,46.6,10.8,low-right
+2026-06-14,NED,JPN,JPN,False,Keito Nakamura,Takefusa Kubo,57,right-foot,assisted,regular,0.025,0.388,18.8,38.2,7.1,25.4,54.5,5.1,low-left
+2026-06-14,NED,JPN,NED,True,Crysencio Summerville,Ryan Gravenberch,64,left-foot,assisted,regular,0.019,0.506,15.0,70.0,23.2,63.9,54.4,5.7,low-left
+2026-06-14,GER,CUW,GER,True,Nathaniel Brown,Deniz Undav,68,right-foot,assisted,regular,0.182,0.242,11.7,44.4,14.2,46.3,46.7,4.4,low-right
+2026-06-14,AUS,TUR,AUS,True,Connor Metcalfe,,75,left-foot,regular,regular,0.027,0.146,24.3,56.6,,,46.3,4.4,low-right
+2026-06-14,GER,CUW,GER,True,Deniz Undav,Joshua Kimmich,78,right-foot,assisted,regular,0.502,0.988,6.6,47.0,4.5,61.8,52.8,14.6,low-left
+2026-06-14,GER,CUW,GER,True,Kai Havertz,Deniz Undav,88,left-foot,fast-break,regular,0.177,0.529,11.4,37.0,41.3,37.6,50.0,7.0,low-centre
+2026-06-14,NED,JPN,JPN,False,Daichi Kamada,Koki Ogawa,89,head,corner,regular,0.14,0.656,8.7,52.4,,,46.2,27.9,high-right
+2026-06-14,CIV,ECU,CIV,True,Amad Diallo,Wilfried Singo,90,left-foot,assisted,regular,0.163,0.865,15.0,53.0,15.0,76.5,54.4,5.7,low-left
+2026-06-15,SWE,TUN,SWE,True,Yasin Ayari,,7,right-foot,regular,regular,0.054,0.197,24.4,43.1,,,47.8,24.7,high-right
+2026-06-15,BEL,EGY,EGY,False,Emam Ashour,Mohamed Salah,20,right-foot,assisted,regular,0.08,0.167,21.9,46.2,31.2,68.7,53.3,4.4,low-left
+2026-06-15,SWE,TUN,SWE,True,Alexander Isak,Viktor Gyökeres,30,right-foot,fast-break,regular,0.042,0.23,17.6,30.4,53.6,28.4,46.3,7.6,low-right
+2026-06-15,KSA,URU,KSA,True,Abdulelah Al-Amri,,41,right-foot,corner,regular,0.419,0.229,3.2,50.1,,,49.4,8.2,low-centre
+2026-06-15,SWE,TUN,TUN,False,Omar Rekik,Hannibal Mejbri,43,head,throw-in-set-piece,regular,0.032,0.329,8.2,59.9,17.9,95.5,53.5,3.8,low-left
+2026-06-15,SWE,TUN,SWE,True,Viktor Gyökeres,Alexander Isak,59,right-foot,assisted,regular,0.358,0.582,11.6,61.4,,,52.8,8.2,low-left
+2026-06-15,BEL,EGY,BEL,True,Mohamed Hany,,66,left-foot,regular,own,,,5.7,48.5,,,53.7,24.1,high-left
+2026-06-15,KSA,URU,URU,False,Maximiliano Araújo,,80,left-foot,regular,regular,0.175,0.284,4.1,37.7,,,53.5,15.8,low-left
+2026-06-15,SWE,TUN,SWE,True,Mattias Svanberg,Alexander Isak,84,right-foot,set-piece,regular,0.086,0.704,11.0,54.4,12.8,57.2,51.3,3.2,low-centre
+2026-06-15,SWE,TUN,SWE,True,Yasin Ayari,Lucas Bergvall,90,right-foot,assisted,regular,0.015,0.197,21.4,68.6,,,54.1,19.6,low-left
+2026-06-16,IRN,NZL,NZL,False,Elijah Just,Chris Wood,7,right-foot,assisted,regular,0.11,0.47,9.2,52.4,13.4,45.2,48.2,29.8,high-centre
+2026-06-16,IRQ,NOR,NOR,False,Erling Haaland,David Møller Wolfe,29,left-foot,assisted,regular,0.875,0.995,2.4,53.4,11.0,25.5,47.9,20.9,high-right
+2026-06-16,IRN,NZL,IRN,True,Ramin Rezaeian,,32,right-foot,regular,regular,0.348,0.78,6.4,55.1,,,52.9,12.0,low-left
+2026-06-16,IRQ,NOR,IRQ,True,Aymen Hussein,Amir Al-Ammari,39,head,assisted,regular,0.081,0.599,8.2,52.6,1.2,28.0,46.3,12.7,low-right
+2026-06-16,IRQ,NOR,NOR,False,Erling Haaland,,43,right-foot,regular,regular,0.373,0.423,3.8,48.4,,,50.8,3.8,low-centre
+2026-06-16,IRN,NZL,NZL,False,Elijah Just,,55,right-foot,fast-break,regular,0.198,0.173,10.6,63.2,,,48.7,19.6,low-centre
+2026-06-16,IRN,NZL,IRN,True,Mohammad Mohebi,Ramin Rezaeian,64,head,assisted,regular,0.285,0.875,8.6,50.0,22.4,90.1,53.4,8.2,low-left
+2026-06-16,FRA,SEN,FRA,True,Kylian Mbappé,Michael Olise,66,right-foot,assisted,regular,0.313,0.407,7.6,61.7,26.4,87.6,51.5,1.9,low-centre
+2026-06-16,IRQ,NOR,NOR,False,Leo Østigård,Martin Ødegaard,76,head,corner,regular,0.235,0.8,3.6,52.2,0.5,99.5,51.2,26.0,high-centre
+2026-06-16,FRA,SEN,FRA,True,Bradley Barcola,Adrien Rabiot,82,right-foot,fast-break,regular,0.429,0.554,9.5,64.0,50.6,48.3,47.4,8.2,low-right
+2026-06-16,FRA,SEN,FRA,True,Kylian Mbappé,,90,right-foot,regular,regular,0.036,0.107,26.0,56.4,,,52.3,24.7,high-left
+2026-06-16,FRA,SEN,SEN,False,Ibrahim Mbaye,Iliman Ndiaye,90,right-foot,fast-break,regular,0.097,0.157,9.8,69.8,45.4,59.1,47.6,26.6,high-right
+2026-06-16,IRQ,NOR,NOR,False,Aymen Hussein,,90,other,set-piece,own,,,2.1,51.9,,,47.1,13.3,low-right
+2026-06-17,POR,COD,POR,True,João Neves,Pedro Neto,6,head,assisted,regular,0.052,0.526,10.1,46.8,15.7,11.7,46.4,19.0,low-right
+2026-06-17,ENG,CRO,ENG,True,Harry Kane,,12,right-foot,penalty,penalty,0.788,0.632,11.5,50.0,,,46.8,12.7,low-right
+2026-06-17,ARG,ALG,ARG,True,Lionel Messi,Rodrigo De Paul,17,left-foot,regular,regular,0.049,0.713,19.0,46.0,54.5,52.0,47.0,36.0,high-right
+2026-06-17,AUT,JOR,AUT,True,Romano Schmid,,20,right-foot,regular,regular,0.04,0.629,19.0,45.0,,,46.3,36.3,high-right
+2026-06-17,ENG,CRO,CRO,False,Martin Baturina,Petar Sučić,36,right-foot,assisted,regular,0.043,0.053,21.0,64.8,13.5,64.5,52.7,24.7,high-left
+2026-06-17,ENG,CRO,ENG,True,Harry Kane,Declan Rice,42,head,corner,regular,0.041,0.234,9.9,48.4,0.5,99.3,53.3,10.8,low-left
+2026-06-17,POR,COD,COD,False,Yoane Wissa,Arthur Masuaku,45,head,corner,regular,0.394,0.806,5.5,46.6,20.4,82.6,52.4,31.7,high-left
+2026-06-17,ENG,CRO,CRO,False,Petar Musa,Ivan Perišić,45,right-foot,assisted,regular,0.143,0.111,7.4,40.1,8.4,53.2,50.6,7.6,low-centre
+2026-06-17,ENG,CRO,ENG,True,Jude Bellingham,Elliot Anderson,47,right-foot,assisted,regular,0.098,0.618,8.7,68.0,,,54.0,2.5,low-left
+2026-06-17,AUT,JOR,JOR,False,Ali Olwan,Noor Al-Rawabdeh,50,right-foot,fast-break,regular,0.085,0.784,13.6,36.0,66.0,34.0,45.4,18.4,low-right
+2026-06-17,ARG,ALG,ARG,True,Lionel Messi,,60,right-foot,regular,regular,0.698,0.893,7.0,47.0,,,47.7,4.6,low-right
+2026-06-17,ARG,ALG,ARG,True,Lionel Messi,Nicolás González,76,left-foot,regular,regular,0.132,0.408,16.0,46.0,18.2,33.6,53.2,9.0,low-left
+2026-06-17,AUT,JOR,AUT,True,Yazan Al-Arab,,76,head,corner,own,,,4.6,44.9,,,46.5,21.5,high-right
+2026-06-17,ENG,CRO,ENG,True,Marcus Rashford,Bukayo Saka,85,right-foot,assisted,regular,0.057,0.503,12.8,39.3,29.7,66.0,46.5,6.3,low-right
+2026-06-17,AUT,JOR,AUT,True,Marko Arnautović,,90,right-foot,penalty,penalty,0.788,0.598,11.5,50.0,,,53.0,13.9,low-left
+2026-06-17,GHA,PAN,GHA,True,Caleb Yirenkyi,Brandon Thomas-Asante,90,right-foot,fast-break,regular,0.965,0.995,2.4,51.4,5.0,29.1,47.3,20.9,high-right
+2026-06-18,CZE,RSA,CZE,True,Michal Sadílek,Alexandr Sojka,6,left-foot,throw-in-set-piece,regular,0.184,0.466,11.4,41.1,20.6,39.4,48.9,10.8,low-centre
+2026-06-18,CAN,QAT,CAN,True,Cyle Larin,,16,left-foot,corner,regular,0.309,0.758,4.5,49.6,,,46.5,4.4,low-right
+2026-06-18,CAN,QAT,CAN,True,Jonathan David,,29,right-foot,regular,regular,0.101,0.386,11.1,63.2,,,46.2,7.6,low-right
+2026-06-18,UZB,COL,COL,False,Daniel Muñoz,Luis Díaz,40,right-foot,assisted,regular,0.477,0.469,8.1,47.2,28.6,33.8,51.1,24.1,high-centre
+2026-06-18,CAN,QAT,CAN,True,Jonathan David,,45,right-foot,regular,regular,0.982,0.993,0.7,50.2,,,49.4,8.9,low-centre
+2026-06-18,UZB,COL,UZB,True,Abbosbek Fayzullaev,,60,head,regular,regular,0.982,0.995,1.5,48.9,,,52.6,20.3,high-left
+2026-06-18,CAN,QAT,CAN,True,Nathan-Dylan Saliba,,64,right-foot,free-kick,regular,0.063,0.19,22.5,62.1,,,47.2,1.3,low-right
+2026-06-18,UZB,COL,COL,False,Luis Díaz,Gustavo Puerta,65,right-foot,assisted,regular,0.226,0.366,13.4,40.7,24.6,56.6,46.4,7.0,low-right
+2026-06-18,SUI,BIH,SUI,True,Johan Manzambi,,74,right-foot,regular,regular,0.066,0.291,11.7,48.2,,,47.8,32.9,high-right
+2026-06-18,CAN,QAT,CAN,True,Mohamed Naceur Almanai,,75,right-foot,regular,own,,,2.7,53.6,,,47.4,11.4,low-right
+2026-06-18,CZE,RSA,RSA,False,Teboho Mokoena,,83,right-foot,penalty,penalty,0.788,0.75,11.5,50.0,,,53.5,7.6,low-left
+2026-06-18,SUI,BIH,SUI,True,Rubén Vargas,Breel Embolo,84,right-foot,assisted,regular,0.268,0.479,11.8,41.1,13.7,62.8,48.0,1.9,low-right
+2026-06-18,UZB,COL,COL,False,Jaminton Campaz,Cucho Hernández,90,head,assisted,regular,0.129,0.489,7.6,45.8,7.4,93.6,52.6,10.1,low-left
+2026-06-18,SUI,BIH,SUI,True,Granit Xhaka,,90,left-foot,penalty,penalty,0.788,0.924,11.5,50.0,,,45.8,1.3,low-right
+2026-06-18,SUI,BIH,BIH,False,Ermin Mahmić,,90,right-foot,corner,regular,0.062,0.163,15.2,48.6,,,48.7,31.7,high-centre
+2026-06-18,SUI,BIH,SUI,True,Johan Manzambi,Rubén Vargas,90,right-foot,assisted,regular,0.445,0.418,9.5,45.7,3.1,28.2,50.0,5.1,low-centre
+2026-06-18,CAN,QAT,CAN,True,Jonathan David,Nathan-Dylan Saliba,90,left-foot,assisted,regular,0.623,0.975,7.7,42.9,,,53.9,20.9,high-left
+2026-06-19,SCO,MAR,MAR,False,Ismael Saibari,Brahim Díaz,2,right-foot,assisted,regular,0.13,0.454,7.6,69.2,38.5,94.9,51.6,28.5,high-centre
+2026-06-19,USA,AUS,USA,True,Cameron Burgess,,11,left-foot,regular,own,,,3.7,50.6,,,52.4,26.0,high-left
+2026-06-19,USA,AUS,USA,True,Alexander Freeman,,43,head,set-piece,regular,0.337,0.945,3.3,51.1,,,46.1,10.1,low-right
+2026-06-19,MEX,KOR,MEX,True,Luis Romo,,50,right-foot,regular,regular,0.069,0.217,13.2,48.3,,,51.0,9.5,low-centre
+2026-06-20,TUR,PAR,PAR,False,Matías Galarza,Julio Enciso,2,left-foot,assisted,regular,0.032,0.148,24.0,48.5,27.2,55.8,45.4,1.9,low-right
+2026-06-20,NED,SWE,NED,True,Brian Brobbey,Cody Gakpo,5,right-foot,assisted,regular,0.659,0.867,4.9,50.2,12.8,21.9,49.1,9.5,low-centre
+2026-06-20,NED,SWE,NED,True,Brian Brobbey,Denzel Dumfries,17,right-foot,assisted,regular,0.633,0.983,4.1,53.4,,,53.8,0.6,low-left
+2026-06-20,BRA,HAI,BRA,True,Matheus Cunha,,23,left-foot,fast-break,regular,0.603,0.843,6.7,48.6,,,52.9,3.8,low-left
+2026-06-20,GER,CIV,CIV,False,Franck Kessié,,30,right-foot,regular,regular,0.305,0.964,6.9,55.1,,,53.7,4.4,low-left
+2026-06-20,BRA,HAI,BRA,True,Matheus Cunha,Vinícius Júnior,36,left-foot,fast-break,regular,0.225,0.791,10.7,33.6,30.1,47.2,54.1,25.3,high-left
+2026-06-20,BRA,HAI,BRA,True,Vinícius Júnior,Lucas Paquetá,45,right-foot,assisted,regular,0.282,0.21,9.7,33.1,58.5,40.5,50.1,3.2,low-centre
+2026-06-20,NED,SWE,NED,True,Cody Gakpo,Denzel Dumfries,47,left-foot,assisted,regular,0.947,0.979,1.3,47.2,7.1,74.4,49.1,3.8,low-centre
+2026-06-20,NED,SWE,NED,True,Cody Gakpo,Crysencio Summerville,54,right-foot,fast-break,regular,0.131,0.662,13.8,36.8,30.7,42.3,54.2,2.5,low-left
+2026-06-20,NED,SWE,SWE,False,Anthony Elanga,Alexander Isak,59,left-foot,fast-break,regular,0.3,0.645,13.6,39.3,51.3,50.7,53.4,19.0,low-left
+2026-06-20,GER,CIV,GER,True,Deniz Undav,Nadiem Amiri,68,left-foot,assisted,regular,0.626,0.811,5.1,47.9,22.5,82.2,50.6,29.8,high-centre
+2026-06-20,NED,SWE,NED,True,Crysencio Summerville,Memphis Depay,89,right-foot,assisted,regular,0.086,0.68,18.4,47.6,42.9,30.9,53.9,3.8,low-left
+2026-06-20,GER,CIV,GER,True,Deniz Undav,Felix Nmecha,90,left-foot,assisted,regular,0.348,0.311,13.2,44.8,27.5,37.4,52.4,7.6,low-left
+2026-06-21,TUN,JPN,JPN,False,Daichi Kamada,Keito Nakamura,4,left-foot,assisted,regular,0.725,0.984,3.5,47.4,0.8,33.6,50.6,1.3,low-centre
+2026-06-21,ESP,KSA,ESP,True,Lamine Yamal,Mikel Oyarzabal,10,right-foot,assisted,regular,0.276,0.913,1.9,56.0,9.0,24.4,47.2,3.8,low-right
+2026-06-21,ESP,KSA,ESP,True,Mikel Oyarzabal,Aymeric Laporte,21,left-foot,corner,regular,0.188,0.298,5.2,43.2,9.7,45.2,47.9,10.1,low-right
+2026-06-21,URU,CPV,CPV,False,Kevin Pina,,21,right-foot,free-kick,regular,0.039,0.222,30.3,52.8,,,46.2,4.4,low-right
+2026-06-21,ESP,KSA,ESP,True,Mikel Oyarzabal,Dani Olmo,24,left-foot,assisted,regular,0.493,0.964,2.4,54.9,7.5,43.4,46.1,25.3,high-right
+2026-06-21,TUN,JPN,JPN,False,Ayase Ueda,Ko Itakura,31,right-foot,fast-break,regular,0.03,0.092,16.9,73.0,54.5,73.8,53.5,3.8,low-left
+2026-06-21,URU,CPV,URU,True,Maximiliano Araújo,,44,head,regular,regular,0.89,0.992,2.7,49.9,,,50.3,7.0,low-centre
+2026-06-21,URU,CPV,URU,True,Agustín Canobbio,Maximiliano Araújo,45,right-foot,assisted,regular,0.558,0.659,7.0,50.9,7.4,38.2,48.3,4.4,low-centre
+2026-06-21,ESP,KSA,ESP,True,Hassan Tambakti,,49,other,corner,own,,,2.5,52.7,,,46.5,6.3,low-right
+2026-06-21,URU,CPV,CPV,False,Hélio Varela,,61,right-foot,regular,regular,0.403,0.978,24.3,68.9,,,49.7,1.9,low-centre
+2026-06-21,TUN,JPN,JPN,False,Junya Ito,Ayase Ueda,69,right-foot,assisted,regular,0.589,0.594,10.8,55.5,39.3,42.2,47.8,3.2,low-right
+2026-06-21,TUN,JPN,JPN,False,Ayase Ueda,Kaishu Sano,83,head,assisted,regular,0.284,0.895,5.8,47.0,2.2,75.6,45.8,18.4,low-right
+2026-06-22,FRA,IRQ,FRA,True,Kylian Mbappé,Michael Olise,14,left-foot,assisted,regular,0.042,0.093,19.7,69.2,12.0,86.8,52.5,19.6,low-left
+2026-06-22,NZL,EGY,NZL,True,Finn Surman,Tim Payne,15,head,corner,regular,0.13,0.532,7.1,48.4,0.5,0.5,53.2,20.9,high-left
+2026-06-22,ARG,AUT,ARG,True,Lionel Messi,Facundo Medina,38,left-foot,fast-break,regular,0.239,0.316,14.7,47.4,9.3,18.3,52.9,11.4,low-left
+2026-06-22,FRA,IRQ,FRA,True,Kylian Mbappé,Ousmane Dembélé,54,right-foot,assisted,regular,0.377,0.906,8.2,45.8,7.9,58.6,47.5,2.5,low-right
+2026-06-22,NZL,EGY,EGY,False,Mostafa Ziko,Mohamed Hany,58,head,assisted,regular,0.186,0.168,8.6,46.8,11.2,85.4,51.3,31.0,high-centre
+2026-06-22,FRA,IRQ,FRA,True,Ousmane Dembélé,Michael Olise,66,right-foot,assisted,regular,0.496,0.901,11.1,61.3,26.4,56.6,53.7,3.8,low-left
+2026-06-22,NZL,EGY,EGY,False,Mohamed Salah,Mostafa Ziko,67,left-foot,assisted,regular,0.16,0.816,13.6,57.9,11.1,62.6,53.2,1.3,low-left
+2026-06-22,NZL,EGY,EGY,False,Mahmoud Trézéguet,Mohamed Salah,82,head,corner,regular,0.053,0.196,6.6,40.7,0.5,0.5,53.0,4.4,low-left
+2026-06-22,ARG,AUT,ARG,True,Lionel Messi,,90,left-foot,fast-break,regular,0.201,0.937,4.0,40.5,,,51.3,1.9,low-centre
+2026-06-23,POR,UZB,POR,True,Cristiano Ronaldo,João Cancelo,6,right-foot,assisted,regular,0.175,0.672,7.7,53.6,8.7,82.3,46.0,7.0,low-right
+2026-06-23,POR,UZB,POR,True,Nuno Mendes,,17,left-foot,free-kick,regular,0.168,0.197,18.2,52.8,,,52.6,3.2,low-left
+2026-06-23,POR,UZB,POR,True,Cristiano Ronaldo,Bruno Fernandes,39,right-foot,fast-break,regular,0.275,0.527,9.8,67.4,32.0,48.8,53.9,1.9,low-left
+2026-06-23,NOR,SEN,NOR,True,Marcus Pedersen,,43,right-foot,regular,regular,0.133,0.218,11.0,65.0,,,48.0,26.0,high-right
+2026-06-23,NOR,SEN,NOR,True,Erling Haaland,Martin Ødegaard,48,left-foot,fast-break,regular,0.216,0.524,12.5,41.3,,,47.1,26.6,high-right
+2026-06-23,NOR,SEN,SEN,False,Ismaïla Sarr,Sadio Mané,53,right-foot,assisted,regular,0.191,0.395,8.1,53.8,24.2,51.5,47.6,22.2,high-right
+2026-06-23,PAN,CRO,CRO,False,Ante Budimir,Josip Stanišić,54,left-foot,assisted,regular,0.8,0.994,5.2,47.2,8.6,86.0,53.3,10.8,low-left
+2026-06-23,NOR,SEN,NOR,True,Erling Haaland,Patrick Berg,58,right-foot,assisted,regular,0.303,0.58,9.0,44.9,9.4,26.7,49.4,29.8,high-centre
+2026-06-23,POR,UZB,POR,True,Abduvokhid Nematov,,60,other,corner,own,,,1.1,53.0,,,47.4,7.6,low-right
+2026-06-23,POR,UZB,POR,True,Rafael Leão,,87,right-foot,regular,regular,0.166,0.774,14.1,46.8,,,53.9,30.4,high-left
+2026-06-23,NOR,SEN,SEN,False,Ismaïla Sarr,Nicolas Jackson,90,right-foot,assisted,regular,0.252,0.47,10.0,47.6,16.4,50.1,47.9,21.5,high-right
+2026-06-24,SCO,BRA,BRA,False,Vinícius Júnior,Rayan,7,right-foot,assisted,regular,0.947,0.995,8.1,51.0,,,49.5,2.5,low-centre
+2026-06-24,MAR,HAI,HAI,False,Yassine Bounou,,10,other,regular,own,,0.985,3.8,53.6,,,47.3,10.8,low-right
+2026-06-24,BIH,QAT,BIH,True,Kerim Alajbegović,Ivan Bašić,29,right-foot,assisted,regular,0.057,0.286,20.6,63.4,41.0,29.4,46.1,21.5,high-right
+2026-06-24,BIH,QAT,BIH,True,Mahmud Abunada,,34,other,regular,own,,,1.1,51.5,,,46.8,12.0,low-right
+2026-06-24,MAR,HAI,MAR,True,Achraf Hakimi,,39,left-foot,regular,regular,0.939,0.687,2.0,48.8,,,51.0,1.9,low-centre
+2026-06-24,BIH,QAT,QAT,False,Hassan Al Haydos,Edmilson Junior,42,right-foot,assisted,regular,0.327,0.891,4.9,48.0,3.6,31.3,49.4,2.5,low-centre
+2026-06-24,MAR,HAI,HAI,False,Wilson Isidor,Jean-Kévin Duverne,43,right-foot,assisted,regular,0.028,0.305,23.5,69.5,28.0,63.2,54.0,22.8,high-left
+2026-06-24,MAR,HAI,MAR,True,Ismael Saibari,Achraf Hakimi,45,right-foot,assisted,regular,0.217,0.734,15.0,51.8,5.2,81.5,53.3,2.5,low-left
+2026-06-24,SCO,BRA,BRA,False,Vinícius Júnior,Bruno Guimarães,45,head,assisted,regular,0.766,0.995,3.2,46.8,,,52.4,22.2,high-left
+2026-06-24,SUI,CAN,SUI,True,Rubén Vargas,Johan Manzambi,46,right-foot,assisted,regular,0.253,0.782,9.1,44.4,11.0,88.7,53.6,7.6,low-left
+2026-06-24,SUI,CAN,SUI,True,Johan Manzambi,Breel Embolo,57,right-foot,assisted,regular,0.122,0.077,12.6,64.4,14.4,57.6,50.8,4.4,low-centre
+2026-06-24,SCO,BRA,BRA,False,Matheus Cunha,Bruno Guimarães,60,right-foot,assisted,regular,0.09,0.611,12.0,58.7,15.1,51.1,47.5,2.5,low-right
+2026-06-24,COL,COD,COL,True,Daniel Muñoz,Juan Fernando Quintero,76,left-foot,assisted,regular,0.067,0.585,13.0,66.9,26.2,48.8,46.5,3.8,low-right
+2026-06-24,SUI,CAN,CAN,False,Promise David,Nathan-Dylan Saliba,76,right-foot,assisted,regular,0.545,0.986,11.4,46.8,11.9,69.9,53.1,10.8,low-left
+2026-06-24,MAR,HAI,MAR,True,Soufiane Rahimi,Chadi Riad,78,right-foot,corner,regular,0.074,0.631,9.4,47.2,7.9,59.6,46.8,25.3,high-right
+2026-06-24,BIH,QAT,BIH,True,Ermin Mahmić,Dennis Hadžikadunić,80,right-foot,corner,regular,0.053,0.19,11.8,52.6,,,49.0,5.1,low-centre
+2026-06-24,MAR,HAI,MAR,True,Gessime Yassine,Soufiane Rahimi,89,left-foot,assisted,regular,0.903,0.993,6.5,53.8,1.8,33.1,48.9,11.4,low-centre
+2026-06-25,ECU,GER,GER,False,Leroy Sané,Florian Wirtz,2,left-foot,throw-in-set-piece,regular,0.107,0.54,15.0,49.2,12.3,36.7,53.3,0.6,low-left
+2026-06-25,TUN,NED,NED,False,Ellyes Skhiri,,3,left-foot,regular,own,,,4.6,49.8,,,50.4,5.7,low-centre
+2026-06-25,CUW,CIV,CIV,False,Nicolas Pépé,Yan Diomande,7,left-foot,assisted,regular,0.428,0.981,4.5,47.3,1.6,31.7,49.4,1.9,low-centre
+2026-06-25,TUN,NED,NED,False,Brian Brobbey,Virgil van Dijk,7,right-foot,set-piece,regular,0.452,0.86,6.2,55.3,,,46.8,20.9,high-right
+2026-06-25,ECU,GER,ECU,True,Nilson Angulo,Pedro Vite,9,right-foot,assisted,regular,0.025,0.523,22.1,41.1,,,46.3,4.4,low-right
+2026-06-25,TUN,NED,TUN,True,Hazem Mastouri,Hannibal Mejbri,54,head,corner,regular,0.114,0.801,7.9,50.3,0.5,99.5,54.0,17.1,low-left
+2026-06-25,CZE,MEX,MEX,False,Mateo Chávez,Luis Romo,55,left-foot,assisted,regular,0.426,0.436,10.2,62.6,,,52.0,4.4,low-left
+2026-06-25,JPN,SWE,JPN,True,Daizen Maeda,Ritsu Doan,56,right-foot,assisted,regular,0.598,0.754,9.9,51.8,27.3,61.9,53.2,3.8,low-left
+2026-06-25,CZE,MEX,MEX,False,Julián Quiñones,Jorge Sánchez,61,right-foot,fast-break,regular,0.762,0.995,3.8,48.5,3.3,53.6,49.4,1.3,low-centre
+2026-06-25,JPN,SWE,SWE,False,Anthony Elanga,Viktor Gyökeres,62,left-foot,assisted,regular,0.018,0.132,17.8,78.1,26.7,71.4,53.8,7.6,low-left
+2026-06-25,TUN,NED,NED,False,Jan Paul van Hecke,Tijjani Reijnders,62,head,corner,regular,0.039,0.581,4.4,39.9,0.5,0.5,45.9,29.8,high-right
+2026-06-25,RSA,KOR,RSA,True,Thapelo Maseko,Tshepang Moremi,63,left-foot,fast-break,regular,0.086,0.248,12.3,60.9,13.7,27.9,46.8,5.1,low-right
+2026-06-25,CUW,CIV,CIV,False,Nicolas Pépé,Ibrahim Sangaré,64,left-foot,assisted,regular,0.13,0.573,10.9,66.0,29.8,67.3,53.3,22.2,high-left
+2026-06-25,ECU,GER,ECU,True,Gonzalo Plata,Kevin Rodriguez,77,left-foot,corner,regular,0.569,0.933,1.4,52.8,5.2,59.9,46.0,28.5,high-right
+2026-06-25,CZE,MEX,MEX,False,Álvaro Fidalgo,Roberto Alvarado,90,right-foot,assisted,regular,0.211,0.712,14.9,53.4,12.8,62.0,52.7,24.7,high-left
+2026-06-26,TUR,USA,USA,False,Auston Trusty,Sebastian Berhalter,3,left-foot,corner,regular,0.082,0.349,3.9,64.4,0.6,0.7,46.2,7.6,low-right
+2026-06-26,SEN,IRQ,SEN,True,Habib Diarra,Abdoulaye Seck,4,right-foot,corner,regular,0.514,0.974,3.9,49.4,,,47.1,24.7,high-right
+2026-06-26,NOR,FRA,FRA,False,Ousmane Dembélé,Kylian Mbappé,7,right-foot,assisted,regular,0.088,0.513,11.0,66.7,39.8,32.9,53.2,19.6,low-left
+2026-06-26,TUR,USA,TUR,True,Arda Güler,Barış Alper Yılmaz,10,left-foot,assisted,regular,0.614,0.336,7.6,51.2,14.8,71.5,48.6,15.8,low-centre
+2026-06-26,NOR,FRA,FRA,False,Ousmane Dembélé,Kylian Mbappé,20,left-foot,fast-break,regular,0.114,0.708,22.9,59.1,34.3,40.9,53.7,10.1,low-left
+2026-06-26,NOR,FRA,NOR,True,Thelo Aasgaard,Andreas Schjelderup,21,right-foot,assisted,regular,0.103,0.237,14.7,44.6,22.1,18.0,52.8,1.3,low-left
+2026-06-26,TUR,USA,TUR,True,Barış Alper Yılmaz,Orkun Kökçü,31,right-foot,assisted,regular,0.891,0.993,3.5,51.9,4.2,47.6,45.6,17.1,low-right
+2026-06-26,NOR,FRA,FRA,False,Ousmane Dembélé,Aurélien Tchouaméni,32,left-foot,assisted,regular,0.09,0.661,15.0,61.9,27.7,56.9,53.1,5.7,low-left
+2026-06-26,TUR,USA,USA,False,Sebastian Berhalter,,49,right-foot,throw-in-set-piece,regular,0.054,0.29,17.8,35.8,,,53.9,8.2,low-left
+2026-06-26,SEN,IRQ,SEN,True,Ismaïla Sarr,Lamine Camara,56,right-foot,assisted,regular,0.41,0.956,3.4,50.5,2.3,38.3,51.8,27.9,high-left
+2026-06-26,SEN,IRQ,SEN,True,Pape Gueye,Ismaïla Sarr,59,left-foot,assisted,regular,0.036,0.649,21.7,68.2,8.9,89.5,53.8,24.7,high-left
+2026-06-26,SEN,IRQ,SEN,True,Pape Gueye,Iliman Ndiaye,71,left-foot,assisted,regular,0.137,0.707,15.3,49.6,6.8,67.8,53.9,18.4,low-left
+2026-06-26,SEN,IRQ,SEN,True,Iliman Ndiaye,Pape Gueye,82,right-foot,assisted,regular,0.037,0.185,20.2,66.9,43.8,54.9,47.0,24.7,high-right
+2026-06-26,TUR,USA,TUR,True,Kaan Ayhan,,90,right-foot,throw-in-set-piece,regular,0.597,0.991,2.4,53.2,,,48.1,5.1,low-right
+2026-06-26,NOR,FRA,FRA,False,Désiré Doué,Bradley Barcola,90,head,assisted,regular,0.12,0.634,9.9,50.7,8.7,16.8,46.5,19.0,low-right
+2026-06-27,EGY,IRN,EGY,True,Mahmoud Saber,Mahmoud Trézéguet,5,left-foot,assisted,regular,0.103,0.308,11.4,32.8,6.3,43.5,53.1,8.9,low-left
+2026-06-27,COD,UZB,UZB,False,Eldor Shomurodov,Akmal Mozgovoy,10,left-foot,assisted,regular,0.014,0.293,8.0,26.5,40.2,28.0,46.7,24.1,high-right
+2026-06-27,EGY,IRN,IRN,False,Ramin Rezaeian,,14,right-foot,regular,regular,0.071,0.142,1.9,59.4,,,48.0,19.6,low-right
+2026-06-27,NZL,BEL,BEL,False,Leandro Trossard,,28,right-foot,corner,regular,0.504,0.636,1.9,52.6,,,47.4,18.4,low-right
+2026-06-27,CRO,GHA,CRO,True,Petar Sučić,Mateo Kovačić,31,right-foot,assisted,regular,0.038,0.252,26.1,53.2,29.0,22.1,53.9,3.8,low-left
+2026-06-27,URU,ESP,ESP,False,Alex Baena,Marcos Llorente,42,right-foot,assisted,regular,0.136,0.202,14.1,54.3,7.3,94.1,53.7,4.4,low-left
+2026-06-27,NZL,BEL,BEL,False,Leandro Trossard,Hans Vanaken,50,right-foot,assisted,regular,0.073,0.746,10.0,43.5,7.3,44.0,53.8,26.0,high-left
+2026-06-27,PAN,ENG,ENG,False,Jude Bellingham,Bukayo Saka,62,left-foot,corner,regular,0.103,0.647,7.7,47.4,0.4,0.6,54.0,15.2,low-left
+2026-06-27,NZL,BEL,BEL,False,Kevin De Bruyne,,66,left-foot,regular,regular,0.06,0.212,19.4,44.5,,,46.8,3.8,low-right
+2026-06-27,PAN,ENG,ENG,False,Harry Kane,Jude Bellingham,67,head,assisted,regular,0.181,0.548,6.3,52.2,6.5,22.8,52.1,29.8,high-left
+2026-06-27,COD,UZB,COD,True,Yoane Wissa,,68,right-foot,penalty,penalty,0.788,0.9,11.5,50.0,,,46.0,1.9,low-right
+2026-06-27,CRO,GHA,GHA,False,Derrick Luckassen,Ernest Nuamah,73,left-foot,set-piece,regular,0.54,0.958,4.8,47.7,28.1,74.2,46.1,3.2,low-right
+2026-06-27,COD,UZB,COD,True,Fiston Mayele,,78,right-foot,regular,regular,0.408,0.907,4.3,45.3,,,54.2,25.3,high-left
+2026-06-27,CRO,GHA,CRO,True,Nikola Vlašić,Luka Modrić,83,head,corner,regular,0.048,0.512,8.7,48.0,0.5,99.5,53.5,12.7,low-left
+2026-06-27,NZL,BEL,NZL,True,Elijah Just,,84,left-foot,corner,regular,0.041,0.174,14.4,51.6,,,49.4,26.0,high-centre
+2026-06-27,NZL,BEL,BEL,False,Romelu Lukaku,Nicolas Raskin,86,head,assisted,regular,0.52,0.442,4.2,46.5,6.9,76.3,50.0,7.6,low-centre
+2026-06-27,NZL,BEL,BEL,False,Alexis Saelemaekers,Romelu Lukaku,90,right-foot,fast-break,regular,0.085,0.519,15.6,40.3,14.8,25.5,53.5,15.2,low-left
+2026-06-27,COD,UZB,COD,True,Yoane Wissa,Meschak Elia,90,right-foot,assisted,regular,0.025,0.49,19.8,31.0,4.9,12.8,45.7,1.9,low-right
+2026-06-28,JOR,ARG,ARG,False,Giovani Lo Celso,,19,left-foot,free-kick,regular,0.101,0.699,18.9,62.0,,,53.7,26.6,high-left
+2026-06-28,ALG,AUT,AUT,False,Marko Arnautović,David Alaba,28,right-foot,assisted,regular,0.766,0.753,6.3,46.4,56.8,21.4,47.9,1.3,low-right
+2026-06-28,JOR,ARG,ARG,False,Lautaro Martínez,,31,right-foot,penalty,penalty,0.788,0.598,11.5,50.0,,,52.9,12.7,low-left
+2026-06-28,ALG,AUT,ALG,True,Rafik Belghali,,45,left-foot,regular,regular,0.087,0.674,6.9,61.5,,,46.2,28.5,high-right
+2026-06-28,ALG,AUT,AUT,False,Marcel Sabitzer,Konrad Laimer,55,right-foot,assisted,regular,0.111,0.24,18.4,50.5,10.8,87.0,46.6,20.9,high-right
+2026-06-28,JOR,ARG,JOR,True,Mousa Tamari,Ehsan Haddad,55,left-foot,assisted,regular,0.522,0.72,8.2,47.0,16.0,83.6,52.6,23.4,high-left
+2026-06-28,ALG,AUT,ALG,True,Riyad Mahrez,Houssem Aouar,60,left-foot,assisted,regular,0.229,0.907,8.5,59.1,0.4,34.4,46.4,20.9,high-right
+2026-06-28,JOR,ARG,ARG,False,Lionel Messi,,80,left-foot,free-kick,regular,0.083,0.101,24.4,51.6,,,51.8,6.3,low-left
+2026-06-28,ALG,AUT,AUT,False,Saša Kalajdžić,Michael Gregoritsch,90,head,assisted,regular,0.168,0.322,7.1,53.4,2.1,64.3,46.8,7.6,low-right
+2026-06-28,ALG,AUT,ALG,True,Riyad Mahrez,Houssem Aouar,90,right-foot,assisted,regular,0.472,0.85,8.7,61.5,22.4,67.6,53.6,5.1,low-left
+2026-06-28,RSA,CAN,CAN,False,Stephen Eustaquio,,90,right-foot,regular,regular,0.097,0.666,18.2,57.5,,,54.2,4.4,low-left
+2026-06-29,BRA,JPN,JPN,False,Kaishu Sano,,29,right-foot,fast-break,regular,0.122,0.656,22.5,56.2,,,54.2,1.9,low-left
+2026-06-29,GER,PAR,PAR,False,Julio Enciso,Matías Galarza,42,head,corner,regular,0.074,0.271,10.3,50.4,8.3,78.1,52.4,14.6,low-left
+2026-06-29,GER,PAR,GER,True,Kai Havertz,Florian Wirtz,54,head,assisted,regular,0.034,0.345,11.1,47.8,28.1,9.3,46.1,10.1,low-right
+2026-06-29,BRA,JPN,BRA,True,Casemiro,Gabriel Magalhães,56,head,assisted,regular,0.293,0.547,3.3,57.1,21.1,28.2,47.1,22.2,high-right
+2026-06-29,BRA,JPN,BRA,True,Gabriel Martinelli,Bruno Guimarães,90,right-foot,assisted,regular,0.433,0.431,10.2,44.2,18.2,50.7,46.3,6.3,low-right
+2026-06-29,GER,PAR,PAR,False,Mauricio,,124,left-foot,shootout,penalty,0.788,0.815,11.5,50.0,,,45.9,17.1,low-right
+2026-06-29,GER,PAR,PAR,False,Gustavo Gómez,,125,right-foot,shootout,penalty,0.788,0.788,11.5,50.0,,,47.7,1.9,low-right
+2026-06-29,GER,PAR,GER,True,Joshua Kimmich,,125,right-foot,shootout,penalty,0.788,0.667,11.5,50.0,,,53.1,5.7,low-left
+2026-06-29,GER,PAR,GER,True,Jamal Musiala,,126,right-foot,shootout,penalty,0.788,0.809,11.5,50.0,,,54.0,1.9,low-left
+2026-06-29,GER,PAR,PAR,False,Matías Galarza,,127,left-foot,shootout,penalty,0.788,0.786,11.5,50.0,,,52.8,1.3,low-left
+2026-06-29,GER,PAR,GER,True,Nadiem Amiri,,130,right-foot,shootout,penalty,0.788,0.837,11.5,50.0,,,47.1,10.1,low-right
+2026-06-29,GER,PAR,PAR,False,José Canale,,132,left-foot,shootout,penalty,0.788,0.985,11.5,50.0,,,47.7,29.1,high-right
+2026-06-30,CIV,NOR,NOR,False,Antonio Nusa,Martin Ødegaard,39,right-foot,assisted,regular,0.022,0.802,12.5,29.5,28.7,46.0,46.0,26.0,high-right
+2026-06-30,FRA,SWE,FRA,True,Kylian Mbappé,Ousmane Dembélé,45,right-foot,corner,regular,0.048,0.869,8.1,37.5,15.2,11.7,45.8,20.3,high-right
+2026-06-30,FRA,SWE,FRA,True,Bradley Barcola,Michael Olise,53,right-foot,fast-break,regular,0.623,0.934,13.6,46.2,32.6,40.0,53.5,25.3,high-left
+2026-06-30,NED,MAR,NED,True,Cody Gakpo,Crysencio Summerville,72,right-foot,assisted,regular,0.096,0.141,12.8,49.4,17.4,60.9,49.3,5.1,low-centre
+2026-06-30,CIV,NOR,CIV,True,Amad Diallo,Nicolas Pépé,74,left-foot,assisted,regular,0.198,0.372,4.2,58.7,,,51.9,16.5,low-left
+2026-06-30,FRA,SWE,FRA,True,Kylian Mbappé,Michael Olise,74,right-foot,assisted,regular,0.325,0.707,8.8,35.6,24.7,31.8,46.7,19.0,low-right
+2026-06-30,CIV,NOR,NOR,False,Erling Haaland,Patrick Berg,86,left-foot,assisted,regular,0.802,0.965,6.7,48.9,7.5,64.8,49.1,3.8,low-centre
+2026-06-30,NED,MAR,MAR,False,Issa Diop,Chemsdine Talbi,90,head,assisted,regular,0.178,0.736,8.7,52.4,,,46.7,25.3,high-right
+2026-06-30,NED,MAR,NED,True,Teun Koopmeiners,,121,left-foot,shootout,penalty,0.788,0.924,11.5,50.0,,,45.8,1.3,low-right
+2026-06-30,NED,MAR,MAR,False,Soufiane Rahimi,,124,right-foot,shootout,penalty,0.788,0.766,11.5,50.0,,,52.8,4.4,low-left
+2026-06-30,NED,MAR,NED,True,Wout Weghorst,,125,right-foot,shootout,penalty,0.788,0.991,11.5,50.0,,,52.9,24.7,high-left
+2026-06-30,NED,MAR,MAR,False,Chemsdine Talbi,,126,right-foot,shootout,penalty,0.788,0.932,11.5,50.0,,,46.4,20.9,high-right
+2026-06-30,NED,MAR,MAR,False,Ismael Saibari,,130,right-foot,shootout,penalty,0.788,0.856,11.5,50.0,,,53.7,1.9,low-left
+2026-07-01,ENG,COD,COD,False,Brian Cipenga,Chancel Mbemba,7,right-foot,assisted,regular,0.076,0.249,9.4,30.6,42.8,77.6,53.6,5.7,low-left
+2026-07-01,MEX,ECU,MEX,True,Julián Quiñones,Roberto Alvarado,22,right-foot,assisted,regular,0.1,0.238,13.2,35.4,63.1,13.8,53.5,21.5,high-left
+2026-07-01,BEL,SEN,SEN,False,Habib Diarra,,25,right-foot,regular,regular,0.702,0.988,4.5,53.8,,,50.8,18.4,low-centre
+2026-07-01,MEX,ECU,MEX,True,Raúl Jiménez,Julián Quiñones,31,right-foot,assisted,regular,0.125,0.804,15.3,52.2,22.8,44.6,45.6,24.7,high-right
+2026-07-01,BEL,SEN,SEN,False,Ismaïla Sarr,Moussa Niakhaté,51,right-foot,assisted,regular,0.392,0.656,10.6,54.0,61.7,4.3,46.8,18.4,low-right
+2026-07-01,ENG,COD,ENG,True,Harry Kane,Anthony Gordon,75,head,assisted,regular,0.316,0.578,7.9,53.4,9.8,23.1,53.8,13.9,low-left
+2026-07-01,ENG,COD,ENG,True,Harry Kane,Anthony Gordon,86,right-foot,assisted,regular,0.065,0.471,13.6,63.4,26.7,49.6,47.2,34.8,high-right
+2026-07-01,BEL,SEN,BEL,True,Romelu Lukaku,Thomas Meunier,86,right-foot,assisted,regular,0.159,0.374,3.9,57.1,2.8,77.1,49.1,21.5,high-centre
+2026-07-01,BEL,SEN,BEL,True,Youri Tielemans,Leandro Trossard,89,head,assisted,regular,0.142,0.658,7.3,53.4,22.7,32.2,51.8,16.5,low-left
+2026-07-01,BEL,SEN,BEL,True,Youri Tielemans,,120,right-foot,penalty,penalty,0.788,0.989,11.5,50.0,,,45.8,25.3,high-right
+2026-07-02,ESP,AUT,ESP,True,Mikel Oyarzabal,Marc Cucurella,36,left-foot,assisted,regular,0.178,0.345,10.8,45.8,12.5,17.2,49.3,1.3,low-centre
+2026-07-02,USA,BIH,USA,True,Folarin Balogun,,45,left-foot,regular,regular,0.21,0.196,13.4,54.5,,,48.7,5.1,low-centre
+2026-07-02,POR,CRO,CRO,False,Ivan Perišić,,53,left-foot,regular,regular,0.214,0.192,8.2,36.4,,,49.3,8.2,low-centre
+2026-07-02,ESP,AUT,ESP,True,Pedro Porro,Alex Baena,66,head,assisted,regular,0.527,0.394,7.3,48.6,5.0,28.6,50.3,5.1,low-centre
+2026-07-02,POR,CRO,POR,True,Cristiano Ronaldo,,68,right-foot,penalty,penalty,0.788,0.92,11.5,50.0,,,50.6,18.4,low-centre
+2026-07-02,USA,BIH,USA,True,Malik Tillman,,82,right-foot,free-kick,regular,0.092,0.093,18.4,34.5,,,53.8,21.5,high-left
+2026-07-02,ESP,AUT,ESP,True,Mikel Oyarzabal,Marc Cucurella,89,right-foot,assisted,regular,0.585,0.905,10.1,49.8,23.5,8.0,46.2,1.9,low-right
+2026-07-02,POR,CRO,POR,True,Gonçalo Ramos,Rafael Leão,90,head,assisted,regular,0.073,0.53,9.1,50.9,23.4,10.7,46.6,17.7,low-right
+2026-07-03,SUI,ALG,SUI,True,Breel Embolo,Johan Manzambi,10,left-foot,fast-break,regular,0.972,0.994,3.2,49.5,,,52.6,14.6,low-left
+2026-07-03,AUS,EGY,EGY,False,Emam Ashour,Karim Hafez,13,head,set-piece,regular,0.174,0.742,7.4,44.4,24.2,71.1,53.7,3.8,low-left
+2026-07-03,ARG,CPV,ARG,True,Lionel Messi,Lisandro Martínez,29,left-foot,assisted,regular,0.246,0.578,3.5,58.7,44.3,45.2,46.4,22.2,high-right
+2026-07-03,SUI,ALG,SUI,True,Dan Ndoye,,46,right-foot,regular,regular,0.091,0.152,15.1,57.9,,,53.7,5.7,low-left
+2026-07-03,AUS,EGY,AUS,True,Mohamed Hany,,55,head,set-piece,own,,,4.8,50.3,,,46.1,20.3,high-right
+2026-07-03,ARG,CPV,CPV,False,Deroy Duarte,Ryan Mendes,59,right-foot,assisted,regular,0.045,0.075,4.6,66.2,6.3,82.2,52.0,3.2,low-left
+2026-07-03,ARG,CPV,ARG,True,Lisandro Martínez,Alexis Mac Allister,92,left-foot,corner,regular,0.052,0.354,6.1,66.9,5.6,38.4,46.8,28.5,high-right
+2026-07-03,ARG,CPV,CPV,False,Sidny Lopes Cabral,Yannick Semedo,103,right-foot,assisted,regular,0.033,0.766,14.2,23.7,30.2,42.5,45.8,31.7,high-right
+2026-07-03,ARG,CPV,ARG,True,Diney Borges,,111,other,corner,own,,,4.6,47.2,,,47.0,17.1,low-right
+2026-07-03,AUS,EGY,EGY,False,Mahmoud Saber,,123,right-foot,shootout,penalty,0.788,0.897,11.5,50.0,,,54.0,17.7,low-left
+2026-07-03,AUS,EGY,AUS,True,Jackson Irvine,,124,right-foot,shootout,penalty,0.788,0.985,11.5,50.0,,,46.6,24.1,high-right
+2026-07-03,AUS,EGY,EGY,False,Rami Rabia,,125,right-foot,shootout,penalty,0.788,0.842,11.5,50.0,,,52.0,1.3,low-left
+2026-07-03,AUS,EGY,AUS,True,Awer Mabil,,126,right-foot,shootout,penalty,0.788,0.786,11.5,50.0,,,49.0,2.5,low-centre
+2026-07-03,AUS,EGY,EGY,False,Mohamed Salah,,127,left-foot,shootout,penalty,0.788,0.88,11.5,50.0,,,49.5,14.6,low-centre
+2026-07-03,AUS,EGY,EGY,False,Hossam Abdelmaguid,,129,right-foot,shootout,penalty,0.788,0.638,11.5,50.0,,,52.9,7.0,low-left
+2026-07-04,COL,GHA,COL,True,Jhon Arias,Luis Javier Suárez,14,right-foot,assisted,regular,0.46,0.721,7.7,45.3,1.6,82.8,47.1,2.5,low-right
+2026-07-04,CAN,MAR,MAR,False,Azzedine Ounahi,Achraf Hakimi,50,right-foot,set-piece,regular,0.07,0.599,18.1,52.3,10.2,88.8,46.1,3.8,low-right
+2026-07-04,PAR,FRA,FRA,False,Kylian Mbappé,,70,right-foot,penalty,penalty,0.788,0.742,11.5,50.0,,,46.8,3.8,low-right
+2026-07-04,CAN,MAR,MAR,False,Azzedine Ounahi,Brahim Díaz,82,right-foot,fast-break,regular,0.165,0.789,13.9,55.8,,,46.1,27.9,high-right
+2026-07-04,CAN,MAR,MAR,False,Soufiane Rahimi,Brahim Díaz,90,left-foot,fast-break,regular,0.451,0.592,12.8,39.5,26.7,59.0,47.3,3.2,low-right
+2026-07-05,BRA,NOR,NOR,False,Erling Haaland,Andreas Schjelderup,79,head,assisted,regular,0.077,0.32,8.5,51.9,11.8,20.1,47.6,9.5,low-right
+2026-07-05,BRA,NOR,BRA,True,Neymar,,90,right-foot,penalty,penalty,0.788,0.753,11.5,50.0,,,47.5,3.2,low-right
+2026-07-05,BRA,NOR,NOR,False,Erling Haaland,Andreas Schjelderup,90,left-foot,assisted,regular,0.039,0.376,18.4,32.7,15.0,11.3,45.8,0.6,low-right
+2026-07-06,MEX,ENG,ENG,False,Jude Bellingham,Bukayo Saka,36,head,assisted,regular,0.346,0.952,4.8,45.5,3.7,76.6,52.6,5.1,low-left
+2026-07-06,MEX,ENG,ENG,False,Jude Bellingham,Harry Kane,38,right-foot,assisted,regular,0.368,0.974,3.8,47.8,8.7,66.4,52.0,17.1,low-left
+2026-07-06,MEX,ENG,MEX,True,Julián Quiñones,,42,right-foot,set-piece,regular,0.189,0.668,9.1,50.9,,,51.3,32.9,high-centre
+2026-07-06,MEX,ENG,ENG,False,Harry Kane,,60,right-foot,penalty,penalty,0.788,0.818,11.5,50.0,,,53.9,14.6,low-left
+2026-07-06,MEX,ENG,MEX,True,Raúl Jiménez,,69,right-foot,penalty,penalty,0.788,0.737,11.5,50.0,,,52.6,3.8,low-left
+2026-07-06,POR,ESP,ESP,False,Mikel Merino,Ferran Torres,90,left-foot,assisted,regular,0.55,0.782,12.1,43.3,26.5,40.5,53.5,4.4,low-left
+2026-07-07,USA,BEL,BEL,False,Charles De Ketelaere,Nicolas Raskin,9,right-foot,assisted,regular,0.774,0.989,3.3,49.9,7.4,31.3,49.1,12.7,low-centre
+2026-07-07,ARG,EGY,EGY,False,Yasser Ibrahim,Marwan Attia,15,head,corner,regular,0.103,0.745,6.8,46.2,26.6,78.5,46.5,15.2,low-right
+2026-07-07,USA,BEL,USA,True,Malik Tillman,,31,right-foot,free-kick,regular,0.071,0.111,24.7,48.1,,,49.4,21.5,high-centre
+2026-07-07,USA,BEL,BEL,False,Charles De Ketelaere,Leandro Trossard,33,head,assisted,regular,0.317,0.972,3.1,51.9,1.4,20.7,46.3,26.6,high-right
+2026-07-07,USA,BEL,BEL,False,Hans Vanaken,Charles De Ketelaere,57,right-foot,assisted,regular,0.084,0.612,29.6,42.7,,,46.1,8.2,low-right
+2026-07-07,ARG,EGY,EGY,False,Mostafa Ziko,Haissem Hassan,67,right-foot,fast-break,regular,0.644,0.469,7.7,51.2,3.4,68.9,49.8,17.1,low-centre
+2026-07-07,ARG,EGY,ARG,True,Cristian Romero,Lionel Messi,79,head,assisted,regular,0.351,0.458,7.6,52.4,26.8,77.7,46.2,20.3,high-right
+2026-07-07,ARG,EGY,ARG,True,Lionel Messi,Gonzalo Montiel,83,left-foot,assisted,regular,0.07,0.116,10.5,55.2,5.9,52.8,51.8,26.0,high-centre
+2026-07-07,USA,BEL,BEL,False,Romelu Lukaku,Hans Vanaken,90,right-foot,assisted,regular,0.044,0.476,9.2,33.3,,,46.5,7.6,low-right
+2026-07-07,ARG,EGY,ARG,True,Enzo Fernández,Lautaro Martínez,90,head,fast-break,regular,0.171,0.76,8.2,45.2,14.5,88.5,46.0,12.7,low-right
+2026-07-07,SUI,COL,COL,False,Juan Fernando Quintero,,122,left-foot,shootout,penalty,0.788,0.683,11.5,50.0,,,51.5,16.5,low-centre
+2026-07-07,SUI,COL,SUI,True,Granit Xhaka,,123,left-foot,shootout,penalty,0.788,0.985,11.5,50.0,,,54.0,26.6,high-left
+2026-07-07,SUI,COL,SUI,True,Zeki Amdouni,,125,right-foot,shootout,penalty,0.788,0.633,11.5,50.0,,,46.6,7.0,low-right
+2026-07-07,SUI,COL,COL,False,Jaminton Campaz,,126,left-foot,shootout,penalty,0.788,0.759,11.5,50.0,,,48.1,5.7,low-right
+2026-07-07,SUI,COL,SUI,True,Cédric Itten,,129,right-foot,shootout,penalty,0.788,0.931,11.5,50.0,,,49.8,21.5,high-centre
+2026-07-07,SUI,COL,COL,False,Luis Díaz,,130,right-foot,shootout,penalty,0.788,0.8,11.5,50.0,,,53.6,4.4,low-left
+2026-07-07,SUI,COL,SUI,True,Rubén Vargas,,131,right-foot,shootout,penalty,0.788,0.61,11.5,50.0,,,52.8,7.6,low-left
+2026-07-09,FRA,MAR,FRA,True,Kylian Mbappé,Désiré Doué,60,right-foot,assisted,regular,0.051,0.61,15.5,34.6,24.5,32.7,45.8,20.3,high-right
+2026-07-09,FRA,MAR,FRA,True,Ousmane Dembélé,Kylian Mbappé,66,right-foot,assisted,regular,0.119,0.525,19.6,50.8,38.6,54.2,46.1,1.9,low-right
+2026-07-10,ESP,BEL,ESP,True,Fabián Ruiz,,30,right-foot,regular,regular,0.447,0.803,7.0,47.2,,,51.0,22.8,high-centre
+2026-07-10,ESP,BEL,BEL,False,Charles De Ketelaere,Timothy Castagne,41,head,assisted,regular,0.135,0.245,7.3,52.8,10.4,90.0,50.7,10.1,low-centre
+2026-07-10,ESP,BEL,ESP,True,Mikel Merino,,88,left-foot,regular,regular,0.692,0.959,4.8,48.1,,,52.9,27.2,high-left
+2026-07-11,NOR,ENG,NOR,True,Andreas Schjelderup,Martin Ødegaard,36,left-foot,assisted,regular,0.024,0.427,12.0,23.7,29.0,39.3,46.3,26.6,high-right
+2026-07-11,NOR,ENG,ENG,False,Jude Bellingham,Anthony Gordon,45,left-foot,assisted,regular,0.061,0.163,7.4,36.0,15.8,7.4,48.1,2.5,low-right
+2026-07-11,NOR,ENG,ENG,False,Jude Bellingham,,93,right-foot,corner,regular,0.443,0.956,7.4,49.2,,,53.3,2.5,low-left
+2026-07-12,ARG,SUI,ARG,True,Alexis Mac Allister,Lionel Messi,10,head,corner,regular,0.144,0.781,5.0,44.1,0.5,0.6,46.2,19.6,low-right
+2026-07-12,ARG,SUI,SUI,False,Dan Ndoye,Ricardo Rodríguez,67,right-foot,assisted,regular,0.14,0.175,3.9,33.8,19.2,28.4,50.0,1.3,low-centre
+2026-07-12,ARG,SUI,ARG,True,Julián Alvarez,José Manuel López,112,right-foot,assisted,regular,0.031,0.608,21.8,31.3,4.8,11.1,46.1,27.9,high-right
+2026-07-12,ARG,SUI,ARG,True,Lautaro Martínez,,120,right-foot,fast-break,regular,0.281,0.856,14.7,49.9,,,45.8,8.9,low-right
+2026-07-14,FRA,ESP,ESP,False,Mikel Oyarzabal,,22,left-foot,penalty,penalty,0.788,0.963,11.5,50.0,,,45.8,20.3,high-right
+2026-07-14,FRA,ESP,ESP,False,Pedro Porro,Dani Olmo,58,right-foot,assisted,regular,0.522,0.609,11.2,57.3,21.2,61.5,47.4,8.2,low-right
+2026-07-15,ENG,ARG,ENG,True,Anthony Gordon,Morgan Rogers,55,right-foot,assisted,regular,0.384,0.966,5.2,47.4,14.5,86.4,53.8,6.3,low-left
+2026-07-15,ENG,ARG,ARG,False,Enzo Fernández,Lionel Messi,85,right-foot,corner,regular,0.035,0.064,23.4,58.1,14.5,73.8,52.6,16.5,low-left
+2026-07-15,ENG,ARG,ARG,False,Lautaro Martínez,Lionel Messi,90,head,assisted,regular,0.529,0.974,3.6,47.2,6.1,83.0,52.5,24.7,high-left
+2026-07-18,FRA,ENG,ENG,False,Declan Rice,,3,right-foot,regular,regular,0.045,0.294,21.7,35.6,,,46.3,7.0,low-right
+2026-07-18,FRA,ENG,ENG,False,Ezri Konsa,Declan Rice,18,head,corner,regular,0.094,0.692,7.3,46.2,0.5,0.5,45.6,12.0,low-right
+2026-07-18,FRA,ENG,ENG,False,Bukayo Saka,Marcus Rashford,37,left-foot,fast-break,regular,0.322,0.964,8.4,34.3,2.3,27.7,50.0,31.7,high-centre
+2026-07-18,FRA,ENG,ENG,False,Bukayo Saka,Eberechi Eze,45,left-foot,assisted,regular,0.095,0.345,16.9,46.2,37.6,53.4,47.0,4.4,low-right
+2026-07-18,FRA,ENG,FRA,True,Kylian Mbappé,Michael Olise,48,left-foot,fast-break,regular,0.627,0.849,9.1,44.6,23.5,62.7,46.6,1.9,low-right
+2026-07-18,FRA,ENG,FRA,True,Bradley Barcola,Kylian Mbappé,54,right-foot,assisted,regular,0.386,0.803,9.5,45.0,42.7,9.4,53.6,14.6,low-left
+2026-07-18,FRA,ENG,FRA,True,Kylian Mbappé,Michael Olise,66,left-foot,assisted,regular,0.077,0.613,14.5,51.7,14.8,71.3,46.3,1.9,low-right
+2026-07-18,FRA,ENG,ENG,False,Bukayo Saka,,87,left-foot,penalty,penalty,0.788,0.896,11.5,50.0,,,45.8,5.1,low-right
+2026-07-18,FRA,ENG,ENG,False,Jude Bellingham,,90,right-foot,fast-break,regular,0.311,0.797,7.1,52.0,,,47.1,3.2,low-right
+2026-07-18,FRA,ENG,FRA,True,Ousmane Dembélé,Dayot Upamecano,90,left-foot,fast-break,regular,0.325,0.855,12.3,60.5,46.8,57.2,53.6,17.1,low-left
+2026-07-19,ESP,ARG,ESP,True,Ferran Torres,Nico Williams,106,left-foot,assisted,regular,0.222,0.597,8.0,44.2,2.1,40.5,51.4,28.5,high-centre

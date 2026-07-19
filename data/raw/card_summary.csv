@@ -1,0 +1,65 @@
+team,opponent,round,date,game_id,has_card,Performance_CrdY,Performance_CrdR
+ARG,Algeria,Group stage,2026-06-16,881ab666,False,0,0
+ARG,Austria,Group stage,2026-06-22,e7d8a062,True,2,0
+ARG,Jordan,Group stage,2026-06-27,5ec98037,False,0,0
+ARG,Cabo Verde,Round of 32,2026-07-03,675b328b,True,1,0
+BEL,Egypt,Group stage,2026-06-15,5f18a385,True,2,0
+BEL,IR Iran,Group stage,2026-06-21,c96f559b,True,1,1
+BEL,New Zealand,Group stage,2026-06-26,f527457d,False,0,0
+BEL,Senegal,Round of 32,2026-07-01,cf968279,True,2,0
+BRA,Morocco,Group stage,2026-06-13,72d993fd,True,2,0
+BRA,Haiti,Group stage,2026-06-19,48cce92a,True,1,0
+BRA,Scotland,Group stage,2026-06-24,0ef71ab6,True,2,0
+BRA,Japan,Round of 32,2026-06-29,58289f35,True,2,0
+CAN,Bosnia–Herz,Group stage,2026-06-12,f6d2bd84,True,2,0
+CAN,Qatar,Group stage,2026-06-18,60dedabb,True,1,0
+CAN,Switzerland,Group stage,2026-06-24,199a57aa,True,2,0
+CAN,South Africa,Round of 32,2026-06-28,c4104726,True,2,0
+COL,Uzbekistan,Group stage,2026-06-17,3329959e,True,1,0
+COL,Congo DR,Group stage,2026-06-23,f2e8741b,True,2,0
+COL,Portugal,Group stage,2026-06-27,ded93e98,True,1,0
+COL,Ghana,Round of 32,2026-07-03,d4ac0040,True,2,0
+EGY,Belgium,Group stage,2026-06-15,5f18a385,True,2,0
+EGY,New Zealand,Group stage,2026-06-21,d5699a16,True,1,0
+EGY,IR Iran,Group stage,2026-06-26,acc93b55,True,3,0
+EGY,Australia,Round of 32,2026-07-03,3ccca695,True,2,0
+ENG,Croatia,Group stage,2026-06-17,c42ce3be,False,0,0
+ENG,Ghana,Group stage,2026-06-23,3dac8725,True,1,0
+ENG,Panama,Group stage,2026-06-27,d7e30dec,True,1,0
+ENG,Congo DR,Round of 32,2026-07-01,520a5665,True,1,0
+FRA,Senegal,Group stage,2026-06-16,2712fac7,False,0,0
+FRA,Iraq,Group stage,2026-06-22,31f1f241,False,0,0
+FRA,Norway,Group stage,2026-06-26,1bcdcfc8,True,1,0
+FRA,Sweden,Round of 32,2026-06-30,da47849b,False,0,0
+MEX,South Africa,Group stage,2026-06-11,3c1e3816,True,1,1
+MEX,Korea Republic,Group stage,2026-06-18,50a429da,False,0,0
+MEX,Czechia,Group stage,2026-06-24,f26b468c,True,1,0
+MEX,Ecuador,Round of 32,2026-06-30,5eca3d3a,False,0,0
+MAR,Brazil,Group stage,2026-06-13,72d993fd,False,0,0
+MAR,Scotland,Group stage,2026-06-19,2a469714,True,1,0
+MAR,Haiti,Group stage,2026-06-24,2307866a,False,0,0
+MAR,Netherlands,Round of 32,2026-06-29,bebca560,True,1,0
+NOR,Iraq,Group stage,2026-06-16,17eda16a,False,0,0
+NOR,Senegal,Group stage,2026-06-22,7382111b,False,0,0
+NOR,France,Group stage,2026-06-26,1bcdcfc8,True,1,0
+NOR,Côte d'Ivoire,Round of 32,2026-06-30,d280258e,True,1,0
+PAR,United States,Group stage,2026-06-12,f6c0596c,True,5,0
+PAR,Türkiye,Group stage,2026-06-19,82209c60,True,1,1
+PAR,Australia,Group stage,2026-06-25,c8fa19f5,True,1,0
+PAR,Germany,Round of 32,2026-06-29,89da405b,True,3,0
+POR,Congo DR,Group stage,2026-06-17,c95830e9,True,3,0
+POR,Uzbekistan,Group stage,2026-06-23,904bbbdc,True,1,0
+POR,Colombia,Group stage,2026-06-27,ded93e98,False,0,0
+POR,Croatia,Round of 32,2026-07-02,87717b95,True,1,0
+ESP,Cabo Verde,Group stage,2026-06-15,c100284d,True,1,0
+ESP,Saudi Arabia,Group stage,2026-06-21,0fcac1d8,False,0,0
+ESP,Uruguay,Group stage,2026-06-26,48dd64d5,True,1,0
+ESP,Austria,Round of 32,2026-07-02,288fba4d,False,0,0
+SUI,Qatar,Group stage,2026-06-13,58580af9,True,1,0
+SUI,Bosnia–Herz,Group stage,2026-06-18,5134daab,True,1,0
+SUI,Canada,Group stage,2026-06-24,199a57aa,True,1,0
+SUI,Algeria,Round of 32,2026-07-02,b2f307a9,False,0,0
+USA,Paraguay,Group stage,2026-06-12,f6c0596c,True,1,0
+USA,Australia,Group stage,2026-06-19,580cb771,True,3,0
+USA,Türkiye,Group stage,2026-06-25,358fd0fc,True,1,0
+USA,Bosnia–Herz,Round of 32,2026-07-01,89aea7f3,True,0,1
