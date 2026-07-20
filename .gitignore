@@ -9,8 +9,8 @@ __pycache__/
 downloaded_files/
 *.lock
 
-# Config local de Claude Code (la del proyecto, launch.json, sí se sube)
-.claude/settings.local.json
+# Config de la herramienta Claude Code: no hace falta en el repo (queda local)
+.claude/
 
 # Salidas regenerables: se sube el dashboard.html (es el producto), no los
 # CSV/PNG intermedios que se regeneran con python -m src.evaluate / simulate.
