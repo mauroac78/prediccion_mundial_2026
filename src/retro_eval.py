@@ -37,7 +37,8 @@ def _calibration_bins(pairs: list[tuple[float, int]], n_bins: int = 10) -> list[
         sel = (p >= lo) & (p < hi if i < n_bins - 1 else p <= hi)
         if sel.sum() == 0:
             continue
-        out.append({"pred": round(float(p[sel].mean()), 3),
+        out.append({"lo": int(round(lo * 100)), "hi": int(round(hi * 100)),
+                    "pred": round(float(p[sel].mean()), 3),
                     "obs": round(float(o[sel].mean()), 3),
                     "n": int(sel.sum())})
     return out

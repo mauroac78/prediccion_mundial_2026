@@ -485,6 +485,20 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .goal-info .pinned { margin-top: 7px; font-size: 11.5px; color: var(--accent2); }
   .goal-info .pinned.off { color: var(--muted); }
   .gdot { transition: opacity .12s; }
+  /* --- Calibración interactiva --- */
+  .calib-wrap { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+  .cpt { transition: r .1s; }
+  .calib-tbl { border-collapse: collapse; font-size: 13px; flex: 1; min-width: 260px; }
+  .calib-tbl th, .calib-tbl td { padding: 6px 10px; text-align: right; font-variant-numeric: tabular-nums; }
+  .calib-tbl th:first-child, .calib-tbl td:first-child { text-align: left; }
+  .calib-tbl thead th { color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--line);
+    font-size: 11px; text-transform: uppercase; letter-spacing: .3px; }
+  .calib-tbl tbody tr { border-top: 1px solid var(--line); cursor: pointer; }
+  .calib-tbl tbody tr.hl { background: var(--panel2); }
+  .calib-tbl tbody tr.hl td:first-child { color: var(--accent2); font-weight: 700; }
+  .calib-tbl .nbar { display: inline-block; height: 8px; background: var(--accent); border-radius: 4px;
+    vertical-align: middle; margin-right: 6px; min-width: 2px; }
+  #calibInfo { font-size: 12.5px; margin-top: 10px; min-height: 20px; }
 </style>
 </head>
 <body>
@@ -1007,18 +1021,74 @@ function renderFooter() {
 
 // ---------- Evaluación del modelo (cierre del torneo) ----------
 function calibSVG(cal) {
-  const S = 260, pad = 38;
+  const S = 300, pad = 44;
   const sx = v => pad + v * (S - 2*pad);
   const sy = v => (S - pad) - v * (S - 2*pad);
-  let g = `<rect x="${pad}" y="${pad}" width="${S-2*pad}" height="${S-2*pad}" fill="none" stroke="#2b3a56"/>`;
+  let g = "";
+  [0, 0.25, 0.5, 0.75, 1].forEach(t => {   // grilla + ejes en 0/25/50/75/100%
+    g += `<line x1="${sx(t)}" y1="${sy(0)}" x2="${sx(t)}" y2="${sy(1)}" stroke="#2b3a56" stroke-opacity=".55"/>`;
+    g += `<line x1="${sx(0)}" y1="${sy(t)}" x2="${sx(1)}" y2="${sy(t)}" stroke="#2b3a56" stroke-opacity=".55"/>`;
+    g += `<text x="${sx(t)}" y="${sy(0)+14}" fill="#93a1bd" font-size="9" text-anchor="middle">${t*100}%</text>`;
+    g += `<text x="${sx(0)-7}" y="${sy(t)+3}" fill="#93a1bd" font-size="9" text-anchor="end">${t*100}%</text>`;
+  });
   g += `<line x1="${sx(0)}" y1="${sy(0)}" x2="${sx(1)}" y2="${sy(1)}" stroke="#93a1bd" stroke-dasharray="4 3"/>`;
   if (cal.length) {
     g += `<polyline points="${cal.map(c=>`${sx(c.pred)},${sy(c.obs)}`).join(" ")}" fill="none" stroke="#4f8ff7" stroke-width="2"/>`;
-    g += cal.map(c=>`<circle cx="${sx(c.pred)}" cy="${sy(c.obs)}" r="${3+Math.min(c.n,60)/22}" fill="#4f8ff7"><title>predicho ${(c.pred*100).toFixed(0)}% → observado ${(c.obs*100).toFixed(0)}% (n=${c.n})</title></circle>`).join("");
+    g += cal.map((c, i) => {
+      const r = (3 + Math.min(c.n, 60) / 16).toFixed(1);
+      return `<circle class="cpt" data-cbin="${i}" data-r="${r}" cx="${sx(c.pred)}" cy="${sy(c.obs)}" r="${r}" fill="#4f8ff7"/>`
+           + `<circle data-cbin="${i}" cx="${sx(c.pred)}" cy="${sy(c.obs)}" r="13" fill="transparent" style="cursor:pointer"/>`;
+    }).join("");
   }
-  g += `<text x="${sx(0.5)}" y="${S-6}" fill="#93a1bd" font-size="10" text-anchor="middle">probabilidad predicha</text>`;
-  g += `<text x="13" y="${sy(0.5)}" fill="#93a1bd" font-size="10" text-anchor="middle" transform="rotate(-90 13 ${sy(0.5)})">frecuencia observada</text>`;
-  return `<svg viewBox="0 0 ${S} ${S}" width="260" height="260">${g}</svg>`;
+  g += `<text x="${sx(0.5)}" y="${S-6}" fill="#93a1bd" font-size="10" text-anchor="middle">probabilidad que predijo el modelo</text>`;
+  g += `<text x="12" y="${sy(0.5)}" fill="#93a1bd" font-size="10" text-anchor="middle" transform="rotate(-90 12 ${sy(0.5)})">frecuencia observada</text>`;
+  return `<svg viewBox="0 0 ${S} ${S}" width="300" height="300">${g}</svg>`;
+}
+
+function calibTable(cal) {
+  const maxN = Math.max(...cal.map(c => c.n));
+  return `<table class="calib-tbl"><thead><tr>
+      <th>Prob. predicha</th><th>Predijo</th><th>Ocurrió</th><th>Casos</th></tr></thead><tbody>`
+    + cal.map((c, i) => `<tr data-cbin="${i}">
+        <td>${c.lo}–${c.hi}%</td>
+        <td>${(c.pred*100).toFixed(1)}%</td>
+        <td>${(c.obs*100).toFixed(1)}%</td>
+        <td><span class="nbar" style="width:${(c.n/maxN*40)+2}px"></span>${c.n}</td></tr>`).join("")
+    + `</tbody></table>`;
+}
+
+// Resalta un bin en el gráfico y su fila en la tabla (y viceversa).
+function highlightCbin(i, on) {
+  document.querySelectorAll('#tab-eval [data-cbin="' + i + '"]').forEach(el => {
+    if (el.tagName.toLowerCase() === "circle" && el.classList.contains("cpt")) {
+      el.setAttribute("r", on ? (parseFloat(el.dataset.r) + 3).toFixed(1) : el.dataset.r);
+      el.setAttribute("stroke", on ? "#fff" : "none");
+      el.setAttribute("stroke-width", on ? "2" : "0");
+    } else if (el.tagName.toLowerCase() === "tr") {
+      el.classList.toggle("hl", on);
+    }
+  });
+  const info = document.getElementById("calibInfo");
+  if (!info) return;
+  if (on) {
+    const c = DATA.evaluation.calibration[i];
+    const dir = c.obs > c.pred ? "más" : (c.obs < c.pred ? "menos" : "igual");
+    info.innerHTML = `Cuando el modelo dijo entre <b>${c.lo}–${c.hi}%</b> (en promedio ${(c.pred*100).toFixed(0)}%), el resultado ocurrió <b>${(c.obs*100).toFixed(0)}%</b> de las veces, sobre <b>${c.n}</b> casos${c.n < 15 ? ' <span style="color:#e0b23c">(muestra chica → poco confiable)</span>' : ''}.`;
+  } else {
+    info.innerHTML = `<span class="muted">Pasá el mouse por un punto del gráfico o una fila de la tabla para resaltarlo.</span>`;
+  }
+}
+function initCalibInteractions() {
+  const cont = document.getElementById("tab-eval");
+  if (!cont) return;
+  cont.addEventListener("mouseover", e => {
+    const t = e.target.closest && e.target.closest("[data-cbin]");
+    if (t) highlightCbin(t.getAttribute("data-cbin"), true);
+  });
+  cont.addEventListener("mouseout", e => {
+    const t = e.target.closest && e.target.closest("[data-cbin]");
+    if (t) highlightCbin(t.getAttribute("data-cbin"), false);
+  });
 }
 
 function evalMatchRow(m) {
@@ -1052,12 +1122,19 @@ function renderEval() {
     <p class="muted" style="font-size:11.5px;margin-top:10px">RPS (Ranked Probability Score): menor es mejor. El modelo (${e.mean_rps.toFixed(3)}) le gana claramente a repartir 1/3-1/3-1/3 (${e.uniform_rps.toFixed(3)}).</p></div>`;
 
   html += `<div class="card"><h3>Curva de calibración</h3>
-    <div class="pitch-wrap">${calibSVG(e.calibration)}
-      <div class="pitch-legend" style="align-self:center">
-        <div>Cada punto: de todas las veces que el modelo dijo "X%", ¿qué fracción realmente ocurrió?</div>
-        <div style="margin-top:6px">La línea punteada es la <b>calibración perfecta</b> (predicho = observado).</div>
-        <div style="margin-top:6px">Pegada a la diagonal = probabilidades confiables. El tamaño del punto = cantidad de casos.</div>
-      </div></div></div>`;
+    <p class="muted" style="font-size:12px;margin:-6px 0 12px">Pasá el mouse por un punto o una fila: se resaltan juntos. La línea punteada es la calibración perfecta (predicho = observado).</p>
+    <div class="calib-wrap">${calibSVG(e.calibration)}${calibTable(e.calibration)}</div>
+    <div id="calibInfo"><span class="muted">Pasá el mouse por un punto del gráfico o una fila de la tabla para resaltarlo.</span></div></div>`;
+
+  html += `<div class="card"><h3>¿Cómo se lee la calibración?</h3>
+    <div style="font-size:13.5px;line-height:1.75;color:var(--muted)">
+      <p><b>Qué mide.</b> Si las probabilidades del modelo son <b>honestas</b>: de todas las veces que dijo "X%", ¿realmente ocurrió ese X% de las veces? El eje horizontal es lo que el modelo predijo; el vertical, lo que pasó de verdad. La diagonal punteada es la <b>calibración perfecta</b> (predijo 70% → pasó 70%). Un punto <b>sobre</b> la diagonal = el modelo fue tímido (pasó más de lo que dijo); <b>debajo</b> = fue sobrado (dijo más de lo que pasó).</p>
+      <p><b>Por qué 10 puntos.</b> Son 10 "cajones" (deciles) de probabilidad: 0–10%, 10–20%, …, 90–100%. Cada predicción cae en su cajón según cuánta probabilidad le puso el modelo, y el punto es el promedio del cajón. Los casos salen de los <b>${e.n} partidos × 3 resultados</b> posibles (gana local / empate / gana visitante) = <b>${e.calibration.reduce((s,c)=>s+c.n,0)} predicciones</b> repartidas en los 10 cajones.</p>
+      <p><b>Los cajones del medio</b> (donde vive la mayoría de las predicciones, con más casos) caen pegados a la diagonal → ahí las probabilidades son confiables.</p>
+      <p><b>Por qué los últimos puntos se despegan.</b> Por <b>muy pocos casos</b>, no porque el modelo esté roto. El cajón de 90–100% tiene apenas un puñado de partidos (los de un favorito aplastante). Con tan pocos, cada resultado pesa muchísimo: si el modelo dijo ~95% siete veces y se cumplió 4, eso es 57% — y esos 3 que fallaron son <b>batacazos</b> (un favorote perdió). Con muestra tan chica, dos o tres sorpresas te tiran el punto para abajo de golpe. Estadísticamente ese 57% podría "en realidad" estar entre ~20% y ~90%: <b>no es mala calibración, es ruido de muestra chica</b>. Por eso el <b>tamaño del punto = cantidad de casos</b>: los puntos chicos del final son los menos confiables (te lo avisa el gráfico).</p>
+      <p>Hay además un efecto real y menor: los modelos suelen ser <b>un poco sobrados en los extremos</b> (dicen 95% cuando lo honesto sería ~85%), porque el fútbol siempre tiene chance de sorpresa. Pero acá el que manda es el tamaño de muestra.</p>
+      <p><b>En una frase:</b> el modelo está bien calibrado donde hay datos (el grueso de la curva pega en la diagonal); los saltos del final son un puñado de partidos donde un par de batacazos mueven mucho el número.</p>
+    </div></div>`;
 
   html += `<div class="card"><h3>Dónde mejor acertó</h3>${e.best.map(evalMatchRow).join("")}</div>`;
   html += `<div class="card"><h3>Dónde más erró</h3>
@@ -1083,7 +1160,7 @@ function renderEval() {
   el.innerHTML = html;
 }
 
-renderTop(); renderFooter(); populate(); renderBracket(); renderEval(); initGoalInteractions();
+renderTop(); renderFooter(); populate(); renderBracket(); renderEval(); initGoalInteractions(); initCalibInteractions();
 </script>
 </body>
 </html>
