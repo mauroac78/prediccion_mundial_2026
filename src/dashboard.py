@@ -329,9 +329,12 @@ def main() -> None:
     data = build_dashboard_data(cfg)
     out_dir = resolve_path(cfg.output.export_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    html = render_html(data)
     out_path = out_dir / "dashboard.html"
-    out_path.write_text(render_html(data), encoding="utf-8")
-    print(f"Dashboard generado: {out_path}")
+    out_path.write_text(html, encoding="utf-8")
+    # copia en la raíz como index.html para GitHub Pages (URL limpia y compartible)
+    resolve_path("index.html").write_text(html, encoding="utf-8")
+    print(f"Dashboard generado: {out_path} (y index.html en la raíz para GitHub Pages)")
     print("Abrilo directo en el navegador (doble clic, no necesita servidor).")
     if not any(t["general"]["has_player_data"] for t in data["teams"].values()):
         print("Nota: sin detalle por partido todavía. Corré 'python -m src.fetch_goals_sofascore' "
